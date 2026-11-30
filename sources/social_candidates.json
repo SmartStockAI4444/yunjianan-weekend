@@ -178,7 +178,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "tags": [
       "景點",
       "文化",
@@ -397,7 +397,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-27",
+    "updated": "2026-11-30",
     "tags": [
       "戶外",
       "自然",
@@ -681,20 +681,20 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
+      "recent_mentions": 3,
       "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "repeat_recommendations": 2
     },
-    "base_heat": 75,
-    "updated": "2026-11-29",
+    "base_heat": 83,
+    "updated": "2026-11-30",
     "tags": [
       "景點",
       "網路熱門"
     ],
     "place": "臺南市 67000 白河區 67000030 732 關子嶺風景區",
     "q": "臺南市 67000 白河區 67000030 732 關子嶺風景區",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aR19iOTFISExBRi1JbmE5dmVqSUZVemdycF85eGZ1WDRZTGVHY3poUzB5LUd0a21fazlVbTAtS0RFdjVWX0ZObUVtWEt0MHJSYWxyMEVFN3V0UTc3ZDRrZWlFdw?oc=5"
+    "why": "最近30天公開旅遊文章提及3次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1saGhWaWRIdTd4MUJVeld5OXBLeVVYMHhjbTF4MldqY2xnY084RzFOOVczMDZIQmkxdlpXOUY0T0JPQVJzNDNOY1Z6UGt3bWY5OWR2dXRHNGtlQmVfcXF5SklNVQ?oc=5"
   },
   {
     "id": "social-auto-chiayi-city-event-df49699a6f46",
@@ -1021,7 +1021,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-27",
+    "updated": "2026-11-30",
     "tags": [
       "活動",
       "網路熱門"
@@ -1185,7 +1185,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-26",
+    "updated": "2026-11-30",
     "tags": [
       "景點",
       "網路熱門"
@@ -1193,7 +1193,7 @@
     "place": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
     "q": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9wTkVIdHo1V3dsWUR0OERzTVlKTEpFMXNGT1hXSjZPM1pBMWwtNWhPYUU4bUk3Q1ljNmRjOExrTzlPbGxrcThlTlJLc1VSZWJybE5EbA?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGdnQkgyNFhjTW5kOWE4N2dYSkFpOWY4VTRfTTNXSzA5Z1BnVmVZRlJuZFRnd3FrbF9jZDBmNmEtVmRKWmV3MEdJblhiZ0pmbFRUWlVxMTh1UzVickIxNExwbkE3M1AwMHJNUHRRUGQzVnBtUDdtTzBrdkFSYzFwVkJWVEtoYVh4SjIwZVNpRi1xdnV5bFJJUFh3?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_395000000A_000600",
@@ -1278,7 +1278,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "tags": [
       "景點",
       "網路熱門"
@@ -1301,7 +1301,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-26",
+    "updated": "2026-11-30",
     "tags": [
       "親子",
       "產業",
@@ -1397,7 +1397,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "tags": [
       "景點",
       "網路熱門"
@@ -1462,12 +1462,12 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-11-29",
+    "base_heat": 82,
+    "updated": "2026-11-30",
     "tags": [
       "景點",
       "戶外",
@@ -1475,7 +1475,7 @@
     ],
     "place": "雲林縣 10009 古坑鄉 10009070 646 雲林縣古坑鄉湳仔村湳仔路",
     "q": "雲林縣 10009 古坑鄉 10009070 646 雲林縣古坑鄉湳仔村湳仔路",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVSkJGVkR4b05lMmF4QTJrUTRjX3h0bXVLRFpYOEN3emQ3R3g1eHkyVExUb3l3cVJlc1pNZEo5RVdkQWNEdi1scHZFNVhuYU1l?oc=5"
   },
   {
@@ -1588,7 +1588,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "tags": [
       "景點",
       "文化",
@@ -1612,7 +1612,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-27",
+    "updated": "2026-11-30",
     "tags": [
       "景點",
       "戶外",
@@ -1621,7 +1621,7 @@
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段222-1號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段222-1號",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1YS1Q1M054SElwYXVmbXV0eUowNXY4bGtZbDc1Ulo4ZDlDTG9wSVk1dU11VThuXzBBVDhuQWVDZWh1WTFUT2hXb0VlU1V2Vm1zVlhFUExLSTlmcGVSS21TaDBQM050RVhhNElN?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1kb2FEajJ3QVJFZFY3cWN4NUZXWGg5b20xekZNWHBqY2F6aG9FckwtcGdxcWRneW9LNFJYS0JROWR4bUtOUXVmYWVUSEJUOEFYMkhEUzJ0aHV0OENOT3BNNXIxa3RackF5ZVhQR0lNY0F2ekl6bmlqNHAzVlA?oc=5"
   },
   {
     "id": "social-auto-tourism-event-Event_395000000A_008169",
@@ -1756,7 +1756,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-27",
+    "updated": "2026-11-30",
     "tags": [
       "景點",
       "戶外",
