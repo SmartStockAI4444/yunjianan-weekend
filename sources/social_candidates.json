@@ -79,20 +79,20 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-09-21",
+    "base_heat": 82,
+    "updated": "2026-11-30",
     "tags": [
       "親子",
       "網路熱門"
     ],
     "place": "仁德區",
     "q": "717 臺南市仁德區文華路二段66號",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPMkluY2tPZGM1WVgyUGliYkdId09KVXZZSVhrU3RmOGJWQmREZGRiWFFCbXRWVDIyZk5jb0lISHpnMllxOHl2cTJETW9RSGhVWkdyQUlLaHBlRlZ5MmE1SmIzMWl5QVozcVlwZTI1V3ItU2Q0cWgtRXdnZG1ZUHhmc1ZSTERJZ0JYNTNpMmd3TkxEUHA3eHNnSmZMVEd4aHllMGh3c0s0WndoUkN5ZHZQelNVOXpOblN3YVlrb0x5RFNqc2pPM3pLa0tzZFVZYkNWd2JmVVpGTEx2MF9mYjhaWHhlOUdsUUtMTHFwMThKZGxZanNBUV9ETzBPZkFOdzBqWDNKT29jQkdjaDZEZFJBYjFhUUo3ejltaFRGamI0SWNiSHp5QWtORzZQM1VsTUNwdGZ2WUFnM2dVa1pOSzhtM3p3S0M5cWpaT3JqZ0JNRmwzRG50S1RPY1FYcDRnXzN4NjVEamVhSXo0NnlFeGZnWGdpT2FydWNOeHRTMA?oc=5"
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9qQ05PLUp5d2c3SzdNMEpQXzRFSk8tT1JqZW5nQy1vNi1Wb2MteDVWaFZyR1FQU1R6RlU4UzJuWWlGbHBaeDE1Qlcwa1lnUm4yazlpb1hfMWVBOWsw?oc=5"
   },
   {
     "id": "social-auto-tainan-attraction-6114",
@@ -107,7 +107,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-29",
+    "updated": "2026-11-30",
     "tags": [
       "親子",
       "網路熱門"
@@ -1767,5 +1767,28 @@
     "q": "雲林縣 10009 古坑鄉 10009070 646 雲林縣古坑鄉",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZQlp3RE1jTTZKV3ZrMWdaRDVNYjJ6TFNXaUJPemRIUFR3TkxOamNmOUNqRUVRRVRpOS1YRmRaZmlzN0VDeEt2UHh5ajJlZWJGbkE?oc=5"
+  },
+  {
+    "id": "social-auto-tainan-attraction-874",
+    "city": "台南",
+    "name": "葫蘆埤自然公園",
+    "e": "🔥",
+    "type": "景點",
+    "src": "社群",
+    "signals": {
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
+    },
+    "base_heat": 75,
+    "updated": "2026-11-30",
+    "tags": [
+      "親子",
+      "網路熱門"
+    ],
+    "place": "官田區",
+    "q": "720 臺南市官田區中山路二段207號",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kUWh4QjRGZVBsbDNwbXpnLWF4b3N6V1R6MklTV2VFOTk3Yllsam80NDJjeVZPdG5SRmtGRmM4bExHRFE5VW5PNU5LdUJJRE9EVWdPRXljdXVjWTBRLUU3LWNYSQ?oc=5"
   }
 ]
