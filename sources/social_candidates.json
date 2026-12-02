@@ -107,7 +107,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "tags": [
       "親子",
       "網路熱門"
@@ -178,7 +178,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "tags": [
       "景點",
       "文化",
@@ -681,19 +681,19 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
-    "updated": "2026-12-01",
+    "base_heat": 75,
+    "updated": "2026-12-02",
     "tags": [
       "景點",
       "網路熱門"
     ],
     "place": "臺南市 67000 白河區 67000030 732 關子嶺風景區",
     "q": "臺南市 67000 白河區 67000030 732 關子嶺風景區",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aR19iOTFISExBRi1JbmE5dmVqSUZVemdycF85eGZ1WDRZTGVHY3poUzB5LUd0a21fazlVbTAtS0RFdjVWX0ZObUVtWEt0MHJSYWxyMEVFN3V0UTc3ZDRrZWlFdw?oc=5"
   },
   {
@@ -1180,19 +1180,19 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
-    "updated": "2026-12-01",
+    "base_heat": 75,
+    "updated": "2026-12-02",
     "tags": [
       "景點",
       "網路熱門"
     ],
     "place": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
     "q": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGdnQkgyNFhjTW5kOWE4N2dYSkFpOWY4VTRfTTNXSzA5Z1BnVmVZRlJuZFRnd3FrbF9jZDBmNmEtVmRKWmV3MEdJblhiZ0pmbFRUWlVxMTh1UzVickIxNExwbkE3M1AwMHJNUHRRUGQzVnBtUDdtTzBrdkFSYzFwVkJWVEtoYVh4SjIwZVNpRi1xdnV5bFJJUFh3?oc=5"
   },
   {
@@ -1278,7 +1278,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-11-30",
+    "updated": "2026-12-02",
     "tags": [
       "景點",
       "網路熱門"
@@ -1397,7 +1397,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "tags": [
       "景點",
       "網路熱門"
@@ -1467,7 +1467,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "tags": [
       "景點",
       "戶外",
@@ -1588,7 +1588,7 @@
       "repeat_recommendations": 2
     },
     "base_heat": 89,
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "tags": [
       "景點",
       "文化",
@@ -1597,7 +1597,7 @@
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "why": "最近30天公開旅遊文章提及3次，來自3個來源",
-    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVTlaSzh5UXBQbzlGMmZVNEdKMkZfNVJIZ0RWQnp4M0gwRHZ0eF9saGx6RUhPNUxlWDZBQXluMVhuQ2p0WjFha1FWUC1YWUlqX2FiMnRVT0FXSkNSa3FqSjFpelluU2hVQ2FhLTlfR1FoSjZ4dkxfbl9OR2N4eDBBYUxZWXB1SFY2N1pLdVpBMFVRTzFvNzBvRFdQQWdZeXA1U3llbUdVUGFnLW1mQVZlNjBCQVI5bmlyNXVkMVR0NFpiYkNsTklvc1B2akt4QW1fOU9ncV9JWkVna1ZYeWc5OTJ0emphLUxoQnhKbEZ0cFdXVFFqY3g5VWMya3FWV3RvYWN5YnNNQUpKUGJBNko0S1g4T2oyYzBLbjd2NC1OenliVUJvbU9jM1pIZ3JUWVV6aEFtTnowWGc?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jX1l3VVZSN19UeFRSeXhFR09ndlF6a1FvYkxuQ3o3cTByLWFkT2tJNzYzeXNfQ0tRNHF2S3VodWQtUkxoa18yNUFXNnNpaGhYTmJ4dFpub1JfeDE5T1VlRG9CamRHR3RfVzRERFd5eUpPZTU4RGZnUWNqeTV3UQ?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_376490000A_000357",
@@ -1706,7 +1706,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "tags": [
       "景點",
       "戶外",
@@ -1756,7 +1756,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-01",
+    "updated": "2026-12-02",
     "tags": [
       "景點",
       "戶外",
