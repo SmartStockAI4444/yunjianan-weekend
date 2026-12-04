@@ -681,11 +681,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
+      "recent_mentions": 2,
       "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
+    "base_heat": 79,
     "updated": "2026-12-04",
     "tags": [
       "景點",
@@ -693,8 +693,8 @@
     ],
     "place": "臺南市 67000 白河區 67000030 732 關子嶺風景區",
     "q": "臺南市 67000 白河區 67000030 732 關子嶺風景區",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aR19iOTFISExBRi1JbmE5dmVqSUZVemdycF85eGZ1WDRZTGVHY3poUzB5LUd0a21fazlVbTAtS0RFdjVWX0ZObUVtWEt0MHJSYWxyMEVFN3V0UTc3ZDRrZWlFdw?oc=5"
+    "why": "最近30天公開旅遊文章提及2次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1saGhWaWRIdTd4MUJVeld5OXBLeVVYMHhjbTF4MldqY2xnY084RzFOOVczMDZIQmkxdlpXOUY0T0JPQVJzNDNOY1Z6UGt3bWY5OWR2dXRHNGtlQmVfcXF5SklNVQ?oc=5"
   },
   {
     "id": "social-auto-chiayi-city-event-df49699a6f46",
@@ -1180,11 +1180,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
+    "base_heat": 75,
     "updated": "2026-12-04",
     "tags": [
       "景點",
@@ -1192,7 +1192,7 @@
     ],
     "place": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
     "q": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGdnQkgyNFhjTW5kOWE4N2dYSkFpOWY4VTRfTTNXSzA5Z1BnVmVZRlJuZFRnd3FrbF9jZDBmNmEtVmRKWmV3MEdJblhiZ0pmbFRUWlVxMTh1UzVickIxNExwbkE3M1AwMHJNUHRRUGQzVnBtUDdtTzBrdkFSYzFwVkJWVEtoYVh4SjIwZVNpRi1xdnV5bFJJUFh3?oc=5"
   },
   {
@@ -1273,20 +1273,20 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
-    "updated": "2026-12-02",
+    "base_heat": 75,
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "網路熱門"
     ],
     "place": "嘉義縣 10010 梅山鄉 10010150 603 太平村下坑仔5號",
     "q": "嘉義縣 10010 梅山鄉 10010150 603 太平村下坑仔5號",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5blRQN0FVeWhBMVVtTXY5cmZTMWZTczBmbW9TZ0FTUTQ5aWpfb1UwaUd6QXdneWptSjlpSkRDQXktTzd0VU9jVzVDMW9EeTlLRnhpcExR?oc=5"
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUJDR3NsTk9VcmNVdDFLdnhJR0lBMFlWbFhDQ2xnNTVYY0VWemp0SFhiQ1Z2UGFUZDZfemFySXkzRHZ6dEdBVEo3dFF6T1RXRFd1WlRmeDRGYU9tUG5STjIwcTJZUkhQSkxpQkJsejZ1eFF4Q2JRblFTWU9Yc3RJWDQ1TDBEenltOGc?oc=5"
   },
   {
     "id": "social-auto-factory-tainan-meiya",
@@ -1392,11 +1392,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 3,
-      "creator_mentions": 3,
-      "repeat_recommendations": 2
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 89,
+    "base_heat": 82,
     "updated": "2026-12-04",
     "tags": [
       "景點",
@@ -1404,7 +1404,7 @@
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市太平路",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市太平路",
-    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdzRZQ1FfZmhlT2V0OHdxTjdEVDFFVEx3bVBBWTJ3aTZEZVlSRG43dTZoSVBNOEp5Zm5RdUxSNmNscDg5Q3N5a2pNNVhOel82?oc=5"
   },
   {
@@ -1583,11 +1583,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 3,
-      "creator_mentions": 3,
-      "repeat_recommendations": 2
+      "recent_mentions": 4,
+      "creator_mentions": 4,
+      "repeat_recommendations": 3
     },
-    "base_heat": 89,
+    "base_heat": 95,
     "updated": "2026-12-04",
     "tags": [
       "景點",
@@ -1596,8 +1596,8 @@
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
-    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNNGhtS0pHR3dpY3hIX3dnbWR4MlAwODZoOVRSNkViQUx1aGFjcmVMZy1tMy03TV9YVktDbDg2OEFpd284V3RBakxTSlFfTzNZcHU3TEZDQXhXbG9IVUtLQ2lGb2ZiaWotN0hB?oc=5"
+    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
+    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVTlaSzh5UXBQbzlGMmZVNEdKMkZfNVJIZ0RWQnp4M0gwRHZ0eF9saGx6RUhPNUxlWDZBQXluMVhuQ2p0WjFha1FWUC1YWUlqX2FiMnRVT0FXSkNSa3FqSjFpelluU2hVQ2FhLTlfR1FoSjZ4dkxfbl9OR2N4eDBBYUxZWXB1SFY2N1pLdVpBMFVRTzFvNzBvRFdQQWdZeXA1U3llbUdVUGFnLW1mQVZlNjBCQVI5bmlyNXVkMVR0NFpiYkNsTklvc1B2akt4QW1fOU9ncV9JWkVna1ZYeWc5OTJ0emphLUxoQnhKbEZ0cFdXVFFqY3g5VWMya3FWV3RvYWN5YnNNQUpKUGJBNko0S1g4T2oyYzBLbjd2NC1OenliVUJvbU9jM1pIZ3JUWVV6aEFtTnowWGc?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_376490000A_000357",
@@ -1731,7 +1731,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-27",
+    "updated": "2026-12-04",
     "tags": [
       "親子",
       "產業",
@@ -1756,7 +1756,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "戶外",
@@ -1766,7 +1766,7 @@
     "place": "雲林縣 10009 古坑鄉 10009070 646 雲林縣古坑鄉",
     "q": "雲林縣 10009 古坑鄉 10009070 646 雲林縣古坑鄉",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZQlp3RE1jTTZKV3ZrMWdaRDVNYjJ6TFNXaUJPemRIUFR3TkxOamNmOUNqRUVRRVRpOS1YRmRaZmlzN0VDeEt2UHh5ajJlZWJGbkE?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hMHQtYkxZUnJrRlNjSnNQUFljSEplNHZkc1Q2bTdiYmx2YXJ2TGluTHFhUzd4LWpyWVRhMEktaGZvMnI0TXFacDg3RDhNS0xLbVhWcjhna1Npa1ZOclNydVU0WjVRbmJCMVFacHVDZFdWNy1LeXRvYWpxNnI2dw?oc=5"
   },
   {
     "id": "social-auto-tainan-attraction-874",
@@ -1812,6 +1812,52 @@
     "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UcFZLNDMxMzl1TEg2MlBGdm5DclFCUjRWNnVFZnBWcXYydGNuNGhhX0tQa0Q4YWI2V3J3SElmcHFtbmFjUkpkM2N5MkdOZE93ek5VeWRXYk45cnN2VndlLWI5Q2V0dEtj?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RUjVYdktHWWJta2FZWVFJVjhBRkw1UGJzcUpoSTVlZTJ3VVd3RXpGRFZwNEJhNEpoN2IxbnZ6NzNWMFVwSEZNWm1jMlpSTTU0N0FESWpuUnlBMjNfbG1WblVLNA?oc=5"
+  },
+  {
+    "id": "social-auto-tourism-attraction-Attraction_376490000A_000325",
+    "city": "雲林",
+    "name": "斗六車站",
+    "e": "🔥",
+    "type": "景點",
+    "src": "社群",
+    "signals": {
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
+    },
+    "base_heat": 75,
+    "updated": "2026-12-04",
+    "tags": [
+      "景點",
+      "網路熱門"
+    ],
+    "place": "雲林縣 10009 斗六市 10009010 640 斗六市信義里民生路187號",
+    "q": "雲林縣 10009 斗六市 10009010 640 斗六市信義里民生路187號",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1heTNONTY5M1VwNXZkX3R3U1Ewb1JWeTd2QmY2aGdTTTNvSTk2TlQtWEZBSllXWVI5elRnV1JqblRiMzR5cFpTbmxxTUtaRkFPR19mV3BiRmpnYjlGa296aTRWUW1XVWpzNTAyWWdB?oc=5"
+  },
+  {
+    "id": "social-auto-tourism-event-Event_A15011100H_002489",
+    "city": "台南",
+    "name": "2026鯤鯓王平安鹽祭",
+    "e": "🔥",
+    "type": "活動",
+    "src": "社群",
+    "signals": {
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
+    },
+    "base_heat": 75,
+    "updated": "2026-12-04",
+    "tags": [
+      "活動",
+      "網路熱門"
+    ],
+    "place": "臺南市 67000 北門區 67000170 727 蚵寮里976號",
+    "q": "臺南市 67000 北門區 67000170 727 蚵寮里976號",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIcEhjd0Y0VTd5dVFMOXU2eE42VXh4bVp3d0dsaUJzdm5lNVlFdTlYU3kxcWZXZEx3UDlncVB5S1dvQ0gxYUhxUC01NG5CNVJ0?oc=5"
   }
 ]

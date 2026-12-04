@@ -1,33 +1,57 @@
 {
   "version": "2026.12.04-auto",
   "updated": "2026-12-04",
-  "generated_at": "2026-12-04T01:22:58+00:00",
+  "generated_at": "2026-12-04T17:12:18+00:00",
   "stats": {
-    "official": 1406,
-    "social": 68,
+    "official": 1407,
+    "social": 70,
     "expired_removed": 102,
-    "total": 1425
+    "total": 1427
   },
   "items": [
     {
-      "id": "chiayi-city-news-e192a58f4dfa",
+      "id": "chiayi-city-news-18c3e95c8c6e",
       "city": "嘉義",
-      "name": "2026嘉義市國際管樂節12月4日開賣！國際音樂團隊齊聚嘉義邀樂迷共度歲末音樂盛宴",
+      "name": "「CHIAYIBLEND｜小城複方：嘉義市區域設計中心跨界生活展」12月3日登場！",
       "e": "📣",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-11-25",
-      "start": "2026-01-01",
-      "end": "2026-12-30",
+      "updated": "2026-12-04",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
       "tags": [
         "活動",
         "嘉義市政府",
         "市府快報"
       ],
       "place": "嘉義市",
-      "q": "2026嘉義市國際管樂節12月4日開賣！國際音樂團隊齊聚嘉義邀樂迷共度歲末音樂盛宴",
-      "why": "「2026嘉義市國際管樂節」將於12月18日至2027年1月1日熱鬧展開，今年以「全嘉一起飛，Let'sPlayinChiayi」為主題，邀集來自11國的16組團隊及5位音樂大師參與，帶來吹奏樂、爵士樂及行進樂等多元演出。其中，4場室內售票音樂會將於12月4日（五）上午11時於「OPENTIX兩廳院文化生活」正式開賣，另有4場免費索票音樂會，於12月9日（三）上午9時起開放索取，邀請全國樂迷提前規",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=959866",
+      "q": "「CHIAYIBLEND｜小城複方：嘉義市區域設計中心跨界生活展」12月3日登場！",
+      "why": "嘉義市區域設計中心持續以設計串聯城市文化、在地產業與國際創意，讓設計從專業領域走入市民日常，12月3日至12月6日推出四天限定展覽「CHIAYIBLEND｜小城複方：嘉義市區域設計中心跨界生活展」，以「調配（Blend）」為核心概念，呼應舊嘉義菸葉廠過往製菸工藝的配方調製記憶，將歷史廠房轉化為跨界交流、創意激盪的生活場域，邀請民眾走進展覽，感受設計與生活交融的多元樣貌。 嘉義市市長黃敏惠表示，嘉義",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960841",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-3c9ef83a9735",
+      "city": "嘉義",
+      "name": "「眾神攏底嘉」讓傳統信仰走向國際嘉義廟宇數位創新奪MUSE金獎",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-04",
+      "start": "2026-12-04",
+      "end": "2026-12-05",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "「眾神攏底嘉」讓傳統信仰走向國際嘉義廟宇數位創新奪MUSE金獎",
+      "why": "嘉義市政府今（4）日於市府一樓中庭舉辦「嘉義市廟宇文化數位轉型體驗成果展」，以「眾神攏底嘉」為主軸，呈現110年至115年推動宗教文化數位化的階段成果。今年宗教文化數位創新計畫「GodsAreAllHere」更榮獲「2026美國MUSEDesignAwards」概念設計－服務類金獎。嘉義市長黃敏惠出席成果展，與各界貴賓及參與廟宇代表共同見證計畫推動成果及國際獲獎榮耀。 黃敏惠市長表示，「人在、神在",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960838",
       "heat": 93,
       "sources": [
         "官方"
@@ -76,6 +100,78 @@
       "q": "全臺第401座、嘉市第11座靜思閱讀書軒啟用博愛國小打造書香校園陪伴學童成長",
       "why": "為深耕校園閱讀、陶冶學生品格，嘉義市博愛國小今（3）日舉行「靜思閱讀書軒」啟用典禮，由市長黃敏惠與信義企業集團創辦人周俊吉共同出席見證。該書軒為全臺第401座、嘉義市第11座，在市府長期補助整建圖書館空間及企業、民間團體共同支持下，打造優質校園閱讀環境，為孩子開啟更豐富的閱讀天地。 黃敏惠市長表示，閱讀是孩子探索世界、拓展視野的重要途徑。目前嘉義市27所國中小藏書逾88萬冊，115年投入約653萬",
       "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960724",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-e05f002f8651",
+      "city": "嘉義",
+      "name": "嘉市建國二村迎新生！黃敏惠市長盼打造嘉義「信義區」邀王偉忠演新劇重現眷村文化",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-04",
+      "start": "2026-12-04",
+      "end": "2026-12-05",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "嘉市建國二村迎新生！黃敏惠市長盼打造嘉義「信義區」邀王偉忠演新劇重現眷村文化",
+      "why": "嘉義市「建國二村」眷村生活文化館第一期工程今（4）日正式完工，嘉義市長黃敏惠與知名製作人王偉忠共同出席典禮，見證嘉義市重要眷村文化場域的再生。黃敏惠市長也預告，明（5）日將推出由王偉忠團隊打造的戶外沉浸式舞台劇《從前有個空軍市場》，搭配「空軍市場・好食光」美食市集，邀請昔日眷村老鄰居與市民朋友一同「回家」，重溫眷村生活記憶與濃厚人情味。 黃敏惠市長表示，建國二村見證臺灣不同族群從相遇到融合的歷程，",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960849",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-f81f37618575",
+      "city": "嘉義",
+      "name": "嘉市興安國小《樂光之舞》登場光雕結合音樂打造校園藝術饗宴",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-04",
+      "start": "2026-12-04",
+      "end": "2026-12-14",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "嘉市興安國小《樂光之舞》登場光雕結合音樂打造校園藝術饗宴",
+      "why": "嘉義市政府近年持續推動「人文第一、科技相佐、精緻創新、國際視野」教育發展綱領，並將美感教育融入校園日常。嘉義市東區興安國小昨(3)日晚間於今年全新落成的活動中心盛大舉辦公共藝術展演《樂光之舞－光雕音樂之夜》，巧妙結合建物純白流線型建築特色、融入國際級光雕藝術設計與校內深耕多年的多元音樂性團隊，為八掌溪畔及湖子內社區帶來一場精彩的視覺與聽覺交織的藝術饗宴，吸引眾多市民與親子到場共襄盛舉。 黃敏惠市長",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960840",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-0a449de73568",
+      "city": "嘉義",
+      "name": "嘉義女中105週年校慶黃敏惠市長：持續培育人才、讓世界看見嘉義",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-04",
+      "start": "2026-12-04",
+      "end": "2026-12-04",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "嘉義女中105週年校慶黃敏惠市長：持續培育人才、讓世界看見嘉義",
+      "why": "國立嘉義女子高級中學今（4）日舉辦「115學年度創校105週年校慶運動大會暨員生消費合作社合作教育活動」，並於同日辦理第九屆傑出校友表揚。嘉義市長黃敏惠出席活動共同歡度校慶，並表示「有嘉義就一定有嘉女」，嘉女百年來培育無數在政治、醫療及各領域發光發熱的傑出校友，是嘉義人共同的驕傲。 黃敏惠市長表示，嘉義女中是嘉義市傑出人才的搖籃，不僅有傑出校友在各行各業發揮影響力，在多元教育發展上也有亮眼表現。今",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960825",
       "heat": 93,
       "sources": [
         "官方"
@@ -172,30 +268,6 @@
       "q": "失智照護走入生活嘉義市「憶嘉人6支箭」展現成果",
       "why": "嘉義市政府衛生局今（26）日上午於衛生局1樓舉辦「115年憶嘉人6支箭成果發表會」，市府團隊攜手嘉義市3家失智共同照護中心及社區合作夥伴，展現「建構守護失智家庭6大創新方案」的年度推動成果，今年更聚焦「居家環境檢視結合家屬VR體驗」及「年輕型失智者社會處方箋」兩大創新主軸，讓失智照護真正「從醫療走向生活、從照顧走向社會參與」。嘉義市政府衛生局廖育瑋局長表示，為讓更多失智個案及家庭照顧者獲得有效協助",
       "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=959975",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-fdbf1ad1e049",
-      "city": "嘉義",
-      "name": "幸福幼兒園新校舍落成嘉義市第三處社區教保資源中心啟用",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-11-26",
-      "start": "2026-11-26",
-      "end": "2026-12-06",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "幸福幼兒園新校舍落成嘉義市第三處社區教保資源中心啟用",
-      "why": "嘉義市教保資源再升級，打造友善育兒新據點！「幸福幼兒園新建校舍暨社區教保資源中心落成典禮」今（26）日舉行。該校舍自2016年美濃地震受損後，歷經多次流標、營建成本上漲及施工安全規劃等挑戰，在市府、財團法人賑災基金會、市議會及地方各界共同努力下，終於完成重建，迎來嶄新風貌。 嘉義市長黃敏惠出席典禮時表示，嘉義市歷經1906年梅山大地震、2016年美濃地震及各種天災人禍，始終展現堅韌的生命力，一次次",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=959998",
       "heat": 93,
       "sources": [
         "官方"
@@ -610,29 +682,6 @@
       ]
     },
     {
-      "id": "chiayi-city-event-f3bf575182c6",
-      "city": "嘉義",
-      "name": "《聲影、劇夢》音樂會",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-04",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "《聲影、劇夢》音樂會",
-      "why": "《聲影、劇夢》音樂會12/5（六）14:30演出團隊｜嘉頌重奏團演出地點｜嘉義市政府文化局音樂廳票務訊息｜售票，請洽年代售票【售票連結】「七種語言、一場夢」本場音樂會匯聚國際男歌手史博偉、女歌手張詩佳、長笛名家毛䕒婧、香港青年鋼琴家蔡俊穎及豎琴演奏家張嘉玲，交織出跨越地域與風格的音樂旅程。曲目涵蓋古典、歌劇、音樂劇、電影配樂與世界音樂，從莫札特、比才、舒伯特",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=959477",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
       "id": "chiayi-city-event-bcdc1ce6eebe",
       "city": "嘉義",
       "name": "「2026家將藝術節：裝將ē囡仔」",
@@ -840,29 +889,6 @@
       "q": "手捧圓月半導體：lololol、eteam雙個展",
       "why": "「手捧圓月半導體：lololol、eteam雙個展」為台北藝術組織lololol（張欣、林亭君）以及紐約藝術團隊eteam（范善嘉、莫翰杰）兩組藝術家團隊的雙個展計畫，透過對日常事物的觀察，探索數位裝置及其元件可能的未來樣貌，進而探討當代建築結構、半導體與電路如何成為表達形式，反映出權力階層、認知歷程，以及人類與自然環境的關係。2023年eteam與lolo",
       "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958362",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-b25cf2d53289",
-      "city": "嘉義",
-      "name": "村子戲《從前有個空軍市場》",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-04",
-      "start": "2026-12-05",
-      "end": "2026-12-05",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "村子戲《從前有個空軍市場》",
-      "why": "從前從前，在嘉義有一個熱鬧的空軍市場⋯⋯​你知道什麼是「狐狸冰」嗎？又是否記得，從前市場裡此起彼落的叫賣聲，以及街坊鄰居熟悉的身影？​民國38年，空軍軍眷遷居嘉義，在這片土地落地生根，逐漸形成八百多戶的建國二村。而村子裡最熱鬧的地方，就屬一旁的空軍市場！​這裡有熱騰騰的麵店、總在吵架的包子店、推著針線車四處服務的阿姨，還有讓人好奇的「狐狸冰」！一個個攤位、一",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=960596",
       "heat": 86,
       "sources": [
         "官方"
@@ -1176,7 +1202,7 @@
       "e": "🏭",
       "type": "觀光工廠",
       "src": "官方",
-      "updated": "2026-11-27",
+      "updated": "2026-12-04",
       "tags": [
         "親子",
         "產業",
@@ -1199,7 +1225,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-11-27",
+      "social_updated": "2026-12-04",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpMllFeGRwVkQ4b3c1QVBzQ29qZHRMRkYwTWdMQkJmREw4czczSktPaG9sUE1hVkR5UEduZ3hZWkJMQWs5QlZ1cFJxZXdYYkVT?oc=5"
     },
@@ -9844,7 +9870,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2025-09-16",
+      "updated": "2026-12-04",
       "tags": [
         "景點"
       ],
@@ -11323,14 +11349,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
+        "recent_mentions": 2,
         "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "repeat_recommendations": 1
       },
-      "social_heat": 58,
+      "social_heat": 60,
       "social_updated": "2026-12-04",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9aR19iOTFISExBRi1JbmE5dmVqSUZVemdycF85eGZ1WDRZTGVHY3poUzB5LUd0a21fazlVbTAtS0RFdjVWX0ZObUVtWEt0MHJSYWxyMEVFN3V0UTc3ZDRrZWlFdw?oc=5"
+      "social_why": "最近30天公開旅遊文章提及2次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1saGhWaWRIdTd4MUJVeld5OXBLeVVYMHhjbTF4MldqY2xnY084RzFOOVczMDZIQmkxdlpXOUY0T0JPQVJzNDNOY1Z6UGt3bWY5OWR2dXRHNGtlQmVfcXF5SklNVQ?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_395000000A_000590",
@@ -14853,7 +14879,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-02",
+      "updated": "2026-12-04",
       "tags": [
         "景點",
         "網路熱門"
@@ -14868,14 +14894,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
-      "social_updated": "2026-12-02",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5blRQN0FVeWhBMVVtTXY5cmZTMWZTczBmbW9TZ0FTUTQ5aWpfb1UwaUd6QXdneWptSjlpSkRDQXktTzd0VU9jVzVDMW9EeTlLRnhpcExR?oc=5"
+      "social_heat": 58,
+      "social_updated": "2026-12-04",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdUJDR3NsTk9VcmNVdDFLdnhJR0lBMFlWbFhDQ2xnNTVYY0VWemp0SFhiQ1Z2UGFUZDZfemFySXkzRHZ6dEdBVEo3dFF6T1RXRFd1WlRmeDRGYU9tUG5STjIwcTJZUkhQSkxpQkJsejZ1eFF4Q2JRblFTWU9Yc3RJWDQ1TDBEenltOGc?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_A15010800H_000187",
@@ -14983,13 +15009,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
+      "social_heat": 58,
       "social_updated": "2026-12-04",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGdnQkgyNFhjTW5kOWE4N2dYSkFpOWY4VTRfTTNXSzA5Z1BnVmVZRlJuZFRnd3FrbF9jZDBmNmEtVmRKWmV3MEdJblhiZ0pmbFRUWlVxMTh1UzVickIxNExwbkE3M1AwMHJNUHRRUGQzVnBtUDdtTzBrdkFSYzFwVkJWVEtoYVh4SjIwZVNpRi1xdnV5bFJJUFh3?oc=5"
     },
     {
@@ -21276,13 +21302,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 3,
-        "creator_mentions": 3,
-        "repeat_recommendations": 2
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 65,
+      "social_heat": 62,
       "social_updated": "2026-12-04",
-      "social_why": "最近30天公開旅遊文章提及3次，來自3個來源",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdzRZQ1FfZmhlT2V0OHdxTjdEVDFFVEx3bVBBWTJ3aTZEZVlSRG43dTZoSVBNOEp5Zm5RdUxSNmNscDg5Q3N5a2pNNVhOel82?oc=5"
     },
     {
@@ -22237,9 +22263,10 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-01",
+      "updated": "2026-12-04",
       "tags": [
-        "景點"
+        "景點",
+        "網路熱門"
       ],
       "place": "雲林縣 10009 斗六市 10009010 640 斗六市信義里民生路187號",
       "q": "雲林縣 10009 斗六市 10009010 640 斗六市信義里民生路187號",
@@ -22247,8 +22274,18 @@
       "url": "",
       "heat": 72,
       "sources": [
-        "官方"
-      ]
+        "官方",
+        "社群"
+      ],
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "social_heat": 58,
+      "social_updated": "2026-12-04",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1heTNONTY5M1VwNXZkX3R3U1Ewb1JWeTd2QmY2aGdTTTNvSTk2TlQtWEZBSllXWVI5elRnV1JqblRiMzR5cFpTbmxxTUtaRkFPR19mV3BiRmpnYjlGa296aTRWUW1XVWpzNTAyWWdB?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000214",
@@ -24404,7 +24441,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-03",
+      "updated": "2026-12-04",
       "tags": [
         "景點",
         "戶外",
@@ -24426,9 +24463,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-03",
+      "social_updated": "2026-12-04",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZQlp3RE1jTTZKV3ZrMWdaRDVNYjJ6TFNXaUJPemRIUFR3TkxOamNmOUNqRUVRRVRpOS1YRmRaZmlzN0VDeEt2UHh5ajJlZWJGbkE?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hMHQtYkxZUnJrRlNjSnNQUFljSEplNHZkc1Q2bTdiYmx2YXJ2TGluTHFhUzd4LWpyWVRhMEktaGZvMnI0TXFacDg3RDhNS0xLbVhWcjhna1Npa1ZOclNydVU0WjVRbmJCMVFacHVDZFdWNy1LeXRvYWpxNnI2dw?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000320",
@@ -26071,14 +26108,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 3,
-        "creator_mentions": 3,
-        "repeat_recommendations": 2
+        "recent_mentions": 4,
+        "creator_mentions": 4,
+        "repeat_recommendations": 3
       },
-      "social_heat": 65,
+      "social_heat": 69,
       "social_updated": "2026-12-04",
-      "social_why": "最近30天公開旅遊文章提及3次，來自3個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNNGhtS0pHR3dpY3hIX3dnbWR4MlAwODZoOVRSNkViQUx1aGFjcmVMZy1tMy03TV9YVktDbDg2OEFpd284V3RBakxTSlFfTzNZcHU3TEZDQXhXbG9IVUtLQ2lGb2ZiaWotN0hB?oc=5"
+      "social_why": "最近30天公開旅遊文章提及4次，來自4個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVTlaSzh5UXBQbzlGMmZVNEdKMkZfNVJIZ0RWQnp4M0gwRHZ0eF9saGx6RUhPNUxlWDZBQXluMVhuQ2p0WjFha1FWUC1YWUlqX2FiMnRVT0FXSkNSa3FqSjFpelluU2hVQ2FhLTlfR1FoSjZ4dkxfbl9OR2N4eDBBYUxZWXB1SFY2N1pLdVpBMFVRTzFvNzBvRFdQQWdZeXA1U3llbUdVUGFnLW1mQVZlNjBCQVI5bmlyNXVkMVR0NFpiYkNsTklvc1B2akt4QW1fOU9ncV9JWkVna1ZYeWc5OTJ0emphLUxoQnhKbEZ0cFdXVFFqY3g5VWMya3FWV3RvYWN5YnNNQUpKUGJBNko0S1g4T2oyYzBLbjd2NC1OenliVUJvbU9jM1pIZ3JUWVV6aEFtTnowWGc?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000162",
@@ -29812,7 +29849,7 @@
       "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
       "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
       "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UcFZLNDMxMzl1TEg2MlBGdm5DclFCUjRWNnVFZnBWcXYydGNuNGhhX0tQa0Q4YWI2V3J3SElmcHFtbmFjUkpkM2N5MkdOZE93ek5VeWRXYk45cnN2VndlLWI5Q2V0dEtj?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RUjVYdktHWWJta2FZWVFJVjhBRkw1UGJzcUpoSTVlZTJ3VVd3RXpGRFZwNEJhNEpoN2IxbnZ6NzNWMFVwSEZNWm1jMlpSTTU0N0FESWpuUnlBMjNfbG1WblVLNA?oc=5",
       "heat": 62,
       "sources": [
         "社群"
@@ -30047,6 +30084,32 @@
       "q": "臺南市 67000 中西區 67000370 700",
       "why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzcDZ2S3ZYNTNBWlg0TjZNUENDMWhSQ012eXZwVVY5VkE1SzlBYU1DdmdYYlB6LXRLZVR5V1VHWGpSWnVKTVhjLUtqVjdleEFTTXJKWk1kNUx2clhLUnp4LVdsWUdCZVNs?oc=5",
+      "heat": 58,
+      "sources": [
+        "社群"
+      ]
+    },
+    {
+      "id": "social-auto-tourism-event-Event_A15011100H_002489",
+      "city": "台南",
+      "name": "2026鯤鯓王平安鹽祭",
+      "e": "🔥",
+      "type": "活動",
+      "src": "社群",
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "updated": "2026-12-04",
+      "tags": [
+        "活動",
+        "網路熱門"
+      ],
+      "place": "臺南市 67000 北門區 67000170 727 蚵寮里976號",
+      "q": "臺南市 67000 北門區 67000170 727 蚵寮里976號",
+      "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBIcEhjd0Y0VTd5dVFMOXU2eE42VXh4bVp3d0dsaUJzdm5lNVlFdTlYU3kxcWZXZEx3UDlncVB5S1dvQ0gxYUhxUC01NG5CNVJ0?oc=5",
       "heat": 58,
       "sources": [
         "社群"
