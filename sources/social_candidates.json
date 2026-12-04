@@ -373,7 +373,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "文化",
@@ -686,7 +686,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "網路熱門"
@@ -1185,7 +1185,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "網路熱門"
@@ -1392,19 +1392,19 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 3,
+      "creator_mentions": 3,
+      "repeat_recommendations": 2
     },
-    "base_heat": 82,
-    "updated": "2026-12-03",
+    "base_heat": 89,
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "網路熱門"
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市太平路",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市太平路",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdzRZQ1FfZmhlT2V0OHdxTjdEVDFFVEx3bVBBWTJ3aTZEZVlSRG43dTZoSVBNOEp5Zm5RdUxSNmNscDg5Q3N5a2pNNVhOel82?oc=5"
   },
   {
@@ -1514,7 +1514,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "戶外",
@@ -1539,7 +1539,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "戶外",
@@ -1563,7 +1563,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "戶外",
@@ -1583,12 +1583,12 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 3,
+      "creator_mentions": 3,
+      "repeat_recommendations": 2
     },
-    "base_heat": 82,
-    "updated": "2026-12-03",
+    "base_heat": 89,
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "文化",
@@ -1596,8 +1596,8 @@
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jX1l3VVZSN19UeFRSeXhFR09ndlF6a1FvYkxuQ3o3cTByLWFkT2tJNzYzeXNfQ0tRNHF2S3VodWQtUkxoa18yNUFXNnNpaGhYTmJ4dFpub1JfeDE5T1VlRG9CamRHR3RfVzRERFd5eUpPZTU4RGZnUWNqeTV3UQ?oc=5"
+    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNNGhtS0pHR3dpY3hIX3dnbWR4MlAwODZoOVRSNkViQUx1aGFjcmVMZy1tMy03TV9YVktDbDg2OEFpd284V3RBakxTSlFfTzNZcHU3TEZDQXhXbG9IVUtLQ2lGb2ZiaWotN0hB?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_376490000A_000357",
@@ -1659,7 +1659,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "戶外",
@@ -1683,7 +1683,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "活動",
       "網路熱門"
@@ -1706,7 +1706,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "景點",
       "戶外",
@@ -1804,7 +1804,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "tags": [
       "活動",
       "網路熱門"
