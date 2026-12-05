@@ -1,12 +1,12 @@
 {
   "version": "2026.12.05-auto",
   "updated": "2026-12-05",
-  "generated_at": "2026-12-05T08:17:21+00:00",
+  "generated_at": "2026-12-05T17:21:50+00:00",
   "stats": {
-    "official": 1418,
+    "official": 1419,
     "social": 72,
     "expired_removed": 102,
-    "total": 1439
+    "total": 1440
   },
   "items": [
     {
@@ -196,6 +196,30 @@
       "q": "嘉市興安國小《樂光之舞》登場光雕結合音樂打造校園藝術饗宴",
       "why": "嘉義市政府近年持續推動「人文第一、科技相佐、精緻創新、國際視野」教育發展綱領，並將美感教育融入校園日常。嘉義市東區興安國小昨(3)日晚間於今年全新落成的活動中心盛大舉辦公共藝術展演《樂光之舞－光雕音樂之夜》，巧妙結合建物純白流線型建築特色、融入國際級光雕藝術設計與校內深耕多年的多元音樂性團隊，為八掌溪畔及湖子內社區帶來一場精彩的視覺與聽覺交織的藝術饗宴，吸引眾多市民與親子到場共襄盛舉。 黃敏惠市長",
       "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960840",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-a471b59cc5e1",
+      "city": "嘉義",
+      "name": "嘉市跨年第二波卡司重磅揭曉！雙金主持攜手眾星迎接2027",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-06",
+      "start": "2026-01-01",
+      "end": "2026-12-31",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "嘉市跨年第二波卡司重磅揭曉！雙金主持攜手眾星迎接2027",
+      "why": "嘉義市跨年星光再掀熱潮！「迎接2027嘉義市跨年晚會」將於12月31日晚間6時在嘉義市立體育場盛大登場，繼首波卡司公布後，第二波演出陣容正式揭曉！邀請深受各世代喜愛的「國民姑丈」羅時豐、以細膩嗓音唱出無數動人情歌的梁文音，以及創作歌手Sabrina胡恂舞、人氣男團Saturnday、RAY黃霆睿、ACE等人氣藝人接力登台，從經典金曲、療癒情歌到新生代音樂創作，打造跨世代的音樂盛宴。 今年晚會主持陣",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960973",
       "heat": 93,
       "sources": [
         "官方"
@@ -21544,13 +21568,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
+      "social_heat": 58,
       "social_updated": "2026-12-05",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdzRZQ1FfZmhlT2V0OHdxTjdEVDFFVEx3bVBBWTJ3aTZEZVlSRG43dTZoSVBNOEp5Zm5RdUxSNmNscDg5Q3N5a2pNNVhOel82?oc=5"
     },
     {
@@ -22527,7 +22551,7 @@
       "social_heat": 58,
       "social_updated": "2026-12-05",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ITmJRU1Bud3JTbDZ0S2tiWGphdnNQcTNnTE1pR01hUC15cWN6Vlh0NTRBTUktdU1hSXFVYm51Wm42aUxKRllBajJPWU1TeGRuUjYwNkJJbDgwb2tTbHpnZmEtTmt5WHA5LXZpYTZn?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWUc4VU9YWGNvR0huMWxLV3gwcGpYNDIxS2VvMTJOOFdhaE1xb3hvRU9LaV85VDJYekxTVU4wbW4xMVZhbDd1VkVTT19wTlowc0ZUMmhSNnVEYkphb0Rpd3Nnc0pocGF0?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000214",
@@ -26357,7 +26381,7 @@
       "social_heat": 65,
       "social_updated": "2026-12-05",
       "social_why": "最近30天公開旅遊文章提及3次，來自3個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZVVKSFQ4ZEtaajlzTG8tN1F5ZFlxd2owaF9IVzBYTzZwQmpUdnhnNGZJenJmS0E1c3o0c1p1Ti0xMFItdFBUSFBKanhmV1gzSlhyX2VZRW10ZHBMQ1JSVEVLNmRxQzJFaGg4?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNNGhtS0pHR3dpY3hIX3dnbWR4MlAwODZoOVRSNkViQUx1aGFjcmVMZy1tMy03TV9YVktDbDg2OEFpd284V3RBakxTSlFfTzNZcHU3TEZDQXhXbG9IVUtLQ2lGb2ZiaWotN0hB?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000162",

@@ -1392,11 +1392,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
+    "base_heat": 75,
     "updated": "2026-12-05",
     "tags": [
       "景點",
@@ -1404,7 +1404,7 @@
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市太平路",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市太平路",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdzRZQ1FfZmhlT2V0OHdxTjdEVDFFVEx3bVBBWTJ3aTZEZVlSRG43dTZoSVBNOEp5Zm5RdUxSNmNscDg5Q3N5a2pNNVhOel82?oc=5"
   },
   {
@@ -1597,7 +1597,7 @@
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "why": "最近30天公開旅遊文章提及3次，來自3個來源",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZVVKSFQ4ZEtaajlzTG8tN1F5ZFlxd2owaF9IVzBYTzZwQmpUdnhnNGZJenJmS0E1c3o0c1p1Ti0xMFItdFBUSFBKanhmV1gzSlhyX2VZRW10ZHBMQ1JSVEVLNmRxQzJFaGg4?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNNGhtS0pHR3dpY3hIX3dnbWR4MlAwODZoOVRSNkViQUx1aGFjcmVMZy1tMy03TV9YVktDbDg2OEFpd284V3RBakxTSlFfTzNZcHU3TEZDQXhXbG9IVUtLQ2lGb2ZiaWotN0hB?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_376490000A_000357",
@@ -1835,7 +1835,7 @@
     "place": "雲林縣 10009 斗六市 10009010 640 斗六市信義里民生路187號",
     "q": "雲林縣 10009 斗六市 10009010 640 斗六市信義里民生路187號",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ITmJRU1Bud3JTbDZ0S2tiWGphdnNQcTNnTE1pR01hUC15cWN6Vlh0NTRBTUktdU1hSXFVYm51Wm42aUxKRllBajJPWU1TeGRuUjYwNkJJbDgwb2tTbHpnZmEtTmt5WHA5LXZpYTZn?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWUc4VU9YWGNvR0huMWxLV3gwcGpYNDIxS2VvMTJOOFdhaE1xb3hvRU9LaV85VDJYekxTVU4wbW4xMVZhbDd1VkVTT19wTlowc0ZUMmhSNnVEYkphb0Rpd3Nnc0pocGF0?oc=5"
   },
   {
     "id": "social-auto-tourism-event-Event_A15011100H_002489",
