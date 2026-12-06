@@ -1180,19 +1180,19 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-12-05",
+    "base_heat": 82,
+    "updated": "2026-12-06",
     "tags": [
       "景點",
       "網路熱門"
     ],
     "place": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
     "q": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGdnQkgyNFhjTW5kOWE4N2dYSkFpOWY4VTRfTTNXSzA5Z1BnVmVZRlJuZFRnd3FrbF9jZDBmNmEtVmRKWmV3MEdJblhiZ0pmbFRUWlVxMTh1UzVickIxNExwbkE3M1AwMHJNUHRRUGQzVnBtUDdtTzBrdkFSYzFwVkJWVEtoYVh4SjIwZVNpRi1xdnV5bFJJUFh3?oc=5"
   },
   {
@@ -1397,7 +1397,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "tags": [
       "景點",
       "網路熱門"
@@ -1514,7 +1514,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "tags": [
       "景點",
       "戶外",
@@ -1539,7 +1539,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "tags": [
       "景點",
       "戶外",
@@ -1563,7 +1563,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "tags": [
       "景點",
       "戶外",
@@ -1588,7 +1588,7 @@
       "repeat_recommendations": 2
     },
     "base_heat": 89,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "tags": [
       "景點",
       "文化",
@@ -1597,7 +1597,7 @@
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "why": "最近30天公開旅遊文章提及3次，來自3個來源",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNNGhtS0pHR3dpY3hIX3dnbWR4MlAwODZoOVRSNkViQUx1aGFjcmVMZy1tMy03TV9YVktDbDg2OEFpd284V3RBakxTSlFfTzNZcHU3TEZDQXhXbG9IVUtLQ2lGb2ZiaWotN0hB?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZVVKSFQ4ZEtaajlzTG8tN1F5ZFlxd2owaF9IVzBYTzZwQmpUdnhnNGZJenJmS0E1c3o0c1p1Ti0xMFItdFBUSFBKanhmV1gzSlhyX2VZRW10ZHBMQ1JSVEVLNmRxQzJFaGg4?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_376490000A_000357",
@@ -1756,7 +1756,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "tags": [
       "景點",
       "戶外",
@@ -1799,19 +1799,19 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-12-05",
+    "base_heat": 82,
+    "updated": "2026-12-06",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RUjVYdktHWWJta2FZWVFJVjhBRkw1UGJzcUpoSTVlZTJ3VVd3RXpGRFZwNEJhNEpoN2IxbnZ6NzNWMFVwSEZNWm1jMlpSTTU0N0FESWpuUnlBMjNfbG1WblVLNA?oc=5"
   },
   {
@@ -1827,7 +1827,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "tags": [
       "景點",
       "網路熱門"
@@ -1850,7 +1850,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "tags": [
       "活動",
       "網路熱門"
@@ -1873,7 +1873,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "tags": [
       "活動",
       "嘉義市政府",
@@ -1898,7 +1898,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "tags": [
       "親子",
       "網路熱門"
@@ -1907,5 +1907,52 @@
     "q": "704 臺南市北區成功路148號",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5wc08tUDhEc21teld5Rkg2UUJBbjZNRWVJVUdUS1hRR3VBUjRDeHdPSWgtTEJ2R3BRTDJuNi1ieDRSWXVuZ09TcXl3?oc=5"
+  },
+  {
+    "id": "social-auto-tourism-attraction-Attraction_376600000A_000064",
+    "city": "嘉義",
+    "name": "嘉義市立美術館",
+    "e": "🔥",
+    "type": "景點",
+    "src": "社群",
+    "signals": {
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
+    },
+    "base_heat": 75,
+    "updated": "2026-12-06",
+    "tags": [
+      "景點",
+      "文化",
+      "網路熱門"
+    ],
+    "place": "嘉義市 10020 西區 10020020 600 廣寧街101號",
+    "q": "嘉義市 10020 西區 10020020 600 廣寧街101號",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lNW9rZklQaDZjVzZILVY1RVN5bGdkajNFZjF3NW5nbU9KRjlXSXh4dnZ2TGNOaUctZXpmenIySWF4RGV0RHVMUXhsMU5XZ0JSYVEwQkI5MU1YT1FGc1FF?oc=5"
+  },
+  {
+    "id": "social-auto-tourism-attraction-Attraction_395000000A_001354",
+    "city": "台南",
+    "name": "民治市政中心",
+    "e": "🔥",
+    "type": "景點",
+    "src": "社群",
+    "signals": {
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
+    },
+    "base_heat": 75,
+    "updated": "2026-12-06",
+    "tags": [
+      "景點",
+      "網路熱門"
+    ],
+    "place": "臺南市 67000 新營區 67000010 730 民治路36號",
+    "q": "臺南市 67000 新營區 67000010 730 民治路36號",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9EaVRCdEctcmEwbjNDdks1X1hRaVYzc0FvMmVaQ2Y3V3BoRWFkOFNzUGR4WTlUVWZHS0RxZlZzb3dVTUE4ZUZILQ?oc=5"
   }
 ]
