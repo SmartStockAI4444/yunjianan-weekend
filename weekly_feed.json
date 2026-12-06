@@ -1,12 +1,12 @@
 {
   "version": "2026.12.06-auto",
   "updated": "2026-12-06",
-  "generated_at": "2026-12-06T08:00:33+00:00",
+  "generated_at": "2026-12-06T17:19:41+00:00",
   "stats": {
     "official": 1415,
-    "social": 74,
+    "social": 75,
     "expired_removed": 104,
-    "total": 1436
+    "total": 1437
   },
   "items": [
     {
@@ -15205,13 +15205,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
+      "social_heat": 58,
       "social_updated": "2026-12-06",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGdnQkgyNFhjTW5kOWE4N2dYSkFpOWY4VTRfTTNXSzA5Z1BnVmVZRlJuZFRnd3FrbF9jZDBmNmEtVmRKWmV3MEdJblhiZ0pmbFRUWlVxMTh1UzVickIxNExwbkE3M1AwMHJNUHRRUGQzVnBtUDdtTzBrdkFSYzFwVkJWVEtoYVh4SjIwZVNpRi1xdnV5bFJJUFh3?oc=5"
     },
     {
@@ -21498,13 +21498,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
-        "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 58,
+      "social_heat": 62,
       "social_updated": "2026-12-06",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdzRZQ1FfZmhlT2V0OHdxTjdEVDFFVEx3bVBBWTJ3aTZEZVlSRG43dTZoSVBNOEp5Zm5RdUxSNmNscDg5Q3N5a2pNNVhOel82?oc=5"
     },
     {
@@ -26304,13 +26304,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 3,
-        "creator_mentions": 3,
-        "repeat_recommendations": 2
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 65,
+      "social_heat": 62,
       "social_updated": "2026-12-06",
-      "social_why": "最近30天公開旅遊文章提及3次，來自3個來源",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZVVKSFQ4ZEtaajlzTG8tN1F5ZFlxd2owaF9IVzBYTzZwQmpUdnhnNGZJenJmS0E1c3o0c1p1Ti0xMFItdFBUSFBKanhmV1gzSlhyX2VZRW10ZHBMQ1JSVEVLNmRxQzJFaGg4?oc=5"
     },
     {
@@ -30037,32 +30037,6 @@
       ]
     },
     {
-      "id": "social-auto-tourism-event-Event_395000000A_008173",
-      "city": "台南",
-      "name": "2026台南萌市力",
-      "e": "🔥",
-      "type": "活動",
-      "src": "社群",
-      "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
-      },
-      "updated": "2026-12-06",
-      "tags": [
-        "活動",
-        "網路熱門"
-      ],
-      "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-      "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-      "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RUjVYdktHWWJta2FZWVFJVjhBRkw1UGJzcUpoSTVlZTJ3VVd3RXpGRFZwNEJhNEpoN2IxbnZ6NzNWMFVwSEZNWm1jMlpSTTU0N0FESWpuUnlBMjNfbG1WblVLNA?oc=5",
-      "heat": 62,
-      "sources": [
-        "社群"
-      ]
-    },
-    {
       "id": "social-auto-tourism-event-Event_395000000A_008093",
       "city": "台南",
       "name": "2026 水交社晴空藝術節",
@@ -30135,6 +30109,58 @@
       "q": "臺南市 67000 柳營區 67000040 736 德元埤荷蘭村",
       "why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuV0dnU01mTjY2TEI3NnBPX1duZ3o0aHZnZjZfbWtPRkpHbG1hdnBhR2ZMWXpHNzhmQy14SHMwb3Y3b1lUdTIzck8waGxvMTdTWnFHSVlhUE8ySWpwX2FpdEgwaXdIcE81?oc=5",
+      "heat": 58,
+      "sources": [
+        "社群"
+      ]
+    },
+    {
+      "id": "social-auto-tourism-event-Event_395000000A_007632",
+      "city": "台南",
+      "name": "2026台南聖誕燈節",
+      "e": "🔥",
+      "type": "活動",
+      "src": "社群",
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "updated": "2026-12-06",
+      "tags": [
+        "活動",
+        "網路熱門"
+      ],
+      "place": "臺南市 67000 中西區 67000370 700",
+      "q": "臺南市 67000 中西區 67000370 700",
+      "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NmNhU3I5SV9KdDJKLW5jZ01qMGxpTXNPZzJQOWNVS1h5U2V0TnBLLVNzTlk3QWZoNVA0VWVGdmxjM292SkpfX01keDVkZWNzdUxLRmZxbl90Y1EtdjJQZlZ6QQ?oc=5",
+      "heat": 58,
+      "sources": [
+        "社群"
+      ]
+    },
+    {
+      "id": "social-auto-tourism-event-Event_395000000A_008173",
+      "city": "台南",
+      "name": "2026台南萌市力",
+      "e": "🔥",
+      "type": "活動",
+      "src": "社群",
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "updated": "2026-12-06",
+      "tags": [
+        "活動",
+        "網路熱門"
+      ],
+      "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
+      "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
+      "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RUjVYdktHWWJta2FZWVFJVjhBRkw1UGJzcUpoSTVlZTJ3VVd3RXpGRFZwNEJhNEpoN2IxbnZ6NzNWMFVwSEZNWm1jMlpSTTU0N0FESWpuUnlBMjNfbG1WblVLNA?oc=5",
       "heat": 58,
       "sources": [
         "社群"
