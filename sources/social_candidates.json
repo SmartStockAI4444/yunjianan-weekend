@@ -1180,19 +1180,19 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
-    "updated": "2026-12-08",
+    "base_heat": 75,
+    "updated": "2026-12-09",
     "tags": [
       "景點",
       "網路熱門"
     ],
     "place": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
     "q": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGdnQkgyNFhjTW5kOWE4N2dYSkFpOWY4VTRfTTNXSzA5Z1BnVmVZRlJuZFRnd3FrbF9jZDBmNmEtVmRKWmV3MEdJblhiZ0pmbFRUWlVxMTh1UzVickIxNExwbkE3M1AwMHJNUHRRUGQzVnBtUDdtTzBrdkFSYzFwVkJWVEtoYVh4SjIwZVNpRi1xdnV5bFJJUFh3?oc=5"
   },
   {
@@ -1397,7 +1397,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "tags": [
       "景點",
       "網路熱門"
@@ -1588,7 +1588,7 @@
       "repeat_recommendations": 2
     },
     "base_heat": 89,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "tags": [
       "景點",
       "文化",
@@ -1799,19 +1799,19 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 3,
+      "creator_mentions": 3,
+      "repeat_recommendations": 2
     },
-    "base_heat": 75,
-    "updated": "2026-12-08",
+    "base_heat": 89,
+    "updated": "2026-12-09",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RUjVYdktHWWJta2FZWVFJVjhBRkw1UGJzcUpoSTVlZTJ3VVd3RXpGRFZwNEJhNEpoN2IxbnZ6NzNWMFVwSEZNWm1jMlpSTTU0N0FESWpuUnlBMjNfbG1WblVLNA?oc=5"
   },
   {
@@ -1850,7 +1850,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "tags": [
       "活動",
       "網路熱門"
@@ -1898,7 +1898,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "tags": [
       "親子",
       "網路熱門"
@@ -1945,7 +1945,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "tags": [
       "景點",
       "網路熱門"
@@ -1968,7 +1968,7 @@
       "repeat_recommendations": 2
     },
     "base_heat": 89,
-    "updated": "2026-12-08",
+    "updated": "2026-12-09",
     "tags": [
       "活動",
       "網路熱門"
