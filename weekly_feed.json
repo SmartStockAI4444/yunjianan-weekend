@@ -1,350 +1,14 @@
 {
   "version": "2026.12.09-auto",
   "updated": "2026-12-09",
-  "generated_at": "2026-12-09T11:53:10+00:00",
+  "generated_at": "2026-12-09T23:36:05+00:00",
   "stats": {
-    "official": 1410,
-    "social": 75,
+    "official": 1386,
+    "social": 76,
     "expired_removed": 106,
-    "total": 1432
+    "total": 1408
   },
   "items": [
-    {
-      "id": "chiayi-city-news-748e62a126b7",
-      "city": "嘉義",
-      "name": "2026嘉義市國際管樂節走進嘉義城市日常！首推城市演出計畫，讓音樂驚喜遍布街角",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-05",
-      "start": "2026-01-01",
-      "end": "2026-12-20",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "2026嘉義市國際管樂節走進嘉義城市日常！首推城市演出計畫，讓音樂驚喜遍布街角",
-      "why": "今年冬天，讓世界的樂聲在嘉義相遇！「2026嘉義市國際管樂節」以「全嘉一起飛，Let'sPlayinChiayi」為主題，將於12月18日至2027年1月1日熱鬧登場。今年活動宣傳影片以嘉義市街頭為主要視覺場景，呈現管樂融入城市生活的熱鬧氛圍，同時首度推出「城市演出計畫」，自12月7日起邀請來自全臺各地的優秀管樂演奏者走進嘉義市特色場域，讓音樂不只在舞臺上發生，更走入街道、店家與旅宿，為城市日常帶",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960958",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-4fd9c8bd1bfb",
-      "city": "嘉義",
-      "name": "23家海外咖啡品牌齊聚嘉義！2026「開嘉・冬日咖啡城」打造國際咖啡文化盛會",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "2026-12-09",
-      "end": "2026-12-12",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "23家海外咖啡品牌齊聚嘉義！2026「開嘉・冬日咖啡城」打造國際咖啡文化盛會",
-      "why": "嘉義市長黃敏惠甫在經濟日報「2026縣市幸福指數大調查」中拿下雙獎，幸福指數排名連續七年全國前4，地方政府施政滿意度達80.9%、排名全國第3，是受到市民信任的幸福城市。這個周末嘉義市再度迎來日本、韓國咖啡職人跨海來「開嘉」！從特色烘焙、世界產地到日本茶文化，12月12日至13日嘉義公園限定登場。 黃敏惠市長表示，嘉義市「開嘉OpenPossibleMarket」市集從2022年開始，連續深耕第5",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961321",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-9d03ca36125e",
-      "city": "嘉義",
-      "name": "「Oh！我的青春十八」嘉義教育志工嘉年華3,120名志工守護校園",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-06",
-      "start": "2026-12-06",
-      "end": "2026-12-16",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "「Oh！我的青春十八」嘉義教育志工嘉年華3,120名志工守護校園",
-      "why": "為感謝教育志工長期無私奉獻，嘉義市政府與嘉義市家長協會今（6）日上午於南興國中舉辦「115年度各級學校教育類志工團隊博覽會」，適逢志工團長聯誼會成立18週年，以「Oh！我的青春十八」為主題。嘉義市長黃敏惠出席肯定志工團隊多年來的付出，並與志工夥伴同跳大會舞、頒發繪畫比賽獎項，以實際行動表達對教育志工的感謝與支持。 黃敏惠市長表示，志工服務的價值在於愛心的傳承與關懷的延續，感謝所有志工夥伴、家長協會",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961026",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-d677a923515c",
-      "city": "嘉義",
-      "name": "「鬧熱滾滾，咱的城市」嘉美館校園藝術扎根計畫成果展登場",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-05",
-      "start": "2026-12-01",
-      "end": "2026-12-13",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "「鬧熱滾滾，咱的城市」嘉美館校園藝術扎根計畫成果展登場",
-      "why": "嘉義市立美術館推動的「校園藝術扎根計畫」邁入第七年，今年以「鬧熱滾滾，咱的城市」為主題，攜手五所學校及五位中南部青年藝術家，從學生熟悉的生活環境與日常經驗出發，透過聲音、植物、建築、色彩及身體感知等多元面向，引導學生展開觀察、採集與創作，將看似平凡的感受轉化為具體作品，讓藝術成為認識環境、表達自我與探索世界的方式。今（5）日於嘉美館4樓文化沙龍舉行成果分享會，嘉義市副市長林瑞彥代表黃敏惠市長出席，",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960967",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-f620008f5b92",
-      "city": "嘉義",
-      "name": "企業攜手嘉義市府實踐文化ESG玉山挹注千萬改造兒童閱覽室",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-02",
-      "start": "2026-12-02",
-      "end": "2026-12-12",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "企業攜手嘉義市府實踐文化ESG玉山挹注千萬改造兒童閱覽室",
-      "why": "為推動兒童閱讀環境升級，打造更友善的親子共讀空間，嘉義市政府攜手玉山金控及玉山志工基金會，共同推動文化局圖書館兒童閱覽室空間改造，並由玉山金控及玉山志工基金會投入約千萬元經費，展現企業參與公共文化建設的實際行動。今（2）日開工祈福典禮由嘉義市長黃敏惠、玉山銀行副總經理林榮華及設計、工程團隊共同出席，正式啟動兒童閱讀空間升級工程。 黃敏惠市長感謝玉山銀行自2007年推動「黃金種子計畫」以來，持續投入",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960609",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-7faeede092e0",
-      "city": "嘉義",
-      "name": "全臺第401座、嘉市第11座靜思閱讀書軒啟用博愛國小打造書香校園陪伴學童成長",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-03",
-      "start": "2026-12-03",
-      "end": "2026-12-13",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "全臺第401座、嘉市第11座靜思閱讀書軒啟用博愛國小打造書香校園陪伴學童成長",
-      "why": "為深耕校園閱讀、陶冶學生品格，嘉義市博愛國小今（3）日舉行「靜思閱讀書軒」啟用典禮，由市長黃敏惠與信義企業集團創辦人周俊吉共同出席見證。該書軒為全臺第401座、嘉義市第11座，在市府長期補助整建圖書館空間及企業、民間團體共同支持下，打造優質校園閱讀環境，為孩子開啟更豐富的閱讀天地。 黃敏惠市長表示，閱讀是孩子探索世界、拓展視野的重要途徑。目前嘉義市27所國中小藏書逾88萬冊，115年投入約653萬",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960724",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-f81f37618575",
-      "city": "嘉義",
-      "name": "嘉市興安國小《樂光之舞》登場光雕結合音樂打造校園藝術饗宴",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-04",
-      "start": "2026-12-04",
-      "end": "2026-12-14",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "嘉市興安國小《樂光之舞》登場光雕結合音樂打造校園藝術饗宴",
-      "why": "嘉義市政府近年持續推動「人文第一、科技相佐、精緻創新、國際視野」教育發展綱領，並將美感教育融入校園日常。嘉義市東區興安國小昨(3)日晚間於今年全新落成的活動中心盛大舉辦公共藝術展演《樂光之舞－光雕音樂之夜》，巧妙結合建物純白流線型建築特色、融入國際級光雕藝術設計與校內深耕多年的多元音樂性團隊，為八掌溪畔及湖子內社區帶來一場精彩的視覺與聽覺交織的藝術饗宴，吸引眾多市民與親子到場共襄盛舉。 黃敏惠市長",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960840",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-a471b59cc5e1",
-      "city": "嘉義",
-      "name": "嘉市跨年第二波卡司重磅揭曉！雙金主持攜手眾星迎接2027",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-06",
-      "start": "2026-01-01",
-      "end": "2026-12-31",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "嘉市跨年第二波卡司重磅揭曉！雙金主持攜手眾星迎接2027",
-      "why": "嘉義市跨年星光再掀熱潮！「迎接2027嘉義市跨年晚會」將於12月31日晚間6時在嘉義市立體育場盛大登場，繼首波卡司公布後，第二波演出陣容正式揭曉！邀請深受各世代喜愛的「國民姑丈」羅時豐、以細膩嗓音唱出無數動人情歌的梁文音，以及創作歌手Sabrina胡恂舞、人氣男團Saturnday、RAY黃霆睿、ACE等人氣藝人接力登台，從經典金曲、療癒情歌到新生代音樂創作，打造跨世代的音樂盛宴。 今年晚會主持陣",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960973",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-bf50bc484586",
-      "city": "嘉義",
-      "name": "嘉義市經典場景躍上國際！《我們的藍調時光》今日Netflix上線",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-03",
-      "start": "2026-12-03",
-      "end": "2026-12-13",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "嘉義市經典場景躍上國際！《我們的藍調時光》今日Netflix上線",
-      "why": "曾於嘉義市取景拍攝的影集《我們的藍調時光》，改編自韓國同名熱門影集，以細膩的群像敘事描繪不同世代的人生故事與情感。本劇日前於2026金馬影展舉行首映，吸引許多劇迷關注。全劇共15集，今（3）日正式在Netflix全集上線，市府邀請民眾追劇時留意熟悉的嘉義場景，跟著劇中畫面重新認識嘉義市，感受影像中的嘉義魅力。 嘉義市長黃敏惠表示，嘉義市雖然不大，卻有著新舊融合的獨特魅力，從別具風格的特色店家到充滿",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960705",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-ac3dc03c1f9b",
-      "city": "嘉義",
-      "name": "從一張餐桌，翻轉一座城市！嘉義市食農教育全齡扎根，永續成果獲肯定",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-07",
-      "start": "2026-12-07",
-      "end": "2026-12-17",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "從一張餐桌，翻轉一座城市！嘉義市食農教育全齡扎根，永續成果獲肯定",
-      "why": "嘉義市政府今（7）日召開115年食農教育推動會第2次會議，為黃敏惠市長任內最後一次的食農教育推動會，感謝各界委員提供專業建議，以及市府團隊跨局處合作，讓食農教育從校園延伸至社區、市場及店家，逐步融入市民日常生活。嘉義市更以「從餐桌驅動城市轉型」計畫，榮獲2026IASE影響力創新獎楷模獎，成為全臺唯一以食農教育為主題獲獎的城市。市長指出，嘉義市整合8大局處資源，推動14項行動策略，年度43項關鍵指",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961127",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-b7b2be51f9b2",
-      "city": "嘉義",
-      "name": "王偉忠《從前有個空軍市場》回嘉首演黃敏惠市長憶眷村歲月感動落淚",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-06",
-      "start": "2026-12-06",
-      "end": "2026-12-16",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "王偉忠《從前有個空軍市場》回嘉首演黃敏惠市長憶眷村歲月感動落淚",
-      "why": "由知名製作人王偉忠團隊為嘉義量身打造的沉浸式戶外舞台劇《從前有個空軍市場》，昨（5）日於眷村生活文化館預定地旁首度演出。嘉義市長黃敏惠也率領市府團隊到場觀賞，透過戲劇與歷史場域的交織，帶領觀眾走進昔日眷村生活，重溫屬於嘉義的城市記憶。演出現場座無虛席，不僅吸引許多曾經歷眷村歲月的民眾，也有不少首次接觸眷村故事的年輕觀眾到場，共同感受舞台劇所承載的深厚情感與歷史記憶。 演出過程中，劇情一幕幕重現昔日",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961023",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-3e472b9a03be",
-      "city": "嘉義",
-      "name": "設計力助攻老店新生！嘉義市五年陪伴36家特色店家改造翻轉新生",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-02",
-      "start": "2026-12-02",
-      "end": "2026-12-12",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "設計力助攻老店新生！嘉義市五年陪伴36家特色店家改造翻轉新生",
-      "why": "嘉義市政府自111年起，推動「嘉義市特色店家形象再造計畫」輔導36家店家與設計團隊合作，從店面空間、品牌識別到商品陳列與服務流程，依照各店的經營需求進行改造。今年從西區傳承三代的醬油廠、中央第二商場的老飯店，到由市集走入實體店面的麵包品牌，都能看見店家如何透過設計，延續自己的經營特色。 嘉義市長黃敏惠表示，嘉義市是一座充滿歷史底蘊與人情溫度的城市，每一間在地老店與特色小店，都是支撐街區生活的重要風",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960603",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-b60e64046ee4",
-      "city": "嘉義",
-      "name": "諸羅山盃邁入第29屆！258隊齊聚嘉義市樂天桃猿蘇俊璋返鄉代言",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-08",
-      "start": "2026-12-08",
-      "end": "2026-12-17",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "諸羅山盃邁入第29屆！258隊齊聚嘉義市樂天桃猿蘇俊璋返鄉代言",
-      "why": "2026年第29屆諸羅山盃國際軟式少年棒球邀請賽將於12月17日至23日登場，邀請賽記者會今（8）日舉行，由嘉義市副市長林瑞彥代表市長黃敏惠出席，並特別邀請自小在嘉義市接受棒球培訓、本屆賽事代言人、中華職棒樂天桃猿隊蘇俊璋選手到場，為小選手加油打氣。 林瑞彥副市長表示，諸羅山盃自1998年首屆35支隊伍參賽，逐年成長至今年258支隊伍，使用12座球場、進行344場賽事，已成為國內外重要的棒球交流平",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=961208",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-news-8739905651e1",
-      "city": "嘉義",
-      "name": "青年留嘉工作最高「嘉薪」3萬6！嘉市116年雙軌助攻青年就業與職涯發展",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-02",
-      "start": "2026-01-15",
-      "end": "2026-12-15",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "青年留嘉工作最高「嘉薪」3萬6！嘉市116年雙軌助攻青年就業與職涯發展",
-      "why": "嘉義市政府勞工及青年發展處116年將持續推動「看嘉本領暨青職嘉薪計畫」，透過「青年求職嘉薪獎勵金」與「看嘉本領學院」雙軌並進，從就業獎勵、職涯探索到技能培力，打造完整的青年支持機制。「青年求職嘉薪獎勵金」提供符合資格的青年每月新臺幣3,000元獎勵金，連續工作滿一年最高可領3萬6,000元，鼓勵青年在嘉義市穩定就業、累積職涯經驗。 嘉義市自112年起推動「青年求職嘉薪獎勵金」，累計已有超過600位",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960604",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
     {
       "id": "factory-chiayi-otherworld",
       "city": "嘉義",
@@ -493,144 +157,6 @@
       ]
     },
     {
-      "id": "chiayi-city-event-e4fb8c7e1f9a",
-      "city": "嘉義",
-      "name": "NTSO樫本大進與國臺交室內樂音樂會",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "2026-12-10",
-      "end": "2026-12-10",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "NTSO樫本大進與國臺交室內樂音樂會",
-      "why": "NTSO樫本大進與國臺交室內樂音樂會12/10（四）19:30演出團隊｜國立臺灣交響樂團演出地點｜嘉義市政府文化局音樂廳票務訊息｜售票，請洽OPENTIX兩廳院文化生活【售票連結】日本小提琴家樫本大進自三十歲起擔任柏林愛樂樂團首席，迄今已近二十年。他也以獨奏家身份和世界各地頂尖樂團及世界級指揮家合作。除了交響樂以外，他也活躍於室內樂演奏。本場音樂會樫本大進將",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=959077",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-f99593a4c55f",
-      "city": "嘉義",
-      "name": "《屁屁偵探》南方島嶼的神秘遺跡",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "2026-12-12",
-      "end": "2026-12-12",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "《屁屁偵探》南方島嶼的神秘遺跡",
-      "why": "《屁屁偵探》南方島嶼的神秘遺跡12/12（六）14:30演出團隊｜銀河谷音劇團演出地點｜嘉義市政府文化局音樂廳票務訊息｜售票，請洽OPENTIX兩廳院文化生活【售票連結】「嗯哼，有可疑的味道。」超人氣推理卡通搬上大舞台！劇場限定之全新案件！海外第一站，首度登台華麗巡演！某天，屁屁偵探和布朗過著一如往常的生活時，馬爾濟斯局長帶來了一起新案件—「正在調查神祕遺跡",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=959479",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-bcdc1ce6eebe",
-      "city": "嘉義",
-      "name": "「2026家將藝術節：裝將ē囡仔」",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "2026-11-15",
-      "end": "2027-03-07",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "「2026家將藝術節：裝將ē囡仔」",
-      "why": "嘉義素有「家將窟」之稱。百餘年來，家將在廟會上威武的神儀，成為這座城市深厚的信仰記憶。然而，當我們凝視那威赫鮮明的面譜，往往只看見神將形象，卻忽略顏料之下那一張張真實的臉孔。 「家將藝術節」以「人」作為重新理解家將的起點。他們來自百工百業，可能是學生、是工程師、廚師、軍警、修車技師或設計師，在日常生活中有各自的工作、家庭與煩惱，卻都在特定時刻走入廟埕，藉由畫",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958833",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-58a0bc20770a",
-      "city": "嘉義",
-      "name": "【借書送好禮】親子共讀來借書，動手動腦玩拼圖",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "2026-08-01",
-      "end": "2026-12-31",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "【借書送好禮】親子共讀來借書，動手動腦玩拼圖",
-      "why": "為鼓勵爸爸、媽媽、爺爺、奶奶等0-5歲嬰幼兒主要照顧者陪伴孩子一起閱讀，圖書館推出【借書送好禮】活動！0-5歲嬰幼兒不限戶籍，只要於115年07月01日~115年12月31日，持0-5歲嬰幼兒借閱證在本市圖書館或行動書車借滿100本書，即可於圖書館或行動書車櫃台兌換拼圖1份(6片組或20片組)，數量有限，送完為止唷！歡迎大家來借書，一起親子共讀，一起玩拼圖，",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=947519",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-b2c17779f29c",
-      "city": "嘉義",
-      "name": "【兒童數位資源】阿思克說科學故事",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "2026-01-01",
-      "end": "2026-12-31",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "【兒童數位資源】阿思克說科學故事",
-      "why": "由台灣著名的兒童科普雜誌「新小牛頓雜誌」，推出劇場式科學故事，內容涵蓋國民中小學課程範圍，以深入淺出與趣味對話之方式，提供聽眾學習科普知識的機會。為滿足不同聽眾的興趣及需求，將所有故事分成12大類：動物、植物、環保、理化、太空、天文氣象、地球科學、應用科學、人文歷史、遊戲、機器、人體醫學，聽眾可自由挑選喜愛的內容學習。全庫平台登入不限人數，逾千則故事開放使用",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=948227",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-37df2a372849",
-      "city": "嘉義",
-      "name": "傳奇葉王—國寶交趾陶大師200紀念",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "2026-10-24",
-      "end": "2027-04-25",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "傳奇葉王—國寶交趾陶大師200紀念",
-      "why": "【展覽預告】 #傳奇葉王—國寶交趾陶大師200紀念展照片中這位醒目又氣宇軒昂的大人，究竟是何方神聖？讓我們一起來仔細探究頭戴淡黃色高冠，冠身高聳挺拔，兩條蜿蜒的龍戲弄一顆寶珠，冠額前有紅、綠、黃三色圓飾點綴。他還有一張方正修長的臉，粗濃的眉毛搭配一雙細長的鳳眼，大耳飽滿厚實。五官的線條不怒自威，散發一股為國為民的氣場。他身穿華麗的淡黃色官袍，盤在胸前的龍正面",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=956413",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
       "id": "factory-chiayi-co2",
       "city": "嘉義",
       "name": "冷研碳索館",
@@ -677,98 +203,6 @@
       "q": "卡羅爾銅管樂器觀光工廠",
       "why": "銅管樂器製程、博物館與吹奏體驗。",
       "url": "",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-9e302c26e980",
-      "city": "嘉義",
-      "name": "嘉義市政府第七屆兒童及少年代表遴選結果公告",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "2024-12-31",
-      "end": "2026-12-31",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "嘉義市政府第七屆兒童及少年代表遴選結果公告",
-      "why": "📢嘉義市政府第七屆兒童及少年代表遴選結果公告📢本屆任期➡️114年1月1日至115年12月31日🔔正取(30人)🔔曾任兒少代表(8人):李O妮(第六屆連任)、吳O鈞(第六屆連任)、廖O恩(第六屆連任)、劉O(第六屆連任)、陳O禾(第六屆連任)、蔡O緯(第六屆連任)、廖O涵(第六屆連任)、賴O騏(第六屆連任)新任兒少代表(22人):張O嘉(蘭潭國小)、鄭O晴、",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=843305",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-248404befac2",
-      "city": "嘉義",
-      "name": "戲說圖畫書活動9月登場喔！",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "",
-      "end": "",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "戲說圖畫書活動9月登場喔！",
-      "why": "主辦單位：文化局辦理日期：2019.8.16至2019.12.8活動內容：💗戲說圖畫書💗活動9月登場喔！閱讀可以有不同的方式，用自己的語言來說演故事，共讀一本書，一同感受閱讀的樂趣與想像。文化局從9月起至12月，每月將推出1場\"戲說圖畫書\"活動，分別於世賢圖書館及文化局演講廳舉行，由小茶壺兒童劇團與圖書館林老師說故事成員擔綱演出，活動內容有：🌸第1場：日期：",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=385243",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-8a863f001d9a",
-      "city": "嘉義",
-      "name": "手捧圓月半導體：lololol、eteam雙個展",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "2026-10-24",
-      "end": "2026-12-20",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "手捧圓月半導體：lololol、eteam雙個展",
-      "why": "「手捧圓月半導體：lololol、eteam雙個展」為台北藝術組織lololol（張欣、林亭君）以及紐約藝術團隊eteam（范善嘉、莫翰杰）兩組藝術家團隊的雙個展計畫，透過對日常事物的觀察，探索數位裝置及其元件可能的未來樣貌，進而探討當代建築結構、半導體與電路如何成為表達形式，反映出權力階層、認知歷程，以及人類與自然環境的關係。2023年eteam與lolo",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958362",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-835f39990d4c",
-      "city": "嘉義",
-      "name": "觀物視野—從物產至風景的生成",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-09",
-      "start": "2026-11-20",
-      "end": "2027-03-07",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "觀物視野—從物產至風景的生成",
-      "why": "過去的創作者因何種機緣與「物」相遇？當代藝術家又為何選擇與之對話？「觀物視野—從物產至風景的生成」從作品、檔案中的「物」出發，將美術史對風格、題材與展覽制度等研究方向，延伸至物產引進、農牧治理、環境變遷與勞動經驗，重新思考藝術創作與地方生活的關係。日治時期的嘉義有「畫都」的美名，亦有「諸羅派」與「嘉義青年畫派」之稱。藝術史學者林柏亭於《嘉義地區繪畫之研究》指",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=958422",
       "heat": 86,
       "sources": [
         "官方"
@@ -2673,9 +2107,10 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2025-09-22",
+      "updated": "2026-12-09",
       "tags": [
-        "景點"
+        "景點",
+        "網路熱門"
       ],
       "place": "臺南市 67000 七股區 67000150 724 鹽埕里66號",
       "q": "臺南市 67000 七股區 67000150 724 鹽埕里66號",
@@ -2683,8 +2118,18 @@
       "url": "",
       "heat": 72,
       "sources": [
-        "官方"
-      ]
+        "官方",
+        "社群"
+      ],
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "social_heat": 58,
+      "social_updated": "2026-12-09",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGpxQnB4Rkp2eG8wN09rbWY0YXBTVFJnQ1hGV0hpOTFiemtCVmxrNi03cWtSNnNvbk90SmllTUlpUVJWbUFBRXRuRXJPaURlLUU2c3RCdWFkXzZtV1NPb1Z6MkhnQWNRdVFlY0UwYlp2YWpsOXR0YktIbHZsSGU0em9EeEhGQWhl?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_A15011100H_000059",
@@ -5785,7 +5230,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-04",
+      "updated": "2026-12-09",
       "tags": [
         "景點",
         "文化",
@@ -5807,9 +5252,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-04",
+      "social_updated": "2026-12-09",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0wTVhiMU5zLTNQdVh1SWNwSU5kWVBCcWhnMUkzMlZIUE9wVExLLS1tNnhHcnBZbU1vY3lsa19GOUNRS0hyTnpDa2xMMlByUDJqRWk5cXV1ckxEVEpLR0s1bEtkUQ?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55NHhIcnN3UGFRaHNFVVJBOENiTDAwSW9DWnN4YmU3enR3VHJkd0h1ekJxbjRkdzJYU05TVWlXSVpKaHctaTl6bGdhVTjSAVJBVV95cUxNVndEOGJFTUY0ay1TSGNYeE5pcnVuTGJyQXhISUpYMVJKaFJNOUtiTFZZWF8td1NqWEx6d0Y0X01fMU5oWkt3enIxZEVDajlIbGh3?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_395000000A_000689",
@@ -18179,7 +17624,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tags": [
         "景點",
         "戶外"
@@ -18532,7 +17977,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tags": [
         "景點",
         "戶外",
@@ -18554,7 +17999,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tags": [
         "景點",
         "戶外",
@@ -18576,7 +18021,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tags": [
         "景點",
         "戶外"
@@ -18619,7 +18064,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tags": [
         "景點",
         "戶外",
@@ -19054,7 +18499,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-09",
+      "updated": "2026-12-10",
       "tags": [
         "景點",
         "戶外"
@@ -20609,7 +20054,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-03",
+      "updated": "2026-12-09",
       "tags": [
         "景點",
         "戶外",
@@ -20632,9 +20077,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-03",
+      "social_updated": "2026-12-09",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBVSkJGVkR4b05lMmF4QTJrUTRjX3h0bXVLRFpYOEN3emQ3R3g1eHkyVExUb3l3cVJlc1pNZEo5RVdkQWNEdi1scHZFNVhuYU1l?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qYjJXYUlxZElZWk1GSXRSWnJ5VFgwWF84N3NSbEJ1X2pSXy0xbUJvT3l5ZW9OLW1mcl9Nd0NGcWk5cmJ4eEpybUhDLWhfMTVja1kwRy1COWlENnlWbGItNzh3WXRtNU5menY4?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000133",
@@ -21385,7 +20830,7 @@
       "social_heat": 62,
       "social_updated": "2026-12-09",
       "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdzRZQ1FfZmhlT2V0OHdxTjdEVDFFVEx3bVBBWTJ3aTZEZVlSRG43dTZoSVBNOEp5Zm5RdUxSNmNscDg5Q3N5a2pNNVhOel82?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sTGtWS1IwcVlCYlFVXzhnMlZMekR2ZHpLSXB4b25VVXRaQnR0b0lGLWNHMHB1ZjZheEJoRUpQRkNWeDBwa0JUbm51TXJJV0NqSDUzV0I0X0p6bTFyZGZBM3VGbTR3c0NleF9r?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000042",
@@ -26184,14 +25629,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 3,
-        "creator_mentions": 3,
-        "repeat_recommendations": 2
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 65,
+      "social_heat": 62,
       "social_updated": "2026-12-09",
-      "social_why": "最近30天公開旅遊文章提及3次，來自3個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVTlaSzh5UXBQbzlGMmZVNEdKMkZfNVJIZ0RWQnp4M0gwRHZ0eF9saGx6RUhPNUxlWDZBQXluMVhuQ2p0WjFha1FWUC1YWUlqX2FiMnRVT0FXSkNSa3FqSjFpelluU2hVQ2FhLTlfR1FoSjZ4dkxfbl9OR2N4eDBBYUxZWXB1SFY2N1pLdVpBMFVRTzFvNzBvRFdQQWdZeXA1U3llbUdVUGFnLW1mQVZlNjBCQVI5bmlyNXVkMVR0NFpiYkNsTklvc1B2akt4QW1fOU9ncV9JWkVna1ZYeWc5OTJ0emphLUxoQnhKbEZ0cFdXVFFqY3g5VWMya3FWV3RvYWN5YnNNQUpKUGJBNko0S1g4T2oyYzBLbjd2NC1OenliVUJvbU9jM1pIZ3JUWVV6aEFtTnowWGc?oc=5"
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZVVKSFQ4ZEtaajlzTG8tN1F5ZFlxd2owaF9IVzBYTzZwQmpUdnhnNGZJenJmS0E1c3o0c1p1Ti0xMFItdFBUSFBKanhmV1gzSlhyX2VZRW10ZHBMQ1JSVEVLNmRxQzJFaGg4?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000162",
@@ -29924,9 +29369,9 @@
       "type": "活動",
       "src": "社群",
       "signals": {
-        "recent_mentions": 3,
-        "creator_mentions": 3,
-        "repeat_recommendations": 2
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
       "updated": "2026-12-09",
       "tags": [
@@ -29935,35 +29380,9 @@
       ],
       "place": "臺南市 67000 中西區 67000370 700",
       "q": "臺南市 67000 中西區 67000370 700",
-      "why": "最近30天公開旅遊文章提及3次，來自3個來源",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdkZoOXV6dGhXTS1oZ1VMWXVZcExIRE9wMlY4cjlGLVo0NGl5TTM2M29yUV90YXZSYnNYMEZYN1YwdWVGNC10aTVkQThIX2RyaHktVV9CVHV2SXZPMzNvRGRoQXpqY1VTQnFnYw?oc=5",
-      "heat": 65,
-      "sources": [
-        "社群"
-      ]
-    },
-    {
-      "id": "social-auto-tourism-event-Event_395000000A_008173",
-      "city": "台南",
-      "name": "2026台南萌市力",
-      "e": "🔥",
-      "type": "活動",
-      "src": "社群",
-      "signals": {
-        "recent_mentions": 3,
-        "creator_mentions": 3,
-        "repeat_recommendations": 2
-      },
-      "updated": "2026-12-09",
-      "tags": [
-        "活動",
-        "網路熱門"
-      ],
-      "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-      "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-      "why": "最近30天公開旅遊文章提及3次，來自3個來源",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RUjVYdktHWWJta2FZWVFJVjhBRkw1UGJzcUpoSTVlZTJ3VVd3RXpGRFZwNEJhNEpoN2IxbnZ6NzNWMFVwSEZNWm1jMlpSTTU0N0FESWpuUnlBMjNfbG1WblVLNA?oc=5",
-      "heat": 65,
+      "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NmNhU3I5SV9KdDJKLW5jZ01qMGxpTXNPZzJQOWNVS1h5U2V0TnBLLVNzTlk3QWZoNVA0VWVGdmxjM292SkpfX01keDVkZWNzdUxLRmZxbl90Y1EtdjJQZlZ6QQ?oc=5",
+      "heat": 62,
       "sources": [
         "社群"
       ]
@@ -30041,6 +29460,32 @@
       "q": "臺南市 67000 柳營區 67000040 736 德元埤荷蘭村",
       "why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuV0dnU01mTjY2TEI3NnBPX1duZ3o0aHZnZjZfbWtPRkpHbG1hdnBhR2ZMWXpHNzhmQy14SHMwb3Y3b1lUdTIzck8waGxvMTdTWnFHSVlhUE8ySWpwX2FpdEgwaXdIcE81?oc=5",
+      "heat": 58,
+      "sources": [
+        "社群"
+      ]
+    },
+    {
+      "id": "social-auto-tourism-event-Event_395000000A_008173",
+      "city": "台南",
+      "name": "2026台南萌市力",
+      "e": "🔥",
+      "type": "活動",
+      "src": "社群",
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "updated": "2026-12-09",
+      "tags": [
+        "活動",
+        "網路熱門"
+      ],
+      "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
+      "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
+      "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RUjVYdktHWWJta2FZWVFJVjhBRkw1UGJzcUpoSTVlZTJ3VVd3RXpGRFZwNEJhNEpoN2IxbnZ6NzNWMFVwSEZNWm1jMlpSTTU0N0FESWpuUnlBMjNfbG1WblVLNA?oc=5",
       "heat": 58,
       "sources": [
         "社群"
