@@ -1392,11 +1392,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
+    "base_heat": 75,
     "updated": "2026-12-11",
     "tags": [
       "景點",
@@ -1404,7 +1404,7 @@
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市太平路",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市太平路",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sTGtWS1IwcVlCYlFVXzhnMlZMekR2ZHpLSXB4b25VVXRaQnR0b0lGLWNHMHB1ZjZheEJoRUpQRkNWeDBwa0JUbm51TXJJV0NqSDUzV0I0X0p6bTFyZGZBM3VGbTR3c0NleF9r?oc=5"
   },
   {
@@ -1563,7 +1563,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-07",
+    "updated": "2026-12-11",
     "tags": [
       "景點",
       "戶外",
@@ -1573,7 +1573,7 @@
     "place": "嘉義市 10020 東區 10020010 600 啟明路264號",
     "q": "嘉義市 10020 東區 10020010 600 啟明路264號",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBJMWcwaHI2bTFEY1FtYmpoeWNZSnh2Q01HSFRNVUoxZDVjVm1ybjlYamVMMF9fX1dJZEZXUVY3Qm5sMkthSkdsZE5iR2plV3B3cVFJZTRDSQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tQkJ0aFkwNklTaUllVC1MZEs2VHpoUWdRTGs0UWo0TGlSR0NjdU9XRDkwVkhwTVRuVWlXb05wdVQ1U3JNeWxoMUFfVEg1LWQ3aVZsNjZaUElZTUVxcWFrdjg1bmtSanl6MGJleVNBYVJmMXB0RG04?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_376490000A_000280",
@@ -1583,11 +1583,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
+    "base_heat": 75,
     "updated": "2026-12-11",
     "tags": [
       "景點",
@@ -1596,7 +1596,7 @@
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZVVKSFQ4ZEtaajlzTG8tN1F5ZFlxd2owaF9IVzBYTzZwQmpUdnhnNGZJenJmS0E1c3o0c1p1Ti0xMFItdFBUSFBKanhmV1gzSlhyX2VZRW10ZHBMQ1JSVEVLNmRxQzJFaGg4?oc=5"
   },
   {
@@ -1963,11 +1963,11 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
+    "base_heat": 75,
     "updated": "2026-12-11",
     "tags": [
       "活動",
@@ -1975,7 +1975,7 @@
     ],
     "place": "臺南市 67000 中西區 67000370 700",
     "q": "臺南市 67000 中西區 67000370 700",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NmNhU3I5SV9KdDJKLW5jZ01qMGxpTXNPZzJQOWNVS1h5U2V0TnBLLVNzTlk3QWZoNVA0VWVGdmxjM292SkpfX01keDVkZWNzdUxLRmZxbl90Y1EtdjJQZlZ6QQ?oc=5"
   },
   {
@@ -1991,7 +1991,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-10",
+    "updated": "2026-12-11",
     "tags": [
       "景點",
       "網路熱門"
@@ -2048,5 +2048,30 @@
     "q": "23家海外咖啡品牌齊聚嘉義！2026「開嘉・冬日咖啡城」打造國際咖啡文化盛會",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01QVd5QUQxdVJNR3VDUW1WVmtmMFU3Y3lWeU42dnFrUHBRNWxYajNRRDlyWWZPUEt3TVlpRDNmbERXQUx1cHB4dEJ4YWVjTURmeFFiRlhIVnJMX1ZFMVV0OWsxUGlyYTFwY3c?oc=5"
+  },
+  {
+    "id": "social-auto-chiayi-city-news-748e62a126b7",
+    "city": "嘉義",
+    "name": "2026嘉義市國際管樂節走進嘉義城市日常！首推城市演出計畫，讓音樂驚喜遍布街角",
+    "e": "🔥",
+    "type": "活動",
+    "src": "社群",
+    "signals": {
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
+    },
+    "base_heat": 75,
+    "updated": "2026-12-11",
+    "tags": [
+      "活動",
+      "嘉義市政府",
+      "市府快報",
+      "網路熱門"
+    ],
+    "place": "嘉義市",
+    "q": "2026嘉義市國際管樂節走進嘉義城市日常！首推城市演出計畫，讓音樂驚喜遍布街角",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0MXNoODBOZHNDd0k0V241bFQ1Ny1xcDgxcHpfRDU2OXBJcllYalFtdmFuR3hPVEV3eE5KMkpDOUVWUUdpM2d3T0VuREFCdTdZYzZyYVJXc2ZZRktqenFHNmc4M2EtT1BGUlE?oc=5"
   }
 ]
