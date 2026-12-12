@@ -382,7 +382,7 @@
     "place": "臺南市 67000 仁德區 67000270 717 文華路二段66號",
     "q": "臺南市 67000 仁德區 67000270 717 文華路二段66號",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE55NHhIcnN3UGFRaHNFVVJBOENiTDAwSW9DWnN4YmU3enR3VHJkd0h1ekJxbjRkdzJYU05TVWlXSVpKaHctaTl6bGdhVTjSAVJBVV95cUxNVndEOGJFTUY0ay1TSGNYeE5pcnVuTGJyQXhISUpYMVJKaFJNOUtiTFZZWF8td1NqWEx6d0Y0X01fMU5oWkt3enIxZEVDajlIbGh3?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05Y2l0eFRmQzk5RXJtbnZPOWtCWFdsMzhROXhQN01pRkNEcjJXd3gwU29QdGhfd0NiS2d3Ti16a20ybWtvSFp4eFhVYnIyZlhQTkNKSTR4dU91VmhyLWc?oc=5"
   },
   {
     "id": "social-auto-tainan-attraction-5520",
@@ -1467,7 +1467,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "tags": [
       "景點",
       "戶外",
@@ -1799,20 +1799,20 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
-    "updated": "2026-12-11",
+    "base_heat": 75,
+    "updated": "2026-12-12",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RUjVYdktHWWJta2FZWVFJVjhBRkw1UGJzcUpoSTVlZTJ3VVd3RXpGRFZwNEJhNEpoN2IxbnZ6NzNWMFVwSEZNWm1jMlpSTTU0N0FESWpuUnlBMjNfbG1WblVLNA?oc=5"
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_376490000A_000325",
@@ -1963,11 +1963,11 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 3,
-      "creator_mentions": 3,
-      "repeat_recommendations": 2
+      "recent_mentions": 6,
+      "creator_mentions": 5,
+      "repeat_recommendations": 5
     },
-    "base_heat": 89,
+    "base_heat": 95,
     "updated": "2026-12-12",
     "tags": [
       "活動",
@@ -1975,8 +1975,8 @@
     ],
     "place": "臺南市 67000 中西區 67000370 700",
     "q": "臺南市 67000 中西區 67000370 700",
-    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NmNhU3I5SV9KdDJKLW5jZ01qMGxpTXNPZzJQOWNVS1h5U2V0TnBLLVNzTlk3QWZoNVA0VWVGdmxjM292SkpfX01keDVkZWNzdUxLRmZxbl90Y1EtdjJQZlZ6QQ?oc=5"
+    "why": "最近30天公開旅遊文章提及6次，來自5個來源",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdkZoOXV6dGhXTS1oZ1VMWXVZcExIRE9wMlY4cjlGLVo0NGl5TTM2M29yUV90YXZSYnNYMEZYN1YwdWVGNC10aTVkQThIX2RyaHktVV9CVHV2SXZPMzNvRGRoQXpqY1VTQnFnYw?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_395000000A_000471",
@@ -2073,5 +2073,28 @@
     "q": "2026嘉義市國際管樂節走進嘉義城市日常！首推城市演出計畫，讓音樂驚喜遍布街角",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0MXNoODBOZHNDd0k0V241bFQ1Ny1xcDgxcHpfRDU2OXBJcllYalFtdmFuR3hPVEV3eE5KMkpDOUVWUUdpM2d3T0VuREFCdTdZYzZyYVJXc2ZZRktqenFHNmc4M2EtT1BGUlE?oc=5"
+  },
+  {
+    "id": "social-auto-tainan-attraction-5621",
+    "city": "台南",
+    "name": "新營文化中心",
+    "e": "🔥",
+    "type": "景點",
+    "src": "社群",
+    "signals": {
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
+    },
+    "base_heat": 75,
+    "updated": "2026-12-12",
+    "tags": [
+      "親子",
+      "網路熱門"
+    ],
+    "place": "新營區",
+    "q": "730 臺南市新營區中正路23號",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5"
   }
 ]
