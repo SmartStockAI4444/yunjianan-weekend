@@ -300,7 +300,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "tags": [
       "景點",
       "戶外",
@@ -373,7 +373,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "tags": [
       "景點",
       "文化",
@@ -1185,7 +1185,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "tags": [
       "景點",
       "網路熱門"
@@ -1392,20 +1392,20 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-12-11",
+    "base_heat": 82,
+    "updated": "2026-12-12",
     "tags": [
       "景點",
       "網路熱門"
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市太平路",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市太平路",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9sTGtWS1IwcVlCYlFVXzhnMlZMekR2ZHpLSXB4b25VVXRaQnR0b0lGLWNHMHB1ZjZheEJoRUpQRkNWeDBwa0JUbm51TXJJV0NqSDUzV0I0X0p6bTFyZGZBM3VGbTR3c0NleF9r?oc=5"
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdzRZQ1FfZmhlT2V0OHdxTjdEVDFFVEx3bVBBWTJ3aTZEZVlSRG43dTZoSVBNOEp5Zm5RdUxSNmNscDg5Q3N5a2pNNVhOel82?oc=5"
   },
   {
     "id": "social-auto-chiayi-city-event-bcdc1ce6eebe",
@@ -1563,7 +1563,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "tags": [
       "景點",
       "戶外",
@@ -1583,12 +1583,12 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-12-11",
+    "base_heat": 82,
+    "updated": "2026-12-12",
     "tags": [
       "景點",
       "文化",
@@ -1596,7 +1596,7 @@
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZVVKSFQ4ZEtaajlzTG8tN1F5ZFlxd2owaF9IVzBYTzZwQmpUdnhnNGZJenJmS0E1c3o0c1p1Ti0xMFItdFBUSFBKanhmV1gzSlhyX2VZRW10ZHBMQ1JSVEVLNmRxQzJFaGg4?oc=5"
   },
   {
@@ -1850,7 +1850,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "tags": [
       "活動",
       "網路熱門"
@@ -1898,7 +1898,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "tags": [
       "親子",
       "網路熱門"
@@ -1963,19 +1963,19 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 3,
+      "creator_mentions": 3,
+      "repeat_recommendations": 2
     },
-    "base_heat": 75,
-    "updated": "2026-12-11",
+    "base_heat": 89,
+    "updated": "2026-12-12",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "臺南市 67000 中西區 67000370 700",
     "q": "臺南市 67000 中西區 67000370 700",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB3NmNhU3I5SV9KdDJKLW5jZ01qMGxpTXNPZzJQOWNVS1h5U2V0TnBLLVNzTlk3QWZoNVA0VWVGdmxjM292SkpfX01keDVkZWNzdUxLRmZxbl90Y1EtdjJQZlZ6QQ?oc=5"
   },
   {
@@ -2009,19 +2009,19 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 4,
-      "creator_mentions": 4,
-      "repeat_recommendations": 3
+      "recent_mentions": 5,
+      "creator_mentions": 5,
+      "repeat_recommendations": 4
     },
     "base_heat": 95,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
     "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
+    "why": "最近30天公開旅遊文章提及5次，來自5個來源",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZmxXS2c1SUNMZnVVWDlaeFFLOGFXanNuaHdLaFc2MGg0dks5bnVwZVNPM19mSklaa3YzTXNoRnE0Vy1uWDZucVhPVGZxS2xPQ1dXazV2NUJuREFSYkI4?oc=5"
   },
   {
@@ -2037,7 +2037,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "tags": [
       "活動",
       "嘉義市政府",
@@ -2062,7 +2062,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-11",
+    "updated": "2026-12-12",
     "tags": [
       "活動",
       "嘉義市政府",
