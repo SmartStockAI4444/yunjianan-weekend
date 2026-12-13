@@ -1,10 +1,10 @@
 {
   "version": "2026.12.13-auto",
   "updated": "2026-12-13",
-  "generated_at": "2026-12-13T13:45:52+00:00",
+  "generated_at": "2026-12-13T23:57:31+00:00",
   "stats": {
     "official": 1409,
-    "social": 81,
+    "social": 82,
     "expired_removed": 107,
     "total": 1435
   },
@@ -9007,10 +9007,11 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2024-05-21",
+      "updated": "2026-12-13",
       "tags": [
         "景點",
-        "文化"
+        "文化",
+        "網路熱門"
       ],
       "place": "臺南市 67000 東區 67000320 701 衛民街1號",
       "q": "臺南市 67000 東區 67000320 701 衛民街1號",
@@ -9018,8 +9019,18 @@
       "url": "",
       "heat": 72,
       "sources": [
-        "官方"
-      ]
+        "官方",
+        "社群"
+      ],
+      "signals": {
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
+      },
+      "social_heat": 62,
+      "social_updated": "2026-12-13",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zU2lyMjNpalNFZGhhclJEYVpYWEVRaHMxRzFmRm44a2VtWXFxWWtPSFMwVEZBSXFEaWY0RHhZSEZqWnBWMEZ1aF96YzMxd0xGMWfSAVJBVV95cUxOc1NpcjIzaWpTRWRoYXJSRGFaWFhFUWhzMUcxZkZuOGtlbVlxcVlrT0hTMFRGQUlxRGlmNER4WUhGalpwVjBGdWhfemMzMXdMRjFn?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_A15011200H_000008",
@@ -18168,7 +18179,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "tags": [
         "景點",
         "戶外"
@@ -18521,7 +18532,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "tags": [
         "景點",
         "戶外",
@@ -18543,7 +18554,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "tags": [
         "景點",
         "戶外",
@@ -18565,7 +18576,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "tags": [
         "景點",
         "戶外"
@@ -18608,7 +18619,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "tags": [
         "景點",
         "戶外",
@@ -19043,7 +19054,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-13",
+      "updated": "2026-12-14",
       "tags": [
         "景點",
         "戶外"
@@ -21367,14 +21378,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
+      "social_heat": 58,
       "social_updated": "2026-12-13",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HdzRZQ1FfZmhlT2V0OHdxTjdEVDFFVEx3bVBBWTJ3aTZEZVlSRG43dTZoSVBNOEp5Zm5RdUxSNmNscDg5Q3N5a2pNNVhOel82?oc=5"
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83R0M4bDFManFDV244bTFsVFFXTlRyOFpWZ0wwV0N5REJlZGJEZmNDOWpuZ0JlVWlxNmktYUkxcnV0SFNueEZWdHNGS0ZaWFRDTW5MRXMtMW1ocjNYTjJrcnlQXy1QeWw3SDlV?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000042",
@@ -28692,14 +28703,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
-        "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "recent_mentions": 4,
+        "creator_mentions": 4,
+        "repeat_recommendations": 3
       },
-      "social_heat": 58,
-      "social_updated": "2026-11-30",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95MjlQZFJCYmdKWTNWWTgxY0VwT1N1c25aOGlZWWYtYkpZemo5SF82Wl8xZ3ItaVRYMmFtSWN4RWtaS1pTaUdGekFMQTVDdkktbGJoRkZGbm1VbFVrY01aYzFLQQ?oc=5"
+      "social_heat": 69,
+      "social_updated": "2026-12-13",
+      "social_why": "最近30天公開旅遊文章提及4次，來自4個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
     },
     {
       "id": "tainan-attraction-6160",
@@ -29924,9 +29935,9 @@
       "type": "活動",
       "src": "社群",
       "signals": {
-        "recent_mentions": 7,
-        "creator_mentions": 6,
-        "repeat_recommendations": 6
+        "recent_mentions": 6,
+        "creator_mentions": 5,
+        "repeat_recommendations": 5
       },
       "updated": "2026-12-13",
       "tags": [
@@ -29935,9 +29946,9 @@
       ],
       "place": "臺南市 67000 中西區 67000370 700",
       "q": "臺南市 67000 中西區 67000370 700",
-      "why": "最近30天公開旅遊文章提及7次，來自6個來源",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5",
-      "heat": 79,
+      "why": "最近30天公開旅遊文章提及6次，來自5個來源",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdkZoOXV6dGhXTS1oZ1VMWXVZcExIRE9wMlY4cjlGLVo0NGl5TTM2M29yUV90YXZSYnNYMEZYN1YwdWVGNC10aTVkQThIX2RyaHktVV9CVHV2SXZPMzNvRGRoQXpqY1VTQnFnYw?oc=5",
+      "heat": 75,
       "sources": [
         "社群"
       ]
