@@ -300,7 +300,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "景點",
       "戶外",
@@ -397,7 +397,7 @@
       "repeat_recommendations": 3
     },
     "base_heat": 95,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "戶外",
       "自然",
@@ -927,7 +927,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-11-26",
+    "updated": "2026-12-14",
     "tags": [
       "景點",
       "文化",
@@ -936,7 +936,7 @@
     "place": "臺南市 67000 中西區 67000370 700 民族路二段212號",
     "q": "臺南市 67000 中西區 67000370 700 民族路二段212號",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtV2VPZVlzQXQtQS1uZzJZaGpkazBHSlItSGFZOTRlQkE4SWlvem90b0pHeUVocmp2WXBGR2tUNjh5NkQtSWNWdW85TWN6Q1Nl?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80ajlzYmVrWjM1Vkl2OWt2TlNYejczbTBpcThQc3ZsMTR2cGNJR1VUb0ZLMVdYamM3NHFBQ29pYnlHenlzYmp3?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_395000000A_001334",
@@ -1185,7 +1185,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "景點",
       "網路熱門"
@@ -1397,7 +1397,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "景點",
       "網路熱門"
@@ -1588,7 +1588,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "景點",
       "文化",
@@ -1804,7 +1804,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "活動",
       "網路熱門"
@@ -1964,18 +1964,18 @@
     "src": "社群",
     "signals": {
       "recent_mentions": 6,
-      "creator_mentions": 5,
+      "creator_mentions": 6,
       "repeat_recommendations": 5
     },
     "base_heat": 95,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "臺南市 67000 中西區 67000370 700",
     "q": "臺南市 67000 中西區 67000370 700",
-    "why": "最近30天公開旅遊文章提及6次，來自5個來源",
+    "why": "最近30天公開旅遊文章提及6次，來自6個來源",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdkZoOXV6dGhXTS1oZ1VMWXVZcExIRE9wMlY4cjlGLVo0NGl5TTM2M29yUV90YXZSYnNYMEZYN1YwdWVGNC10aTVkQThIX2RyaHktVV9CVHV2SXZPMzNvRGRoQXpqY1VTQnFnYw?oc=5"
   },
   {
@@ -2009,19 +2009,19 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 5,
-      "creator_mentions": 5,
-      "repeat_recommendations": 4
+      "recent_mentions": 4,
+      "creator_mentions": 4,
+      "repeat_recommendations": 3
     },
     "base_heat": 95,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
     "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-    "why": "最近30天公開旅遊文章提及5次，來自5個來源",
+    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZmxXS2c1SUNMZnVVWDlaeFFLOGFXanNuaHdLaFc2MGg0dks5bnVwZVNPM19mSklaa3YzTXNoRnE0Vy1uWDZucVhPVGZxS2xPQ1dXazV2NUJuREFSYkI4?oc=5"
   },
   {
@@ -2062,7 +2062,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "活動",
       "嘉義市政府",
@@ -2087,7 +2087,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "親子",
       "網路熱門"
@@ -2110,7 +2110,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "活動",
       "嘉義市政府",
@@ -2135,7 +2135,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "tags": [
       "景點",
       "文化",
