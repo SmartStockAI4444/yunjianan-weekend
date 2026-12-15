@@ -1,38 +1,14 @@
 {
   "version": "2026.12.15-auto",
   "updated": "2026-12-15",
-  "generated_at": "2026-12-15T05:26:08+00:00",
+  "generated_at": "2026-12-15T19:47:03+00:00",
   "stats": {
-    "official": 1406,
+    "official": 1407,
     "social": 84,
     "expired_removed": 108,
-    "total": 1432
+    "total": 1433
   },
   "items": [
-    {
-      "id": "chiayi-city-news-748e62a126b7",
-      "city": "嘉義",
-      "name": "2026嘉義市國際管樂節走進嘉義城市日常！首推城市演出計畫，讓音樂驚喜遍布街角",
-      "e": "📣",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-05",
-      "start": "2026-01-01",
-      "end": "2026-12-20",
-      "tags": [
-        "活動",
-        "嘉義市政府",
-        "市府快報"
-      ],
-      "place": "嘉義市",
-      "q": "2026嘉義市國際管樂節走進嘉義城市日常！首推城市演出計畫，讓音樂驚喜遍布街角",
-      "why": "今年冬天，讓世界的樂聲在嘉義相遇！「2026嘉義市國際管樂節」以「全嘉一起飛，Let'sPlayinChiayi」為主題，將於12月18日至2027年1月1日熱鬧登場。今年活動宣傳影片以嘉義市街頭為主要視覺場景，呈現管樂融入城市生活的熱鬧氛圍，同時首度推出「城市演出計畫」，自12月7日起邀請來自全臺各地的優秀管樂演奏者走進嘉義市特色場域，讓音樂不只在舞臺上發生，更走入街道、店家與旅宿，為城市日常帶",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=960958",
-      "heat": 93,
-      "sources": [
-        "官方"
-      ]
-    },
     {
       "id": "chiayi-city-news-c13c3e287589",
       "city": "嘉義",
@@ -244,6 +220,30 @@
       "q": "從城市美學到新銳創作嘉義市勇奪TaiwanDesignBEST100三項殊榮",
       "why": "台灣年度設計指標獎項「TaiwanDesignBEST100」2026年得獎名單揭曉，嘉義市一舉獲得三項殊榮！其中「320+1嘉義市城市博覽會」榮獲「年度概念展演活動」，在地團隊「辵辵計畫」及新生代書法創作者王意淳則雙雙入選「NewPowerDiscovering」，展現嘉義市從城市策展到新世代創作的多元設計能量。 「TaiwanDesignBEST100」由設計生活風格媒體《ShoppingDe",
       "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962622",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-a3804aad7182",
+      "city": "嘉義",
+      "name": "文化實力再獲肯定！嘉市國際管樂節、320+1城市博覽會雙獲台灣活動卓越獎",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-15",
+      "start": "2026-12-15",
+      "end": "2026-12-25",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "文化實力再獲肯定！嘉市國際管樂節、320+1城市博覽會雙獲台灣活動卓越獎",
+      "why": "嘉義市政府再傳捷報！在「第十三屆台灣活動卓越獎」評選中，嘉義市以深耕多年的城市文化品牌「嘉義市國際管樂節」，以及展現城市創新治理成果的「320+1嘉義市城市博覽會」，雙雙獲得評審肯定。其中，嘉義市國際管樂節榮獲公共服務類金質獎，320+1嘉義市城市博覽會則以創新策展及跨域整合成果獲得肯定，充分展現嘉義市長期深耕文化、持續推動城市創新的豐碩成果。文化局於昨（14）日市務會議中將獎項轉呈黃敏惠市長，與",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962777",
       "heat": 93,
       "sources": [
         "官方"
@@ -464,6 +464,29 @@
       "why": "方塊酥主題產線、彩繪與DIY。",
       "url": "",
       "heat": 88,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-event-b5eed0de83d6",
+      "city": "嘉義",
+      "name": "115年長青健行活動租稅常識問答送好禮",
+      "e": "🎉",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-15",
+      "start": "2026-12-10",
+      "end": "2026-12-21",
+      "tags": [
+        "活動",
+        "嘉義市政府"
+      ],
+      "place": "嘉義市",
+      "q": "115年長青健行活動租稅常識問答送好禮",
+      "why": "主辦單位：嘉義市政府財政稅務局活動時間：115年12月19日（星期六）上午8時活動地點：北香湖公園入口處廣場活動內容：嘉義市政府社會處舉辦「嘉義市115年度『長青健行 樂活同行』長青健行活動」，財稅局於現場設置多元租稅宣導站，宣導統一發票兌獎APP及綁定領獎帳戶、地方稅節稅撇步，並辦理租稅常識有獎徵答，參加民眾只要答對即獲得精美小禮物1份，數量有限，送完為止",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=962784",
+      "heat": 86,
       "sources": [
         "官方"
       ]
@@ -1557,7 +1580,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-07",
+      "updated": "2026-12-15",
       "start": "2026-11-27",
       "end": "2027-01-03",
       "tags": [
@@ -1565,7 +1588,7 @@
       ],
       "place": "臺南市 67000 中西區 67000370 700",
       "q": "臺南市 67000 中西區 67000370 700",
-      "why": "2026台南聖誕燈節暨全市聖誕月相關主題活動資訊    聖誕佳節即將到來！熱情歡迎您蒞臨全糖市-台南歡度聖誕跨年假期，與我們同享溫馨幸福時光，向2026完美告別，迎向2027新里程 !!2026台南聖誕節慶地圖google map https://ppt.cc/fKWFcx聖誕月期間主題聖誕燈飾及精彩活動看這裡!!(活",
+      "why": "2026台南聖誕燈節暨全市聖誕月相關主題活動資訊    聖誕佳節即將到來！熱情歡迎您蒞臨全糖市-台南歡度聖誕跨年假期，與我們同享溫馨幸福時光，向2026完美告別，迎向2027新里程 !!2026台南聖誕節慶地圖google map  https://reurl.cc/dO61kM聖誕月期間主題聖誕燈飾及精彩活動看這裡!",
       "url": "",
       "heat": 80,
       "sources": [
@@ -1601,7 +1624,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-02-19",
       "end": "2027-02-20",
       "tags": [
@@ -1623,7 +1646,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-11-07",
       "end": "2027-11-08",
       "tags": [
@@ -1645,7 +1668,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-07-31",
       "end": "2027-08-30",
       "tags": [
@@ -1667,7 +1690,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-02-07",
       "end": "2027-03-08",
       "tags": [
@@ -1689,7 +1712,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-04-25",
       "end": "2027-04-26",
       "tags": [
@@ -1777,7 +1800,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2026-11-01",
       "end": "2027-03-31",
       "tags": [
@@ -1799,7 +1822,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2026-03-01",
       "end": "2026-12-31",
       "tags": [
@@ -1821,7 +1844,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-08-22",
       "end": "2027-09-12",
       "tags": [
@@ -1843,7 +1866,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-11-01",
       "end": "2028-03-31",
       "tags": [
@@ -1865,7 +1888,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-03-01",
       "end": "2027-10-18",
       "tags": [
@@ -1887,7 +1910,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-09-25",
       "end": "2027-10-11",
       "tags": [
@@ -1909,7 +1932,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-09-11",
       "end": "2027-09-11",
       "tags": [
@@ -1931,7 +1954,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-04-30",
       "end": "2027-11-30",
       "tags": [
@@ -1953,7 +1976,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2028-01-01",
       "end": "2028-01-01",
       "tags": [
@@ -1975,7 +1998,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-03-01",
       "end": "2027-12-31",
       "tags": [
@@ -2068,7 +2091,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-10-08",
       "end": "2027-11-08",
       "tags": [
@@ -2148,7 +2171,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-09-29",
       "end": "2027-10-11",
       "tags": [
@@ -2170,7 +2193,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-02-14",
       "end": "2027-03-08",
       "tags": [
@@ -2192,7 +2215,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-14",
+      "updated": "2026-12-15",
       "start": "2027-07-25",
       "end": "2027-07-26",
       "tags": [
@@ -4106,26 +4129,6 @@
       ]
     },
     {
-      "id": "tourism-attraction-Attraction_395000000A_001142",
-      "city": "台南",
-      "name": "原台南州廳-台灣文學館",
-      "e": "📍",
-      "type": "景點",
-      "src": "官方",
-      "updated": "2025-12-22",
-      "tags": [
-        "景點"
-      ],
-      "place": "臺南市 67000 中西區 67000370 700 中正路1號",
-      "q": "臺南市 67000 中西區 67000370 700 中正路1號",
-      "why": "台灣文學館可說是台南市中心最重要的地標，由日籍建築師森山松之助設計，在1916年落成使用，當時為日治時期的台南州廳，也就是台南最高的行政中心，至此也奠定了周邊街道的熱鬧繁華，許多重要的官署都在州廳的周邊，二戰時曾遭到盟軍的轟炸毀損，但幾經修復終也維持原樣，戰後也長期為台南市政府所在地，目前則成為富有濃厚文藝氣息的台灣文",
-      "url": "",
-      "heat": 72,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
       "id": "tourism-attraction-Attraction_395000000A_000778",
       "city": "台南",
       "name": "原台南廳長官邸",
@@ -4260,6 +4263,26 @@
       "place": "臺南市 67000 中西區 67000370 700 忠義路二段63號",
       "q": "臺南市 67000 中西區 67000370 700 忠義路二段63號",
       "why": "2013年6月30日，是台南老屋中最具分量的林百貨修復完成開放參觀的日子，當天排隊人潮從一早7點多開始直到下午都沒有間斷，往後開放參觀的時間也都一樣，每個人開心的排隊就是為了想進入這棟在日治時代1932年開幕的「五棧樓仔」，裡面有著當時最先進的流籠(電梯)，當時的中正路一帶稱之為末廣町，是台南早期非常熱鬧的地段，但是隨",
+      "url": "",
+      "heat": 72,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "tourism-attraction-Attraction_395000000A_001142",
+      "city": "台南",
+      "name": "原臺南州廳-臺灣文學館",
+      "e": "📍",
+      "type": "景點",
+      "src": "官方",
+      "updated": "2026-12-15",
+      "tags": [
+        "景點"
+      ],
+      "place": "臺南市 67000 中西區 67000370 700 中正路1號",
+      "q": "臺南市 67000 中西區 67000370 700 中正路1號",
+      "why": "臺灣文學館可說是臺南市中心最重要的地標，由日籍建築師森山松之助設計，在1916年落成使用，當時為日治時期的臺南州廳，也就是臺南最高的行政中心，至此也奠定了周邊街道的熱鬧繁華，許多重要的官署都在州廳的周邊，二戰時曾遭到盟軍的轟炸毀損，但幾經修復終也維持原樣，戰後也長期為臺南市政府所在地，目前則成為富有濃厚文藝氣息的臺灣文",
       "url": "",
       "heat": 72,
       "sources": [
@@ -18131,7 +18154,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "戶外"
@@ -18484,7 +18507,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "戶外",
@@ -18506,7 +18529,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "戶外",
@@ -18528,7 +18551,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "戶外"
@@ -18571,7 +18594,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "戶外",
@@ -19006,7 +19029,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "戶外"
@@ -20586,7 +20609,7 @@
       "social_heat": 58,
       "social_updated": "2026-12-15",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qYjJXYUlxZElZWk1GSXRSWnJ5VFgwWF84N3NSbEJ1X2pSXy0xbUJvT3l5ZW9OLW1mcl9Nd0NGcWk5cmJ4eEpybUhDLWhfMTVja1kwRy1COWlENnlWbGItNzh3WXRtNU5menY4?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94dThYRlpWS0trZExzcGNFZVg4TVlQeC1QRWFlT2JFOVZtWUJLM2dQWVBQOERMYVUweEw3LW9WbDljNFNfcGIxMEhUbm9VVThFazNYNmNBS1lOYXVxWTM0X0VGSXJraFdKNHNZZ2QxV1JDdkFwbktuNXBxeWJaQQ?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000133",
@@ -21233,7 +21256,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-11-18",
+      "updated": "2026-12-15",
       "tags": [
         "景點"
       ],
@@ -26136,13 +26159,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
-        "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 58,
+      "social_heat": 62,
       "social_updated": "2026-12-15",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZVVKSFQ4ZEtaajlzTG8tN1F5ZFlxd2owaF9IVzBYTzZwQmpUdnhnNGZJenJmS0E1c3o0c1p1Ti0xMFItdFBUSFBKanhmV1gzSlhyX2VZRW10ZHBMQ1JSVEVLNmRxQzJFaGg4?oc=5"
     },
     {
@@ -28655,13 +28678,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 4,
-        "creator_mentions": 4,
-        "repeat_recommendations": 3
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 69,
+      "social_heat": 62,
       "social_updated": "2026-12-15",
-      "social_why": "最近30天公開旅遊文章提及4次，來自4個來源",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
     },
     {
@@ -29932,32 +29955,6 @@
       ]
     },
     {
-      "id": "social-auto-tourism-event-Event_395000000A_008173",
-      "city": "台南",
-      "name": "2026台南萌市力",
-      "e": "🔥",
-      "type": "活動",
-      "src": "社群",
-      "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
-      },
-      "updated": "2026-12-15",
-      "tags": [
-        "活動",
-        "網路熱門"
-      ],
-      "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-      "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-      "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5",
-      "heat": 62,
-      "sources": [
-        "社群"
-      ]
-    },
-    {
       "id": "social-auto-tourism-event-Event_395000000A_008093",
       "city": "台南",
       "name": "2026 水交社晴空藝術節",
@@ -30030,6 +30027,32 @@
       "q": "臺南市 67000 柳營區 67000040 736 德元埤荷蘭村",
       "why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuV0dnU01mTjY2TEI3NnBPX1duZ3o0aHZnZjZfbWtPRkpHbG1hdnBhR2ZMWXpHNzhmQy14SHMwb3Y3b1lUdTIzck8waGxvMTdTWnFHSVlhUE8ySWpwX2FpdEgwaXdIcE81?oc=5",
+      "heat": 58,
+      "sources": [
+        "社群"
+      ]
+    },
+    {
+      "id": "social-auto-tourism-event-Event_395000000A_008173",
+      "city": "台南",
+      "name": "2026台南萌市力",
+      "e": "🔥",
+      "type": "活動",
+      "src": "社群",
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "updated": "2026-12-15",
+      "tags": [
+        "活動",
+        "網路熱門"
+      ],
+      "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
+      "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
+      "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5",
       "heat": 58,
       "sources": [
         "社群"

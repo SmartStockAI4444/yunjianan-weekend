@@ -392,11 +392,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 4,
-      "creator_mentions": 4,
-      "repeat_recommendations": 3
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 95,
+    "base_heat": 82,
     "updated": "2026-12-15",
     "tags": [
       "戶外",
@@ -405,7 +405,7 @@
     ],
     "place": "安平區",
     "q": "708 臺南市安平區漁光路118號",
-    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
   },
   {
@@ -1476,7 +1476,7 @@
     "place": "雲林縣 10009 古坑鄉 10009070 646 雲林縣古坑鄉湳仔村湳仔路",
     "q": "雲林縣 10009 古坑鄉 10009070 646 雲林縣古坑鄉湳仔村湳仔路",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qYjJXYUlxZElZWk1GSXRSWnJ5VFgwWF84N3NSbEJ1X2pSXy0xbUJvT3l5ZW9OLW1mcl9Nd0NGcWk5cmJ4eEpybUhDLWhfMTVja1kwRy1COWlENnlWbGItNzh3WXRtNU5menY4?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94dThYRlpWS0trZExzcGNFZVg4TVlQeC1QRWFlT2JFOVZtWUJLM2dQWVBQOERMYVUweEw3LW9WbDljNFNfcGIxMEhUbm9VVThFazNYNmNBS1lOYXVxWTM0X0VGSXJraFdKNHNZZ2QxV1JDdkFwbktuNXBxeWJaQQ?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_A15010800H_000142",
@@ -1583,11 +1583,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
+    "base_heat": 82,
     "updated": "2026-12-15",
     "tags": [
       "景點",
@@ -1596,7 +1596,7 @@
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZVVKSFQ4ZEtaajlzTG8tN1F5ZFlxd2owaF9IVzBYTzZwQmpUdnhnNGZJenJmS0E1c3o0c1p1Ti0xMFItdFBUSFBKanhmV1gzSlhyX2VZRW10ZHBMQ1JSVEVLNmRxQzJFaGg4?oc=5"
   },
   {
@@ -1799,11 +1799,11 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
+    "base_heat": 75,
     "updated": "2026-12-15",
     "tags": [
       "活動",
@@ -1811,7 +1811,7 @@
     ],
     "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5"
   },
   {
