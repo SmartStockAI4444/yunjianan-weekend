@@ -392,11 +392,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 3,
-      "creator_mentions": 3,
-      "repeat_recommendations": 2
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 89,
+    "base_heat": 82,
     "updated": "2026-12-16",
     "tags": [
       "戶外",
@@ -405,7 +405,7 @@
     ],
     "place": "安平區",
     "q": "708 臺南市安平區漁光路118號",
-    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
   },
   {
@@ -1799,11 +1799,11 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 3,
+      "creator_mentions": 3,
+      "repeat_recommendations": 2
     },
-    "base_heat": 82,
+    "base_heat": 89,
     "updated": "2026-12-16",
     "tags": [
       "活動",
@@ -1811,7 +1811,7 @@
     ],
     "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5"
   },
   {
@@ -1963,9 +1963,9 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 5,
+      "recent_mentions": 4,
       "creator_mentions": 4,
-      "repeat_recommendations": 4
+      "repeat_recommendations": 3
     },
     "base_heat": 95,
     "updated": "2026-12-16",
@@ -1975,7 +1975,7 @@
     ],
     "place": "臺南市 67000 中西區 67000370 700",
     "q": "臺南市 67000 中西區 67000370 700",
-    "why": "最近30天公開旅遊文章提及5次，來自4個來源",
+    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdkZoOXV6dGhXTS1oZ1VMWXVZcExIRE9wMlY4cjlGLVo0NGl5TTM2M29yUV90YXZSYnNYMEZYN1YwdWVGNC10aTVkQThIX2RyaHktVV9CVHV2SXZPMzNvRGRoQXpqY1VTQnFnYw?oc=5"
   },
   {
@@ -2009,9 +2009,9 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 4,
-      "creator_mentions": 4,
-      "repeat_recommendations": 3
+      "recent_mentions": 5,
+      "creator_mentions": 5,
+      "repeat_recommendations": 4
     },
     "base_heat": 95,
     "updated": "2026-12-16",
@@ -2021,7 +2021,7 @@
     ],
     "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
     "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
+    "why": "最近30天公開旅遊文章提及5次，來自5個來源",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZmxXS2c1SUNMZnVVWDlaeFFLOGFXanNuaHdLaFc2MGg0dks5bnVwZVNPM19mSklaa3YzTXNoRnE0Vy1uWDZucVhPVGZxS2xPQ1dXazV2NUJuREFSYkI4?oc=5"
   },
   {
