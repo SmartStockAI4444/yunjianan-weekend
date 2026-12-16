@@ -1,12 +1,12 @@
 {
-  "version": "2026.12.15-auto",
-  "updated": "2026-12-15",
-  "generated_at": "2026-12-15T19:47:03+00:00",
+  "version": "2026.12.16-auto",
+  "updated": "2026-12-16",
+  "generated_at": "2026-12-16T03:50:17+00:00",
   "stats": {
-    "official": 1407,
+    "official": 1408,
     "social": 84,
     "expired_removed": 108,
-    "total": 1433
+    "total": 1434
   },
   "items": [
     {
@@ -218,7 +218,7 @@
       ],
       "place": "嘉義市",
       "q": "從城市美學到新銳創作嘉義市勇奪TaiwanDesignBEST100三項殊榮",
-      "why": "台灣年度設計指標獎項「TaiwanDesignBEST100」2026年得獎名單揭曉，嘉義市一舉獲得三項殊榮！其中「320+1嘉義市城市博覽會」榮獲「年度概念展演活動」，在地團隊「辵辵計畫」及新生代書法創作者王意淳則雙雙入選「NewPowerDiscovering」，展現嘉義市從城市策展到新世代創作的多元設計能量。 「TaiwanDesignBEST100」由設計生活風格媒體《ShoppingDe",
+      "why": "台灣年度設計指標獎項「TaiwanDesignBEST100」2026年得獎名單揭曉，嘉義市一舉獲得三項殊榮！其中「320+1嘉義市城市博覽會」榮獲「年度概念展演活動」，在地團隊「辵辵計画」及新生代書法創作者王意淳則雙雙入選「NewPowerDiscovering」，展現嘉義市從城市策展到新世代創作的多元設計能量。 「TaiwanDesignBEST100」由設計生活風格媒體《ShoppingDe",
       "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962622",
       "heat": 93,
       "sources": [
@@ -469,13 +469,36 @@
       ]
     },
     {
+      "id": "chiayi-city-event-8460f4695751",
+      "city": "嘉義",
+      "name": "115年「AI遊藝思」徵件創作比賽優勝名單揭曉！",
+      "e": "🎉",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-16",
+      "start": "2026-12-15",
+      "end": "2027-08-31",
+      "tags": [
+        "活動",
+        "嘉義市政府"
+      ],
+      "place": "嘉義市",
+      "q": "115年「AI遊藝思」徵件創作比賽優勝名單揭曉！",
+      "why": "嘉義市政府財政稅務局為推廣租稅教育，結合科技與創意，鼓勵民眾運用AI圖像生成技術，將租稅知識融入創作，透過不同視角與創意發想，呈現雲端發票、地方稅、納稅者權利保護官及便民服務等主題，藉由科技與租稅的結合，豐富租稅教育的呈現形式，讓民眾在創作過程中認識租稅與日常生活之間的關聯，也展現AI技術應用於教育宣導的多元面向。 本次徵件作品由專業評審委員依據AI技術應用",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=962897",
+      "heat": 86,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
       "id": "chiayi-city-event-b5eed0de83d6",
       "city": "嘉義",
       "name": "115年長青健行活動租稅常識問答送好禮",
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "start": "2026-12-10",
       "end": "2026-12-21",
       "tags": [
@@ -498,7 +521,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "start": "2026-11-15",
       "end": "2027-03-07",
       "tags": [
@@ -521,7 +544,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "start": "2026-08-01",
       "end": "2026-12-31",
       "tags": [
@@ -544,7 +567,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "start": "2026-01-01",
       "end": "2026-12-31",
       "tags": [
@@ -567,7 +590,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "start": "2026-10-24",
       "end": "2027-04-25",
       "tags": [
@@ -642,7 +665,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "start": "2024-12-31",
       "end": "2026-12-31",
       "tags": [
@@ -665,7 +688,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "start": "",
       "end": "",
       "tags": [
@@ -688,7 +711,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "start": "2026-10-24",
       "end": "2026-12-20",
       "tags": [
@@ -711,7 +734,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "start": "2026-11-20",
       "end": "2027-03-07",
       "tags": [
@@ -5727,7 +5750,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "文化",
@@ -5749,9 +5772,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-15",
+      "social_updated": "2026-12-16",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQnZHWHBHdjJsUThvTlNfc1BBMmdRbnB0MDY1eDhGS2duV3U3cXNUazlBYUlsWkJpMk9LUE1Ib2hkZ3VBYnNsLWlBdkJ2NjBTenFYOER4aUh1Nk9iWmN1NjB4dEltZHZ6NVlObnU3LURxUk4zZUZqQUxWNEJVYjl6SHRnUEljUko5ZE9TaExR?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWG9WVjdqd0R5OVlrd1AyV25IRlVURk5xTGN6UkpWY05IY3dOWk1zS0V3OVczZWZrcC1EWk85akpOdDNENGJDdWhDTVVNSUZlbVdBcUZrT3EwcGlEVjg0NTAwUWF2WEFhVDBYX24ybURwMHBXcjV1WWh5TnUwU29lbkFkZkdsMVZmalNULW5R?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_395000000A_000689",
@@ -8481,7 +8504,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "戶外",
@@ -8502,7 +8525,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-15",
+      "social_updated": "2026-12-16",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EaHh2dmZwTWZCdWsxY0NidXJoVmliMUw3TktybWtHRzNjelVraFhsOUZ0R2ZvNWVMM1FuNFBoUEZXbThOc1FOYnFjSTlRTERmUTZjLXNpOUx0Z9IBT0FVX3lxTE43QTNrUDhvYUFQUUVEcFJNUFRFMFllMjF3WUtkbjRiTlVLN3d0dVBlcWE3VmNMd052ZDNvYXZlUV8tbW5rN3dzMHV3U3JKRmc?oc=5"
     },
@@ -8971,7 +8994,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "文化",
@@ -8992,7 +9015,7 @@
         "repeat_recommendations": 1
       },
       "social_heat": 62,
-      "social_updated": "2026-12-15",
+      "social_updated": "2026-12-16",
       "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5zU2lyMjNpalNFZGhhclJEYVpYWEVRaHMxRzFmRm44a2VtWXFxWWtPSFMwVEZBSXFEaWY0RHhZSEZqWnBWMEZ1aF96YzMxd0xGMWfSAVJBVV95cUxOc1NpcjIzaWpTRWRoYXJSRGFaWFhFUWhzMUcxZkZuOGtlbVlxcVlrT0hTMFRGQUlxRGlmNER4WUhGalpwVjBGdWhfemMzMXdMRjFn?oc=5"
     },
@@ -10889,7 +10912,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "文化",
@@ -10910,7 +10933,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-15",
+      "social_updated": "2026-12-16",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80ajlzYmVrWjM1Vkl2OWt2TlNYejczbTBpcThQc3ZsMTR2cGNJR1VUb0ZLMVdYamM3NHFBQ29pYnlHenlzYmp3?oc=5"
     },
@@ -12999,7 +13022,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "戶外",
@@ -13020,7 +13043,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-15",
+      "social_updated": "2026-12-16",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPX0hackZVNVo3aDJXWTZwRUx1R0JuQWg2bWlCRktsWEluSEdPeDhqWFB6N09lNGlsSWFNN0d6LUh2cm1jUjdRQjhVN2s5OTlGYzFaNmhn?oc=5"
     },
@@ -13534,7 +13557,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "戶外",
@@ -13556,7 +13579,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-15",
+      "social_updated": "2026-12-16",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RU1uQS1uUEZvU3BzTmpiR1o1bFc3YWc0ekF4R2RHczhycDY5UjRrLTJGZi1QQnlDMDQwYThUZmFoaDg4b3g0TGs5MmtUTkNqdFE?oc=5"
     },
@@ -26143,7 +26166,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "景點",
         "文化",
@@ -26159,13 +26182,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 3,
+        "creator_mentions": 3,
+        "repeat_recommendations": 2
       },
-      "social_heat": 62,
-      "social_updated": "2026-12-15",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_heat": 65,
+      "social_updated": "2026-12-16",
+      "social_why": "最近30天公開旅遊文章提及3次，來自3個來源",
       "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYZVVKSFQ4ZEtaajlzTG8tN1F5ZFlxd2owaF9IVzBYTzZwQmpUdnhnNGZJenJmS0E1c3o0c1p1Ti0xMFItdFBUSFBKanhmV1gzSlhyX2VZRW10ZHBMQ1JSVEVLNmRxQzJFaGg4?oc=5"
     },
     {
@@ -26689,7 +26712,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26709,7 +26732,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "文化"
       ],
@@ -26729,7 +26752,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26749,7 +26772,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26769,7 +26792,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26789,7 +26812,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26809,7 +26832,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26829,7 +26852,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26849,7 +26872,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -26870,7 +26893,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26890,7 +26913,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26910,7 +26933,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -26931,7 +26954,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26951,7 +26974,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26971,7 +26994,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -26991,7 +27014,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27011,7 +27034,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27031,7 +27054,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -27052,7 +27075,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27072,7 +27095,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27092,7 +27115,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27112,7 +27135,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27132,7 +27155,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27152,7 +27175,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27172,7 +27195,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27192,7 +27215,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27212,7 +27235,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27232,7 +27255,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27252,7 +27275,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27272,7 +27295,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27292,7 +27315,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27312,7 +27335,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27332,7 +27355,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27352,7 +27375,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27372,7 +27395,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -27393,7 +27416,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27413,7 +27436,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27433,7 +27456,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27453,7 +27476,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27473,7 +27496,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27493,7 +27516,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27513,7 +27536,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27533,7 +27556,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27553,7 +27576,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27573,7 +27596,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27593,7 +27616,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27613,7 +27636,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27633,7 +27656,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27653,7 +27676,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -27674,7 +27697,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27694,7 +27717,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27714,7 +27737,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27734,7 +27757,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27754,7 +27777,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27774,7 +27797,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27794,7 +27817,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27814,7 +27837,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27834,7 +27857,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27854,7 +27877,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27874,7 +27897,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27894,7 +27917,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27914,7 +27937,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27934,7 +27957,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27954,7 +27977,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -27974,7 +27997,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子",
         "網路熱門"
@@ -28005,7 +28028,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28025,7 +28048,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28045,7 +28068,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28065,7 +28088,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28085,7 +28108,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子",
         "網路熱門"
@@ -28105,7 +28128,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-15",
+      "social_updated": "2026-12-16",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5"
     },
@@ -28116,7 +28139,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28136,7 +28159,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28156,7 +28179,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28176,7 +28199,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28196,7 +28219,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28216,7 +28239,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -28237,7 +28260,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -28258,7 +28281,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28278,7 +28301,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28298,7 +28321,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28318,7 +28341,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -28339,7 +28362,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -28360,7 +28383,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -28381,7 +28404,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28401,7 +28424,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28421,7 +28444,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28441,7 +28464,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28461,7 +28484,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28481,7 +28504,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28501,7 +28524,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28521,7 +28544,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28541,7 +28564,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28561,7 +28584,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28581,7 +28604,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28601,7 +28624,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -28622,7 +28645,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28642,7 +28665,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28662,7 +28685,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然",
@@ -28678,13 +28701,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 4,
+        "creator_mentions": 4,
+        "repeat_recommendations": 3
       },
-      "social_heat": 62,
-      "social_updated": "2026-12-15",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_heat": 69,
+      "social_updated": "2026-12-16",
+      "social_why": "最近30天公開旅遊文章提及4次，來自4個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
     },
     {
@@ -28694,7 +28717,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28714,7 +28737,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28734,7 +28757,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -28755,7 +28778,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28775,7 +28798,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28795,7 +28818,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -28816,7 +28839,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28836,7 +28859,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28856,7 +28879,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28876,7 +28899,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28896,7 +28919,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28916,7 +28939,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28936,7 +28959,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28956,7 +28979,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -28976,7 +28999,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "文化"
       ],
@@ -28996,7 +29019,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29016,7 +29039,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29036,7 +29059,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29056,7 +29079,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29076,7 +29099,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29096,7 +29119,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29116,7 +29139,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29136,7 +29159,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子",
         "網路熱門"
@@ -29167,7 +29190,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29187,7 +29210,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29207,7 +29230,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29227,7 +29250,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29247,7 +29270,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29267,7 +29290,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29287,7 +29310,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29307,7 +29330,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -29328,7 +29351,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29348,7 +29371,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29368,7 +29391,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29388,7 +29411,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -29409,7 +29432,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29429,7 +29452,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29449,7 +29472,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29469,7 +29492,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29489,7 +29512,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29509,7 +29532,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29529,7 +29552,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29549,7 +29572,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29569,7 +29592,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29589,7 +29612,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29609,7 +29632,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -29630,7 +29653,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29650,7 +29673,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29670,7 +29693,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29690,7 +29713,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29710,7 +29733,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子",
         "網路熱門"
@@ -29741,7 +29764,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29761,7 +29784,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29781,7 +29804,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29801,7 +29824,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29821,7 +29844,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29841,7 +29864,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "親子"
       ],
@@ -29861,7 +29884,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "戶外",
         "自然"
@@ -29910,20 +29933,20 @@
       "type": "活動",
       "src": "社群",
       "signals": {
-        "recent_mentions": 6,
-        "creator_mentions": 5,
-        "repeat_recommendations": 5
+        "recent_mentions": 5,
+        "creator_mentions": 4,
+        "repeat_recommendations": 4
       },
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "活動",
         "網路熱門"
       ],
       "place": "臺南市 67000 中西區 67000370 700",
       "q": "臺南市 67000 中西區 67000370 700",
-      "why": "最近30天公開旅遊文章提及6次，來自5個來源",
+      "why": "最近30天公開旅遊文章提及5次，來自4個來源",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdkZoOXV6dGhXTS1oZ1VMWXVZcExIRE9wMlY4cjlGLVo0NGl5TTM2M29yUV90YXZSYnNYMEZYN1YwdWVGNC10aTVkQThIX2RyaHktVV9CVHV2SXZPMzNvRGRoQXpqY1VTQnFnYw?oc=5",
-      "heat": 75,
+      "heat": 71,
       "sources": [
         "社群"
       ]
@@ -29940,7 +29963,7 @@
         "creator_mentions": 4,
         "repeat_recommendations": 3
       },
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "活動",
         "網路熱門"
@@ -29950,6 +29973,32 @@
       "why": "最近30天公開旅遊文章提及4次，來自4個來源",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZmxXS2c1SUNMZnVVWDlaeFFLOGFXanNuaHdLaFc2MGg0dks5bnVwZVNPM19mSklaa3YzTXNoRnE0Vy1uWDZucVhPVGZxS2xPQ1dXazV2NUJuREFSYkI4?oc=5",
       "heat": 69,
+      "sources": [
+        "社群"
+      ]
+    },
+    {
+      "id": "social-auto-tourism-event-Event_395000000A_008173",
+      "city": "台南",
+      "name": "2026台南萌市力",
+      "e": "🔥",
+      "type": "活動",
+      "src": "社群",
+      "signals": {
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
+      },
+      "updated": "2026-12-16",
+      "tags": [
+        "活動",
+        "網路熱門"
+      ],
+      "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
+      "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
+      "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5",
+      "heat": 62,
       "sources": [
         "社群"
       ]
@@ -30027,32 +30076,6 @@
       "q": "臺南市 67000 柳營區 67000040 736 德元埤荷蘭村",
       "why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuV0dnU01mTjY2TEI3NnBPX1duZ3o0aHZnZjZfbWtPRkpHbG1hdnBhR2ZMWXpHNzhmQy14SHMwb3Y3b1lUdTIzck8waGxvMTdTWnFHSVlhUE8ySWpwX2FpdEgwaXdIcE81?oc=5",
-      "heat": 58,
-      "sources": [
-        "社群"
-      ]
-    },
-    {
-      "id": "social-auto-tourism-event-Event_395000000A_008173",
-      "city": "台南",
-      "name": "2026台南萌市力",
-      "e": "🔥",
-      "type": "活動",
-      "src": "社群",
-      "signals": {
-        "recent_mentions": 1,
-        "creator_mentions": 1,
-        "repeat_recommendations": 0
-      },
-      "updated": "2026-12-15",
-      "tags": [
-        "活動",
-        "網路熱門"
-      ],
-      "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-      "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-      "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5",
       "heat": 58,
       "sources": [
         "社群"
@@ -30499,7 +30522,7 @@
         "creator_mentions": 1,
         "repeat_recommendations": 0
       },
-      "updated": "2026-12-15",
+      "updated": "2026-12-16",
       "tags": [
         "活動",
         "嘉義市政府",
