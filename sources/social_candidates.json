@@ -300,7 +300,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "景點",
       "戶外",
@@ -373,7 +373,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "景點",
       "文化",
@@ -397,7 +397,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "戶外",
       "自然",
@@ -927,7 +927,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "景點",
       "文化",
@@ -1588,7 +1588,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "景點",
       "文化",
@@ -1804,7 +1804,7 @@
       "repeat_recommendations": 2
     },
     "base_heat": 89,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "活動",
       "網路熱門"
@@ -1963,19 +1963,19 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 4,
+      "recent_mentions": 5,
       "creator_mentions": 4,
-      "repeat_recommendations": 3
+      "repeat_recommendations": 4
     },
     "base_heat": 95,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "臺南市 67000 中西區 67000370 700",
     "q": "臺南市 67000 中西區 67000370 700",
-    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
+    "why": "最近30天公開旅遊文章提及5次，來自4個來源",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdkZoOXV6dGhXTS1oZ1VMWXVZcExIRE9wMlY4cjlGLVo0NGl5TTM2M29yUV90YXZSYnNYMEZYN1YwdWVGNC10aTVkQThIX2RyaHktVV9CVHV2SXZPMzNvRGRoQXpqY1VTQnFnYw?oc=5"
   },
   {
@@ -2009,19 +2009,19 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 5,
-      "creator_mentions": 5,
-      "repeat_recommendations": 4
+      "recent_mentions": 4,
+      "creator_mentions": 3,
+      "repeat_recommendations": 3
     },
-    "base_heat": 95,
-    "updated": "2026-12-16",
+    "base_heat": 93,
+    "updated": "2026-12-17",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
     "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-    "why": "最近30天公開旅遊文章提及5次，來自5個來源",
+    "why": "最近30天公開旅遊文章提及4次，來自3個來源",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZmxXS2c1SUNMZnVVWDlaeFFLOGFXanNuaHdLaFc2MGg0dks5bnVwZVNPM19mSklaa3YzTXNoRnE0Vy1uWDZucVhPVGZxS2xPQ1dXazV2NUJuREFSYkI4?oc=5"
   },
   {
@@ -2087,7 +2087,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "親子",
       "網路熱門"
@@ -2130,12 +2130,12 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
-    "updated": "2026-12-16",
+    "base_heat": 75,
+    "updated": "2026-12-17",
     "tags": [
       "景點",
       "文化",
@@ -2143,7 +2143,7 @@
     ],
     "place": "臺南市 67000 東區 67000320 701 衛民街1號",
     "q": "臺南市 67000 東區 67000320 701 衛民街1號",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBid2JRMUJRU1YtdUlocDZ5aWJNUGp6NHBLd0FIWG5fR3ppSjdWa0dCc2J2WjM2SU1PWnlRcUM3eGZIblhaM3FOdzlvQzg?oc=5"
   },
   {
@@ -2159,7 +2159,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "景點",
       "戶外",
@@ -2183,7 +2183,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "景點",
       "戶外",
@@ -2207,7 +2207,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-16",
+    "updated": "2026-12-17",
     "tags": [
       "親子",
       "網路熱門"
@@ -2216,5 +2216,30 @@
     "q": "713 臺南市左鎮區榮和里62-37號",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JZ29hUmF2OWU4ejZ0T3pmcm5HSGwxem1ZR21NV1VlR241RTdGRjZiNnR5dEdpLVF5ckE1VUNxS0JWUkFTT3FWWDVSVnVmdE1ZaHhKOUVKaGQ3UHkyUEhMRmZRdnREdw?oc=5"
+  },
+  {
+    "id": "social-auto-official-chiayi-npm",
+    "city": "嘉義",
+    "name": "故宮南院",
+    "e": "🔥",
+    "type": "景點",
+    "src": "社群",
+    "signals": {
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
+    },
+    "base_heat": 75,
+    "updated": "2026-12-17",
+    "tags": [
+      "親子",
+      "室內",
+      "雨天",
+      "網路熱門"
+    ],
+    "place": "太保市",
+    "q": "國立故宮博物院南部院區",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPTjhRbjRqY2Vlczd4cjlyeGlDY3FtcFNaWWg0REVwTHJNQndfWWxaQmNvUE9QNTlNa1N1RXB0SzBVQmhZM3AyNUU0WU92bXQwaXc0RmFCSG1xbmpfekN4N19sbWh1MkdhNlJaNzd4UU9oLXFJQlM5REM5Z01kS3lqRk5QcUhKX0FUZ2NmLVZYS0kxcVRTOUdlS0RZWVNSOGxEYlZScVc5QkFqYnhDVmhLREtTYW9BeFNIOXFkbFdmM3p6QjJPOFROckNRZDk1aUY1aWQ0SlZHX1oxNm44eENsSTB5QkhHcUNXbEFxTmk4Q180SVJUTzVfRDlQQk1UUGlqSklMRGFtVnZDX0ZLdW82RzR2UzhSdlBDY043Znk1ZXdNamRHYkJib2U0MkZjTXVaRTE1bVkwWEhSRV9Fcko4ejlmQTNpei1CdzhpdHJzMTZlMnpVcHIyQVVMWWU0RGFuRlVtaFdmTG5lN2ItRFhSRkxwazI5VzBkSUJLTUJMUm0yamV3LXE5ZzE2Y1FkOGwyNmxXTkJhUUJQMW9HM2ZkSHRHLWVxeUgyYXB4Y1U2RjNjUzFjdVBoS0VCUVlyMS1HeG5laXB3OHl0Mnd1LU5KdHVQamU3OXIybHZMZFJ6cVZxVlRxdVVtQkxkX2UwVERuQld6Z2doRFlSZVI0cHBIQUxTYy02LVZfTXlQaXI0N0JJejN4S2pac3BUaVZIYzh4X1lrZmxiQVM?oc=5"
   }
 ]
