@@ -1,12 +1,12 @@
 {
   "version": "2026.12.18-auto",
   "updated": "2026-12-18",
-  "generated_at": "2026-12-18T05:48:18+00:00",
+  "generated_at": "2026-12-18T15:10:03+00:00",
   "stats": {
-    "official": 1406,
+    "official": 1409,
     "social": 86,
     "expired_removed": 108,
-    "total": 1432
+    "total": 1435
   },
   "items": [
     {
@@ -58,6 +58,30 @@
       ]
     },
     {
+      "id": "chiayi-city-news-df6363c26ee1",
+      "city": "嘉義",
+      "name": "「學姐」黃敏惠市長表揚6傑出校友同慶嘉義國中93週年校慶",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-18",
+      "start": "2026-12-18",
+      "end": "2026-12-28",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "「學姐」黃敏惠市長表揚6傑出校友同慶嘉義國中93週年校慶",
+      "why": "嘉義國中今(18)日舉行校慶運動會，今年校慶系列活動的賀聯「嘉國93永續崇善，多元展能卓越非凡」象徵永續淨零。校慶活動以國樂團演出開啟序幕，悠揚的樂聲歡迎各界貴賓，舞蹈班同學也展現青春活力，結合創意健身操表演、趣味競賽、班際大隊接力與課程博覽會等各項表現，多元展能。同為嘉義國中校友的「學姐」黃敏惠市長今日回到母校，與學弟妹們共同祝福嘉義國中93週年生日快樂，並為在商業、教育、藝術、法律等各領域擁有",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963139",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
       "id": "chiayi-city-news-5dc00c881177",
       "city": "嘉義",
       "name": "「藝彩大同百十傳頌」嘉義市西區大同國小慶祝創校110週年校慶運動會",
@@ -100,6 +124,30 @@
       "q": "主愛諸羅‧點亮24載傳承之光！嘉義市「2026平安夜踩街報佳音」溫暖登場",
       "why": "歲末年終之際，年度宗教文化盛事「主愛諸羅‧嘉福永續」2026平安夜踩街報佳音暨聖誕聯歡晚會，今(11)日晚間在嘉義市政府1樓廣場溫馨登場。嘉義市長黃敏惠出席，與天主教嘉義教區浦英雄主教、台灣基督長老教會嘉義中會洪智信議長、各教會堂神父、修女、牧師及各界貴賓、市民朋友齊聚一堂，共同點亮璀璨聖誕燈飾，為城市祈福。 黃敏惠市長表示，「平安夜踩街報佳音」自民國92年創辦以來，由市政府攜手天主教、基督教兩大",
       "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962523",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-68e3e3cf33c2",
+      "city": "嘉義",
+      "name": "嘉市管樂節邁入34年國際團隊齊聚共迎2027亞太管樂節暨年會",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-18",
+      "start": "2026-01-01",
+      "end": "2026-12-20",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "嘉市管樂節邁入34年國際團隊齊聚共迎2027亞太管樂節暨年會",
+      "why": "2026嘉義市國際管樂節熱鬧登場，嘉義市政府文化局於今（18）日晚間舉辦亞太管樂指導者協會（APBDA）貴賓歡迎餐會，迎接來自亞太各國及地區的管樂指導者、音樂家及國際團隊代表齊聚嘉義，透過音樂交流與專業對話，深化國際管樂界的友誼，也為明（2027）年嘉義市第二度承辦APBDA年會揭開序幕。 嘉義市長黃敏惠表示，嘉義市國際管樂節走過34年，從校園扎根、社區參與到國際交流，已成為嘉義最具代表性的城市文",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963157",
       "heat": 93,
       "sources": [
         "官方"
@@ -172,6 +220,30 @@
       "q": "嘉義市長黃敏惠出席南華大學三好教育園區啟用見證星雲大師教育願心傳承",
       "why": "適逢佛光山開山祖師星雲大師百歲冥誕暨南華大學創校30週年，南華大學今（12）日舉行三好教育園區啟用典禮，嘉義市長黃敏惠到場祝賀。黃敏惠市長表示，南華大學創校30年來，承載星雲大師興辦教育、弘揚人間佛教的願心，透過教育培育人才、傳遞慈悲與智慧，如今三好教育園區啟用，更象徵大師教育理念持續扎根、向下傳承，為未來教育發展開啟新的篇章。 黃敏惠市長表示，能參與南華大學30年來的發展，並見證「三好教育園區」",
       "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962571",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-48d3566d8197",
+      "city": "嘉義",
+      "name": "延續KANO情誼嘉義市與愛媛縣深化體育文化交流共譜友誼新篇章",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-18",
+      "start": "2026-12-18",
+      "end": "2026-12-28",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "延續KANO情誼嘉義市與愛媛縣深化體育文化交流共譜友誼新篇章",
+      "why": "嘉義市與日本愛媛縣長期因KANO棒球文化結緣，透過互訪及多元交流深化城市情誼。愛媛縣副知事濱里要今(18)日率領文化部門團隊訪問嘉義市，參與諸羅山盃少棒賽開幕式及嘉義市國際管樂節，並將走訪花磚博物館、嘉義市立美術館及市立博物館，透過體育賽事、音樂展演及文化場域交流，增進彼此對城市文化與發展成果的認識。 嘉義市長黃敏惠表示，嘉義市與愛媛縣的交流始於《KANO》與棒球文化，2014年《KANO》電影在",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963144",
       "heat": 93,
       "sources": [
         "官方"
@@ -1575,7 +1647,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-02-19",
       "end": "2027-02-20",
       "tags": [
@@ -1597,7 +1669,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-11-07",
       "end": "2027-11-08",
       "tags": [
@@ -1619,7 +1691,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-07-31",
       "end": "2027-08-30",
       "tags": [
@@ -1641,7 +1713,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-02-07",
       "end": "2027-03-08",
       "tags": [
@@ -1663,7 +1735,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-02-27",
       "end": "2027-03-16",
       "tags": [
@@ -1685,7 +1757,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-04-25",
       "end": "2027-04-26",
       "tags": [
@@ -1707,9 +1779,9 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-11-12",
-      "start": "2026-11-01",
-      "end": "2027-03-31",
+      "updated": "2026-12-18",
+      "start": "2026-12-01",
+      "end": "2027-04-30",
       "tags": [
         "活動"
       ],
@@ -1773,7 +1845,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2026-11-01",
       "end": "2027-03-31",
       "tags": [
@@ -1795,7 +1867,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2026-03-01",
       "end": "2026-12-31",
       "tags": [
@@ -1817,7 +1889,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-08-22",
       "end": "2027-09-12",
       "tags": [
@@ -1839,7 +1911,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-11-01",
       "end": "2028-03-31",
       "tags": [
@@ -1861,7 +1933,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-03-01",
       "end": "2027-10-18",
       "tags": [
@@ -1883,7 +1955,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-09-25",
       "end": "2027-10-11",
       "tags": [
@@ -1905,7 +1977,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-09-11",
       "end": "2027-09-11",
       "tags": [
@@ -1927,7 +1999,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-04-30",
       "end": "2027-11-30",
       "tags": [
@@ -1949,7 +2021,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2028-01-01",
       "end": "2028-01-01",
       "tags": [
@@ -1971,7 +2043,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-03-01",
       "end": "2027-12-31",
       "tags": [
@@ -2064,7 +2136,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-10-08",
       "end": "2027-11-08",
       "tags": [
@@ -2086,7 +2158,7 @@
       "e": "🏛️",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tags": [
         "親子",
         "室內",
@@ -2108,7 +2180,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-17",
+      "social_updated": "2026-12-18",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPTjhRbjRqY2Vlczd4cjlyeGlDY3FtcFNaWWg0REVwTHJNQndfWWxaQmNvUE9QNTlNa1N1RXB0SzBVQmhZM3AyNUU0WU92bXQwaXc0RmFCSG1xbmpfekN4N19sbWh1MkdhNlJaNzd4UU9oLXFJQlM5REM5Z01kS3lqRk5QcUhKX0FUZ2NmLVZYS0kxcVRTOUdlS0RZWVNSOGxEYlZScVc5QkFqYnhDVmhLREtTYW9BeFNIOXFkbFdmM3p6QjJPOFROckNRZDk1aUY1aWQ0SlZHX1oxNm44eENsSTB5QkhHcUNXbEFxTmk4Q180SVJUTzVfRDlQQk1UUGlqSklMRGFtVnZDX0ZLdW82RzR2UzhSdlBDY043Znk1ZXdNamRHYkJib2U0MkZjTXVaRTE1bVkwWEhSRV9Fcko4ejlmQTNpei1CdzhpdHJzMTZlMnpVcHIyQVVMWWU0RGFuRlVtaFdmTG5lN2ItRFhSRkxwazI5VzBkSUJLTUJMUm0yamV3LXE5ZzE2Y1FkOGwyNmxXTkJhUUJQMW9HM2ZkSHRHLWVxeUgyYXB4Y1U2RjNjUzFjdVBoS0VCUVlyMS1HeG5laXB3OHl0Mnd1LU5KdHVQamU3OXIybHZMZFJ6cVZxVlRxdVVtQkxkX2UwVERuQld6Z2doRFlSZVI0cHBIQUxTYy02LVZfTXlQaXI0N0JJejN4S2pac3BUaVZIYzh4X1lrZmxiQVM?oc=5"
     },
@@ -2155,7 +2227,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-09-29",
       "end": "2027-10-11",
       "tags": [
@@ -2177,7 +2249,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-02-14",
       "end": "2027-03-08",
       "tags": [
@@ -2199,7 +2271,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "start": "2027-07-25",
       "end": "2027-07-26",
       "tags": [
@@ -5711,7 +5783,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tags": [
         "景點",
         "文化",
@@ -5733,7 +5805,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-17",
+      "social_updated": "2026-12-18",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWG9WVjdqd0R5OVlrd1AyV25IRlVURk5xTGN6UkpWY05IY3dOWk1zS0V3OVczZWZrcC1EWk85akpOdDNENGJDdWhDTVVNSUZlbVdBcUZrT3EwcGlEVjg0NTAwUWF2WEFhVDBYX24ybURwMHBXcjV1WWh5TnUwU29lbkFkZkdsMVZmalNULW5R?oc=5"
     },
@@ -6726,7 +6798,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-11-01",
+      "updated": "2026-12-18",
       "tags": [
         "景點",
         "網路熱門"
@@ -6741,14 +6813,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
-        "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 58,
-      "social_updated": "2026-11-01",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1RcGlTa3A1d1RVRW1uY1lNaW81eEhoRkd1MTh4cGNHWkkxUTN4MXFleTFtZWw4eTlhak9KQXlFcFFjZGswMEt0MmlYVjhQaG9YVkVoZGRlcUg2MFF2Z28wR0FqSQ?oc=5"
+      "social_heat": 62,
+      "social_updated": "2026-12-18",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53dHBWU3hnWVpXWWppdy1VMmI1Y2xwMHF3OTlaWFBkbjZrNjlaM3NidENVUHRhekpoalRrdk1pUkprbHZFelBjY1cyMnV1NXVrb1V6d29CeHpFanl5MEFOdmpydw?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_395000000A_004291",
@@ -8955,7 +9027,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tags": [
         "景點",
         "文化",
@@ -8976,7 +9048,7 @@
         "repeat_recommendations": 1
       },
       "social_heat": 62,
-      "social_updated": "2026-12-17",
+      "social_updated": "2026-12-18",
       "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBid2JRMUJRU1YtdUlocDZ5aWJNUGp6NHBLd0FIWG5fR3ppSjdWa0dCc2J2WjM2SU1PWnlRcUM3eGZIblhaM3FOdzlvQzg?oc=5"
     },
@@ -10873,7 +10945,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tags": [
         "景點",
         "文化",
@@ -10894,7 +10966,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-17",
+      "social_updated": "2026-12-18",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80ajlzYmVrWjM1Vkl2OWt2TlNYejczbTBpcThQc3ZsMTR2cGNJR1VUb0ZLMVdYamM3NHFBQ29pYnlHenlzYmp3?oc=5"
     },
@@ -13518,7 +13590,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tags": [
         "景點",
         "戶外",
@@ -13540,7 +13612,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-17",
+      "social_updated": "2026-12-18",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RU1uQS1uUEZvU3BzTmpiR1o1bFc3YWc0ekF4R2RHczhycDY5UjRrLTJGZi1QQnlDMDQwYThUZmFoaDg4b3g0TGs5MmtUTkNqdFE?oc=5"
     },
@@ -18812,14 +18884,14 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-10-22",
+      "updated": "2026-12-18",
       "tags": [
         "景點",
         "戶外"
       ],
       "place": "嘉義縣 10010 梅山鄉 10010150 603",
       "q": "嘉義縣 10010 梅山鄉 10010150 603",
-      "why": "因颱風夾帶豪雨影響，造成步道下邊坡基礎土石滑落及掏空情形，自115年7月14日起全面暫時封閉步道全段。",
+      "why": "步道於115年12月18日重新開放。",
       "url": "",
       "heat": 72,
       "sources": [
@@ -20568,7 +20640,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2026-12-18",
       "tags": [
         "景點",
         "戶外",
@@ -20591,9 +20663,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-15",
+      "social_updated": "2026-12-18",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94dThYRlpWS0trZExzcGNFZVg4TVlQeC1QRWFlT2JFOVZtWUJLM2dQWVBQOERMYVUweEw3LW9WbDljNFNfcGIxMEhUbm9VVThFazNYNmNBS1lOYXVxWTM0X0VGSXJraFdKNHNZZ2QxV1JDdkFwbktuNXBxeWJaQQ?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qYjJXYUlxZElZWk1GSXRSWnJ5VFgwWF84N3NSbEJ1X2pSXy0xbUJvT3l5ZW9OLW1mcl9Nd0NGcWk5cmJ4eEpybUhDLWhfMTVja1kwRy1COWlENnlWbGItNzh3WXRtNU5menY4?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000133",
@@ -22298,7 +22370,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-07",
+      "updated": "2026-12-18",
       "tags": [
         "景點",
         "網路熱門"
@@ -22318,9 +22390,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-07",
+      "social_updated": "2026-12-18",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1heTNONTY5M1VwNXZkX3R3U1Ewb1JWeTd2QmY2aGdTTTNvSTk2TlQtWEZBSllXWVI5elRnV1JqblRiMzR5cFpTbmxxTUtaRkFPR19mV3BiRmpnYjlGa296aTRWUW1XVWpzNTAyWWdB?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWUc4VU9YWGNvR0huMWxLV3gwcGpYNDIxS2VvMTJOOFdhaE1xb3hvRU9LaV85VDJYekxTVU4wbW4xMVZhbDd1VkVTT19wTlowc0ZUMmhSNnVEYkphb0Rpd3Nnc0pocGF0?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000214",
@@ -26127,7 +26199,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tags": [
         "景點",
         "文化",
@@ -26148,7 +26220,7 @@
         "repeat_recommendations": 1
       },
       "social_heat": 62,
-      "social_updated": "2026-12-17",
+      "social_updated": "2026-12-18",
       "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jX1l3VVZSN19UeFRSeXhFR09ndlF6a1FvYkxuQ3o3cTByLWFkT2tJNzYzeXNfQ0tRNHF2S3VodWQtUkxoa18yNUFXNnNpaGhYTmJ4dFpub1JfeDE5T1VlRG9CamRHR3RfVzRERFd5eUpPZTU4RGZnUWNqeTV3UQ?oc=5"
     },
@@ -27858,7 +27930,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-17",
+      "social_updated": "2026-12-18",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JZ29hUmF2OWU4ejZ0T3pmcm5HSGwxem1ZR21NV1VlR241RTdGRjZiNnR5dEdpLVF5ckE1VUNxS0JWUkFTT3FWWDVSVnVmdE1ZaHhKOUVKaGQ3UHkyUEhMRmZRdnREdw?oc=5"
     },
@@ -28673,14 +28745,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
-      "social_updated": "2026-12-17",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
+      "social_heat": 58,
+      "social_updated": "2026-12-18",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4waUNMZ0FpLUJqaHVXOWZFVjdGT2txeElVNGNhYjFQNHR2V01LMzdZbHpNZjNMM1pTblZTN0NRRXI4Yl91WDVpdmt4dW00RVVLVE1EclRvUE9sVDN1MmJsSjJzSnFGOFJwNVE?oc=5"
     },
     {
       "id": "tainan-attraction-6160",
@@ -29905,20 +29977,20 @@
       "type": "活動",
       "src": "社群",
       "signals": {
-        "recent_mentions": 5,
+        "recent_mentions": 4,
         "creator_mentions": 4,
-        "repeat_recommendations": 4
+        "repeat_recommendations": 3
       },
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tags": [
         "活動",
         "網路熱門"
       ],
       "place": "臺南市 67000 中西區 67000370 700",
       "q": "臺南市 67000 中西區 67000370 700",
-      "why": "最近30天公開旅遊文章提及5次，來自4個來源",
+      "why": "最近30天公開旅遊文章提及4次，來自4個來源",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdkZoOXV6dGhXTS1oZ1VMWXVZcExIRE9wMlY4cjlGLVo0NGl5TTM2M29yUV90YXZSYnNYMEZYN1YwdWVGNC10aTVkQThIX2RyaHktVV9CVHV2SXZPMzNvRGRoQXpqY1VTQnFnYw?oc=5",
-      "heat": 71,
+      "heat": 69,
       "sources": [
         "社群"
       ]
@@ -29935,7 +30007,7 @@
         "creator_mentions": 3,
         "repeat_recommendations": 3
       },
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tags": [
         "活動",
         "網路熱門"
@@ -29961,7 +30033,7 @@
         "creator_mentions": 2,
         "repeat_recommendations": 1
       },
-      "updated": "2026-12-17",
+      "updated": "2026-12-18",
       "tags": [
         "活動",
         "網路熱門"
@@ -29969,7 +30041,7 @@
       "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
       "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
       "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOXzRKSnQ3OXlneUl6UjZvMi1uUTJSSkd4M3dVcXV0b0x6bE5MM0Z6TWtPckRFLXpEelVtU3V0TmdiYV9KbHplSlJCUkNNY0ljZ0E5eXEzWXFCWWVrX1AzSUNUS1BXbURjdjZMX1dnY0hXN3ZCTEVMVE0zb1FOWC0zVVpoZ2lsSW9DNnc?oc=5",
       "heat": 62,
       "sources": [
         "社群"
