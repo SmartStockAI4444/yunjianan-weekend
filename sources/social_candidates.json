@@ -295,12 +295,12 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-12-18",
+    "base_heat": 82,
+    "updated": "2026-12-19",
     "tags": [
       "景點",
       "戶外",
@@ -309,7 +309,7 @@
     ],
     "place": "嘉義市 10020 西區 10020020 600 文化路552號",
     "q": "嘉義市 10020 西區 10020020 600 文化路552號",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RU1uQS1uUEZvU3BzTmpiR1o1bFc3YWc0ekF4R2RHczhycDY5UjRrLTJGZi1QQnlDMDQwYThUZmFoaDg4b3g0TGs5MmtUTkNqdFE?oc=5"
   },
   {
@@ -392,12 +392,12 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-12-18",
+    "base_heat": 82,
+    "updated": "2026-12-19",
     "tags": [
       "戶外",
       "自然",
@@ -405,8 +405,8 @@
     ],
     "place": "安平區",
     "q": "708 臺南市安平區漁光路118號",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4waUNMZ0FpLUJqaHVXOWZFVjdGT2txeElVNGNhYjFQNHR2V01LMzdZbHpNZjNMM1pTblZTN0NRRXI4Yl91WDVpdmt4dW00RVVLVE1EclRvUE9sVDN1MmJsSjJzSnFGOFJwNVE?oc=5"
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_395000000A_000805",
@@ -927,7 +927,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "tags": [
       "景點",
       "文化",
@@ -1231,7 +1231,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "tags": [
       "景點",
       "網路熱門"
@@ -1583,12 +1583,12 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 3,
+      "creator_mentions": 3,
+      "repeat_recommendations": 2
     },
-    "base_heat": 82,
-    "updated": "2026-12-18",
+    "base_heat": 89,
+    "updated": "2026-12-19",
     "tags": [
       "景點",
       "文化",
@@ -1596,7 +1596,7 @@
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段123號",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jX1l3VVZSN19UeFRSeXhFR09ndlF6a1FvYkxuQ3o3cTByLWFkT2tJNzYzeXNfQ0tRNHF2S3VodWQtUkxoa18yNUFXNnNpaGhYTmJ4dFpub1JfeDE5T1VlRG9CamRHR3RfVzRERFd5eUpPZTU4RGZnUWNqeTV3UQ?oc=5"
   },
   {
@@ -1799,20 +1799,20 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 3,
+      "creator_mentions": 3,
+      "repeat_recommendations": 2
     },
-    "base_heat": 82,
-    "updated": "2026-12-18",
+    "base_heat": 89,
+    "updated": "2026-12-19",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOXzRKSnQ3OXlneUl6UjZvMi1uUTJSSkd4M3dVcXV0b0x6bE5MM0Z6TWtPckRFLXpEelVtU3V0TmdiYV9KbHplSlJCUkNNY0ljZ0E5eXEzWXFCWWVrX1AzSUNUS1BXbURjdjZMX1dnY0hXN3ZCTEVMVE0zb1FOWC0zVVpoZ2lsSW9DNnc?oc=5"
+    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_376490000A_000325",
@@ -1827,7 +1827,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "tags": [
       "景點",
       "網路熱門"
@@ -1835,7 +1835,7 @@
     "place": "雲林縣 10009 斗六市 10009010 640 斗六市信義里民生路187號",
     "q": "雲林縣 10009 斗六市 10009010 640 斗六市信義里民生路187號",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5xWUc4VU9YWGNvR0huMWxLV3gwcGpYNDIxS2VvMTJOOFdhaE1xb3hvRU9LaV85VDJYekxTVU4wbW4xMVZhbDd1VkVTT19wTlowc0ZUMmhSNnVEYkphb0Rpd3Nnc0pocGF0?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1pX0hQd0M5YkI2WDJNMmh3NTRWU1ZvaWFRT1RfOHBBaHB2bmxYUm5sc2lvTU5HTnBURV9sZEpvaHRRdl9nazZzbERYMDRTbDV5eWlmend6bDNoYS1vaVR6NTlWb21faWdURUZmeTdUYmpaQkttVmVBVm95aw?oc=5"
   },
   {
     "id": "social-auto-tourism-event-Event_A15011100H_002489",
@@ -1964,19 +1964,19 @@
     "src": "社群",
     "signals": {
       "recent_mentions": 4,
-      "creator_mentions": 4,
+      "creator_mentions": 3,
       "repeat_recommendations": 3
     },
-    "base_heat": 95,
-    "updated": "2026-12-18",
+    "base_heat": 93,
+    "updated": "2026-12-19",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "臺南市 67000 中西區 67000370 700",
     "q": "臺南市 67000 中西區 67000370 700",
-    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdkZoOXV6dGhXTS1oZ1VMWXVZcExIRE9wMlY4cjlGLVo0NGl5TTM2M29yUV90YXZSYnNYMEZYN1YwdWVGNC10aTVkQThIX2RyaHktVV9CVHV2SXZPMzNvRGRoQXpqY1VTQnFnYw?oc=5"
+    "why": "最近30天公開旅遊文章提及4次，來自3個來源",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_395000000A_000471",
@@ -2014,7 +2014,7 @@
       "repeat_recommendations": 3
     },
     "base_heat": 93,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "tags": [
       "活動",
       "網路熱門"
@@ -2022,7 +2022,7 @@
     "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
     "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
     "why": "最近30天公開旅遊文章提及4次，來自3個來源",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xZDNDVHRvTjRxZWJENjRYS1huVHNMRFdhVlhCcXRHQ01hNlRTVmZzSGVraFpzMndsMF9DdXJyWGhNVkNJODZPWmtrdw?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZmxXS2c1SUNMZnVVWDlaeFFLOGFXanNuaHdLaFc2MGg0dks5bnVwZVNPM19mSklaa3YzTXNoRnE0Vy1uWDZucVhPVGZxS2xPQ1dXazV2NUJuREFSYkI4?oc=5"
   },
   {
     "id": "social-auto-chiayi-city-news-4fd9c8bd1bfb",
@@ -2087,7 +2087,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-17",
+    "updated": "2026-12-19",
     "tags": [
       "親子",
       "網路熱門"
@@ -2135,7 +2135,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "tags": [
       "景點",
       "文化",
@@ -2207,7 +2207,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "tags": [
       "親子",
       "網路熱門"
@@ -2230,7 +2230,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-18",
+    "updated": "2026-12-19",
     "tags": [
       "親子",
       "室內",
@@ -2241,5 +2241,29 @@
     "q": "國立故宮博物院南部院區",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPTjhRbjRqY2Vlczd4cjlyeGlDY3FtcFNaWWg0REVwTHJNQndfWWxaQmNvUE9QNTlNa1N1RXB0SzBVQmhZM3AyNUU0WU92bXQwaXc0RmFCSG1xbmpfekN4N19sbWh1MkdhNlJaNzd4UU9oLXFJQlM5REM5Z01kS3lqRk5QcUhKX0FUZ2NmLVZYS0kxcVRTOUdlS0RZWVNSOGxEYlZScVc5QkFqYnhDVmhLREtTYW9BeFNIOXFkbFdmM3p6QjJPOFROckNRZDk1aUY1aWQ0SlZHX1oxNm44eENsSTB5QkhHcUNXbEFxTmk4Q180SVJUTzVfRDlQQk1UUGlqSklMRGFtVnZDX0ZLdW82RzR2UzhSdlBDY043Znk1ZXdNamRHYkJib2U0MkZjTXVaRTE1bVkwWEhSRV9Fcko4ejlmQTNpei1CdzhpdHJzMTZlMnpVcHIyQVVMWWU0RGFuRlVtaFdmTG5lN2ItRFhSRkxwazI5VzBkSUJLTUJMUm0yamV3LXE5ZzE2Y1FkOGwyNmxXTkJhUUJQMW9HM2ZkSHRHLWVxeUgyYXB4Y1U2RjNjUzFjdVBoS0VCUVlyMS1HeG5laXB3OHl0Mnd1LU5KdHVQamU3OXIybHZMZFJ6cVZxVlRxdVVtQkxkX2UwVERuQld6Z2doRFlSZVI0cHBIQUxTYy02LVZfTXlQaXI0N0JJejN4S2pac3BUaVZIYzh4X1lrZmxiQVM?oc=5"
+  },
+  {
+    "id": "social-auto-tourism-attraction-Attraction_395000000A_000584",
+    "city": "台南",
+    "name": "虎形山公園",
+    "e": "🔥",
+    "type": "景點",
+    "src": "社群",
+    "signals": {
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
+    },
+    "base_heat": 75,
+    "updated": "2026-12-19",
+    "tags": [
+      "景點",
+      "戶外",
+      "網路熱門"
+    ],
+    "place": "臺南市 67000 龍崎區 67000300 719 崎頂里龍崎國小旁",
+    "q": "臺南市 67000 龍崎區 67000300 719 崎頂里龍崎國小旁",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LdGtCNTNWY0txWEdyclgxYVNveDQyX1VLdndtQjZIN3dWZFppVy1taXBicjdGemRQcnZYanE4bWxObEFGUmpBSGlueXV1d0toTzFsSEcxRm84bWdvT2ZPWEZkcUEwZnNwMkJRdA?oc=5"
   }
 ]
