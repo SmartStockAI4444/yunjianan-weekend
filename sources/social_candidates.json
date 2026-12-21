@@ -300,7 +300,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "景點",
       "戶外",
@@ -392,12 +392,12 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 3,
-      "creator_mentions": 3,
-      "repeat_recommendations": 2
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 89,
-    "updated": "2026-12-20",
+    "base_heat": 75,
+    "updated": "2026-12-21",
     "tags": [
       "戶外",
       "自然",
@@ -405,7 +405,7 @@
     ],
     "place": "安平區",
     "q": "708 臺南市安平區漁光路118號",
-    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
   },
   {
@@ -927,7 +927,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "景點",
       "文化",
@@ -1231,7 +1231,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "景點",
       "網路熱門"
@@ -1588,7 +1588,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "景點",
       "文化",
@@ -1804,7 +1804,7 @@
       "repeat_recommendations": 2
     },
     "base_heat": 89,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "活動",
       "網路熱門"
@@ -1827,7 +1827,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "景點",
       "網路熱門"
@@ -1968,7 +1968,7 @@
       "repeat_recommendations": 3
     },
     "base_heat": 95,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "活動",
       "網路熱門"
@@ -2014,7 +2014,7 @@
       "repeat_recommendations": 3
     },
     "base_heat": 93,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "活動",
       "網路熱門"
@@ -2087,7 +2087,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "親子",
       "網路熱門"
@@ -2135,7 +2135,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "景點",
       "文化",
@@ -2207,7 +2207,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "親子",
       "網路熱門"
@@ -2230,7 +2230,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "親子",
       "室內",
@@ -2255,7 +2255,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "景點",
       "戶外",
@@ -2274,12 +2274,12 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-12-20",
+    "base_heat": 82,
+    "updated": "2026-12-21",
     "tags": [
       "景點",
       "文化",
@@ -2287,7 +2287,7 @@
     ],
     "place": "雲林縣 10009 虎尾鎮 10009030 632 雲林縣虎尾鎮林森路一段528號",
     "q": "雲林縣 10009 虎尾鎮 10009030 632 雲林縣虎尾鎮林森路一段528號",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lVTlSbG1BSGtMVGxjQWRLTHU1TU83V2I4UGJUTDVLZ2ZSM2UwVDFzNmtuNmNXZjZjYmYzV1Rzcy1ucmw3Tk5LRGQ2anlPd2ZYSWJubS1oTDNPSUxvd2FoWHR30gFnQVVfeXFMTzZNbWZ2X25qNlc2NU9uNERQRnM2c1VwNjEtVXVsQTBjTWNOU2Z5cGx6cm1Uc09pcGRHZ0dvN2JBTzNkd2tneU03SnJiNGdicFpvSURtY0QwdTVJcDdIZkI3NGhwSExTTQ?oc=5"
   },
   {
@@ -2303,7 +2303,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-20",
+    "updated": "2026-12-21",
     "tags": [
       "景點",
       "網路熱門"
@@ -2312,5 +2312,29 @@
     "q": "臺南市 67000 左鎮區 67000260 713 左鎮里91-2號",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNYnV0X3dDei1jX0E5VFh6ZHpYUTVtMUJlUFhkWmlfUUZEUHVhanZWZXJaWV9nbE9CZm1MRXdkWWZ5Mld5dnlpTWd6cV9COGdSd1cyc2VqV1dBYi1KbFpQVUpERHZBSE0yTWk3bkZxdFhyVlZLdTdzb2ZhT1lrLUdPSTRZUXBiQ2d6VHM0dUt2V3labEJKOVJKOXRaT192SlFZNGYtamxvY0xQVF85ZUhqSkZLU0UzaXJvaGFQc2dzUEw2WTkta19pblJlV2hQTnZvVU9ycTVpeDFDMy1PQV9DYnVkMzRnOWx2d1YwUnNCVkxYbFNVWnYtcVUwWHQ3NjRDVnQyQVo0TW5ENnNJYW82VVJBTlNQVVFGaWRCdjB0UlA4WS1WeXVCelBZdVZjOVdaRnR0OFg1alNHeUVqTlJteGd3cG1Nb21TaEYwekQwaUxPMVFCeUJXQkRzZ2Y?oc=5"
+  },
+  {
+    "id": "social-auto-tourism-attraction-Attraction_395000000A_000810",
+    "city": "台南",
+    "name": "觀夕平台",
+    "e": "🔥",
+    "type": "景點",
+    "src": "社群",
+    "signals": {
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
+    },
+    "base_heat": 75,
+    "updated": "2026-12-21",
+    "tags": [
+      "景點",
+      "文化",
+      "網路熱門"
+    ],
+    "place": "臺南市 67000 安平區 67000360 708 四草大橋南端步行約100M",
+    "q": "臺南市 67000 安平區 67000360 708 四草大橋南端步行約100M",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxbllNWk1jVTZ6a2NzZXE4eFM5OVo0MUtGVmpDTjBITm96YUZmNEQ3WEFTVmpmZ0Q4UWVIWGI2eTNhM3hlZ2ZXc2NDOUxJeE5kXzZjLTdMYTRNc0Y5Qnc?oc=5"
   }
 ]
