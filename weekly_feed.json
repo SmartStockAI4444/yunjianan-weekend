@@ -1,14 +1,230 @@
 {
   "version": "2026.12.22-auto",
   "updated": "2026-12-22",
-  "generated_at": "2026-12-22T06:58:38+00:00",
+  "generated_at": "2026-12-22T16:00:07+00:00",
   "stats": {
-    "official": 1393,
+    "official": 1402,
     "social": 90,
     "expired_removed": 109,
-    "total": 1419
+    "total": 1428
   },
   "items": [
+    {
+      "id": "chiayi-city-news-c13c3e287589",
+      "city": "嘉義",
+      "name": "《諸羅開城》音樂MV跨國共譜嘉義故事嘉管節孕育音樂人才",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-12",
+      "start": "2026-12-12",
+      "end": "2026-12-22",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "《諸羅開城》音樂MV跨國共譜嘉義故事嘉管節孕育音樂人才",
+      "why": "嘉義市政府文化局支持補助製作的《諸羅開城》音樂MV，以管樂演奏訴說嘉義建城歷史，串聯城市地景、在地藝術與跨世代音樂人才，展現嘉頌重奏團與日本東京佼成管樂團（TokyoKoseiWindOrchestra）國際合作。作品收錄於《樂脈》專輯，由兩團合作錄製，呈現嘉義市國際管樂節多年深耕所累積的國際交流能量與人才培育成果，讓嘉義的城市故事透過音樂傳向國際。 嘉義市市長黃敏惠表示，嘉義市國際管樂節不只是一",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962573",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-df6363c26ee1",
+      "city": "嘉義",
+      "name": "「學姐」黃敏惠市長表揚6傑出校友同慶嘉義國中93週年校慶",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-18",
+      "start": "2026-12-18",
+      "end": "2026-12-28",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "「學姐」黃敏惠市長表揚6傑出校友同慶嘉義國中93週年校慶",
+      "why": "嘉義國中今(18)日舉行校慶運動會，今年校慶系列活動的賀聯「嘉國93永續崇善，多元展能卓越非凡」象徵永續淨零。校慶活動以國樂團演出開啟序幕，悠揚的樂聲歡迎各界貴賓，舞蹈班同學也展現青春活力，結合創意健身操表演、趣味競賽、班際大隊接力與課程博覽會等各項表現，多元展能。同為嘉義國中校友的「學姐」黃敏惠市長今日回到母校，與學弟妹們共同祝福嘉義國中93週年生日快樂，並為在商業、教育、藝術、法律等各領域擁有",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963139",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-5dc00c881177",
+      "city": "嘉義",
+      "name": "「藝彩大同百十傳頌」嘉義市西區大同國小慶祝創校110週年校慶運動會",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-12",
+      "start": "2026-12-12",
+      "end": "2026-12-22",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "「藝彩大同百十傳頌」嘉義市西區大同國小慶祝創校110週年校慶運動會",
+      "why": "嘉義市西區大同國民小學今(12)日舉辦110週年校慶活動，以「藝彩大同．百十傳頌」為主題，由嘉義市副市長林瑞彥代表黃敏惠市長出席，見證大同走過一世紀又十年的歷史榮耀。活動現場洋溢著歡樂與感動，不僅展現學校深厚的藝術教育底蘊，更傳遞世代傳承、共創未來的教育精神。 林瑞彥副市長表示，今年市府持續投入資源改善校園環境，包括星象廳拆除整地228萬元、禮運樓西側老舊廁所整修800萬元，以及禮運樓與大同樓屋頂",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962572",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-99e419ec6caf",
+      "city": "嘉義",
+      "name": "嘉義市兩家民宿蟬聯金質好客民宿淌淌時光、小小逐月坊展現老屋待客魅力",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-17",
+      "start": "2026-12-17",
+      "end": "2026-12-27",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "嘉義市兩家民宿蟬聯金質好客民宿淌淌時光、小小逐月坊展現老屋待客魅力",
+      "why": "嘉義市民宿再傳捷報！交通部觀光署第2屆「金質好客民宿」評選結果揭曉，嘉義市「淌淌時光」及「小小逐月坊」雙雙獲選，繼民國113年首屆獲獎後，再度獲得肯定。頒獎典禮上，淌淌時光經營者的父母也一同至現場，與家人共同見證再次獲獎的喜悅。 位於市中心巷弄的「淌淌時光」，由民國五十年代的老宅改造而成，保留原有的花窗、樓道與格局，再以柔和色調和簡約設計整理住宿空間。旅人白天可以步行探索市區街巷，回到民宿後，坐在",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963038",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-a5fcc46ec7dc",
+      "city": "嘉義",
+      "name": "尋光而來、為愛而聚！靈鷲山歲末感恩音樂會溫馨登場攜手迎接2027年嘉義講堂落成",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-20",
+      "start": "2026-12-20",
+      "end": "2026-12-30",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "尋光而來、為愛而聚！靈鷲山歲末感恩音樂會溫馨登場攜手迎接2027年嘉義講堂落成",
+      "why": "靈鷲山嘉義中心今（20）日舉辦「抵嘉·尋光而來為愛而聚」小市集×感恩音樂會，嘉義市副市長陳永豐代表黃敏惠市長出席活動，與市民一同感受歲末的溫馨與感動。活動結合佛法文化、公益關懷、蔬食護生與在地創生，透過跨世代演出、文創市集及點亮心燈儀式，凝聚各界善願，也共同迎接明（116）年嘉義講堂的落成啟用。 陳永豐副市長表示，靈鷲山在開山住持心道法師的帶領下，長期推廣「愛心、慈悲、和平」及「愛地球、愛和平」的",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963253",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-48d3566d8197",
+      "city": "嘉義",
+      "name": "延續KANO情誼嘉義市與愛媛縣深化體育文化交流共譜友誼新篇章",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-18",
+      "start": "2026-12-18",
+      "end": "2026-12-28",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "延續KANO情誼嘉義市與愛媛縣深化體育文化交流共譜友誼新篇章",
+      "why": "嘉義市與日本愛媛縣長期因KANO棒球文化結緣，透過互訪及多元交流深化城市情誼。愛媛縣副知事濱里要今(18)日率領文化部門團隊訪問嘉義市，參與諸羅山盃少棒賽開幕式及嘉義市國際管樂節，並將走訪花磚博物館、嘉義市立美術館及市立博物館，透過體育賽事、音樂展演及文化場域交流，增進彼此對城市文化與發展成果的認識。 嘉義市長黃敏惠表示，嘉義市與愛媛縣的交流始於《KANO》與棒球文化，2014年《KANO》電影在",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963144",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-a6d641da5dc3",
+      "city": "嘉義",
+      "name": "從城市美學到新銳創作嘉義市勇奪TaiwanDesignBEST100三項殊榮",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-13",
+      "start": "2026-12-13",
+      "end": "2026-12-23",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "從城市美學到新銳創作嘉義市勇奪TaiwanDesignBEST100三項殊榮",
+      "why": "台灣年度設計指標獎項「TaiwanDesignBEST100」2026年得獎名單揭曉，嘉義市一舉獲得三項殊榮！其中「320+1嘉義市城市博覽會」榮獲「年度概念展演活動」，在地團隊「辵辵計画」及新生代書法創作者王意淳則雙雙入選「NewPowerDiscovering」，展現嘉義市從城市策展到新世代創作的多元設計能量。 「TaiwanDesignBEST100」由設計生活風格媒體《ShoppingDe",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962622",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-16d1af0ba247",
+      "city": "嘉義",
+      "name": "從照顧到陪伴！嘉市身障歲末聯歡溫馨登場明年身障福利服務及相關計畫投入逾10億元",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-19",
+      "start": "2026-12-19",
+      "end": "2026-12-29",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "從照顧到陪伴！嘉市身障歲末聯歡溫馨登場明年身障福利服務及相關計畫投入逾10億元",
+      "why": "歲末相聚，感恩一路同行！嘉義市政府今（19）日於小原婚宴餐廳舉辦「嘉義市115年度身心障礙人士歲末聯歡活動」，由社團法人嘉義市盲人福利協進會承辦，邀集身心障礙朋友、家屬及各福利團體約630人共襄盛舉，在溫馨歡樂的氛圍中迎接歲末。嘉義市長黃敏惠也出席與現場貴賓及身心障礙朋友共享團聚時光，傳遞關懷與祝福。適逢市長任期即將屆滿，今年的歲末相聚更添特殊意義，不僅是年度溫馨盛會，更見證市府與身心障礙團體多年",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963210",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-a3804aad7182",
+      "city": "嘉義",
+      "name": "文化實力再獲肯定！嘉市國際管樂節、320+1城市博覽會雙獲台灣活動卓越獎",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-15",
+      "start": "2026-12-15",
+      "end": "2026-12-25",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "文化實力再獲肯定！嘉市國際管樂節、320+1城市博覽會雙獲台灣活動卓越獎",
+      "why": "嘉義市政府再傳捷報！在「第十三屆台灣活動卓越獎」評選中，嘉義市以深耕多年的城市文化品牌「嘉義市國際管樂節」，以及展現城市創新治理成果的「320+1嘉義市城市博覽會」，雙雙獲得評審肯定。其中，嘉義市國際管樂節榮獲公共服務類金質獎，320+1嘉義市城市博覽會則以創新策展及跨域整合成果獲得肯定，充分展現嘉義市長期深耕文化、持續推動城市創新的豐碩成果。文化局於昨（14）日市務會議中將獎項轉呈黃敏惠市長，與",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962777",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
     {
       "id": "factory-chiayi-otherworld",
       "city": "嘉義",
@@ -6444,13 +6660,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
+      "social_heat": 58,
       "social_updated": "2026-12-22",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2drNHY4MXRmbVFZVU81UmdpSUhKaG1rQ0d0RzBYc2Z2X2wxRUhVTUoxRTZPWGZVMm10amdNa1NaTmRLenBISndQRFZzcHJUeWxpMUx2NV9Gc3F0SS1GNTZZOTRoZm5IMmNfQUxVX1FpbGhMTm92NExaTXBoYS1VOTNCWQ?oc=5"
     },
     {
@@ -10598,7 +10814,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-21",
+      "updated": "2026-12-22",
       "tags": [
         "景點",
         "文化",
@@ -10619,7 +10835,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-21",
+      "social_updated": "2026-12-22",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80ajlzYmVrWjM1Vkl2OWt2TlNYejczbTBpcThQc3ZsMTR2cGNJR1VUb0ZLMVdYamM3NHFBQ29pYnlHenlzYmp3?oc=5"
     },
@@ -13260,13 +13476,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
+      "social_heat": 58,
       "social_updated": "2026-12-22",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RU1uQS1uUEZvU3BzTmpiR1o1bFc3YWc0ekF4R2RHczhycDY5UjRrLTJGZi1QQnlDMDQwYThUZmFoaDg4b3g0TGs5MmtUTkNqdFE?oc=5"
     },
     {
@@ -20293,7 +20509,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "tags": [
         "景點",
         "戶外",
@@ -20316,7 +20532,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-18",
+      "social_updated": "2026-12-22",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qYjJXYUlxZElZWk1GSXRSWnJ5VFgwWF84N3NSbEJ1X2pSXy0xbUJvT3l5ZW9OLW1mcl9Nd0NGcWk5cmJ4eEpybUhDLWhfMTVja1kwRy1COWlENnlWbGItNzh3WXRtNU5menY4?oc=5"
     },
@@ -24852,7 +25068,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-18",
+      "updated": "2026-12-22",
       "tags": [
         "景點",
         "文化",
@@ -24873,9 +25089,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-11-06",
+      "social_updated": "2026-12-22",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91VEZ5UmxDWVozMnZuNkdDNlZQOHAxXzY3VlJSVWYzUDc1OHJ1bklMbkNzZkdmMklDSFdWdi13Yl9iRmZOUnItd21ONlRYck9QNU93NA?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBma3E2Y081R0JBZjVCQUozUFcyS1pQcWtySjV1NHFOU2h6b3cwMzdfaXh5QjhKaEJ6dW1YR1ZmT2E1V1p0QWQtdEVNVGo5SGhx0gFWQVVfeXFMUGpUTGxibENqSlExdFY1YzFTXzJXc2hiLWhieGVqR3Vla1A0R0EtZkJwdGQzYWxxRExpLUlZLS1MbzZ6MEZWaU14YTc5VlVKbFUyQ2txYUE?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000221",
@@ -25826,13 +26042,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
+      "social_heat": 58,
       "social_updated": "2026-12-22",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lVTlSbG1BSGtMVGxjQWRLTHU1TU83V2I4UGJUTDVLZ2ZSM2UwVDFzNmtuNmNXZjZjYmYzV1Rzcy1ucmw3Tk5LRGQ2anlPd2ZYSWJubS1oTDNPSUxvd2FoWHR30gFnQVVfeXFMTzZNbWZ2X25qNlc2NU9uNERQRnM2c1VwNjEtVXVsQTBjTWNOU2Z5cGx6cm1Uc09pcGRHZ0dvN2JBTzNkd2tneU03SnJiNGdicFpvSURtY0QwdTVJcDdIZkI3NGhwSExTTQ?oc=5"
     },
     {
@@ -29667,9 +29883,9 @@
       "type": "活動",
       "src": "社群",
       "signals": {
-        "recent_mentions": 4,
+        "recent_mentions": 3,
         "creator_mentions": 3,
-        "repeat_recommendations": 3
+        "repeat_recommendations": 2
       },
       "updated": "2026-12-22",
       "tags": [
@@ -29678,9 +29894,9 @@
       ],
       "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
       "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-      "why": "最近30天公開旅遊文章提及4次，來自3個來源",
+      "why": "最近30天公開旅遊文章提及3次，來自3個來源",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xZDNDVHRvTjRxZWJENjRYS1huVHNMRFdhVlhCcXRHQ01hNlRTVmZzSGVraFpzMndsMF9DdXJyWGhNVkNJODZPWmtrdw?oc=5",
-      "heat": 68,
+      "heat": 65,
       "sources": [
         "社群"
       ]
@@ -29693,9 +29909,9 @@
       "type": "活動",
       "src": "社群",
       "signals": {
-        "recent_mentions": 3,
-        "creator_mentions": 3,
-        "repeat_recommendations": 2
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
       "updated": "2026-12-22",
       "tags": [
@@ -29704,9 +29920,9 @@
       ],
       "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
       "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-      "why": "最近30天公開旅遊文章提及3次，來自3個來源",
+      "why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5",
-      "heat": 65,
+      "heat": 62,
       "sources": [
         "社群"
       ]
