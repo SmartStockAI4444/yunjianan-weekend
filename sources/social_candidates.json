@@ -310,7 +310,7 @@
     "place": "嘉義市 10020 西區 10020020 600 文化路552號",
     "q": "嘉義市 10020 西區 10020020 600 文化路552號",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQcVI1ZWlNTkI0a1AyQWJrQTh3VUJoMnByYjB1SUVzMC1QQTdxaE1naDFzVEFaUXRyb0NjRlAwckk0RHF1bjgtdnpvalpHQlhobEZSNEtTdmhZbFhsbnFMOGlMZVpLLTMwdVRUekFmdTFsR0FWZ0E4MVZxR1VhWU5TaVFIdF93TENaLUx5NjhiS2cxNGhsaEp2NTgwSnFmZGI3M0t0QzQ0cmRSeWllX25PS3ROUGZ4U1dKRzVhQjQyUWZjX2NyNWVFRjQ2d2ItS3lKMmltelpEbVZFZkNiSXhjTkhKZE5xb3hzdHVXa1dVbzFmQ1NvU1pGZkQybHlRRHdvd3FtZzBQLWlPMktsVnYzRFZua1pPWEJSUnlEU2Iza3dLTHNDYThMd0l5bk1MNjdNX0JiM1RR?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RU1uQS1uUEZvU3BzTmpiR1o1bFc3YWc0ekF4R2RHczhycDY5UjRrLTJGZi1QQnlDMDQwYThUZmFoaDg4b3g0TGs5MmtUTkNqdFE?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_395000000A_000542",
@@ -1226,11 +1226,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
+    "base_heat": 82,
     "updated": "2026-12-23",
     "tags": [
       "景點",
@@ -1238,8 +1238,8 @@
     ],
     "place": "臺南市 67000 柳營區 67000040 736 神農里新厝100號",
     "q": "臺南市 67000 柳營區 67000040 736 神農里新厝100號",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2drNHY4MXRmbVFZVU81UmdpSUhKaG1rQ0d0RzBYc2Z2X2wxRUhVTUoxRTZPWGZVMm10amdNa1NaTmRLenBISndQRFZzcHJUeWxpMUx2NV9Gc3F0SS1GNTZZOTRoZm5IMmNfQUxVX1FpbGhMTm92NExaTXBoYS1VOTNCWQ?oc=5"
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvakl6SnhjWlpVaUVsUWdVdkVxUTV3ek96ZERST1FrbDdpb3lDNENyYlBSWkY2UVh4ZWVvRE13ZXlXcHYzZ3NlOTBhaXB4eFZUZ2JMeHN5NDB4NFU?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_376490000A_000330",
@@ -1799,11 +1799,11 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 3,
-      "creator_mentions": 3,
-      "repeat_recommendations": 2
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 89,
+    "base_heat": 82,
     "updated": "2026-12-23",
     "tags": [
       "活動",
@@ -1811,7 +1811,7 @@
     ],
     "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5"
   },
   {
@@ -1963,11 +1963,11 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 4,
-      "creator_mentions": 4,
-      "repeat_recommendations": 3
+      "recent_mentions": 3,
+      "creator_mentions": 3,
+      "repeat_recommendations": 2
     },
-    "base_heat": 95,
+    "base_heat": 89,
     "updated": "2026-12-23",
     "tags": [
       "活動",
@@ -1975,7 +1975,7 @@
     ],
     "place": "臺南市 67000 中西區 67000370 700",
     "q": "臺南市 67000 中西區 67000370 700",
-    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
+    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5"
   },
   {
@@ -2009,9 +2009,9 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 5,
+      "recent_mentions": 4,
       "creator_mentions": 4,
-      "repeat_recommendations": 4
+      "repeat_recommendations": 3
     },
     "base_heat": 95,
     "updated": "2026-12-23",
@@ -2021,7 +2021,7 @@
     ],
     "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
     "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-    "why": "最近30天公開旅遊文章提及5次，來自4個來源",
+    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xZDNDVHRvTjRxZWJENjRYS1huVHNMRFdhVlhCcXRHQ01hNlRTVmZzSGVraFpzMndsMF9DdXJyWGhNVkNJODZPWmtrdw?oc=5"
   },
   {
@@ -2274,11 +2274,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
+    "base_heat": 82,
     "updated": "2026-12-23",
     "tags": [
       "景點",
@@ -2287,7 +2287,7 @@
     ],
     "place": "雲林縣 10009 虎尾鎮 10009030 632 雲林縣虎尾鎮林森路一段528號",
     "q": "雲林縣 10009 虎尾鎮 10009030 632 雲林縣虎尾鎮林森路一段528號",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lVTlSbG1BSGtMVGxjQWRLTHU1TU83V2I4UGJUTDVLZ2ZSM2UwVDFzNmtuNmNXZjZjYmYzV1Rzcy1ucmw3Tk5LRGQ2anlPd2ZYSWJubS1oTDNPSUxvd2FoWHR30gFnQVVfeXFMTzZNbWZ2X25qNlc2NU9uNERQRnM2c1VwNjEtVXVsQTBjTWNOU2Z5cGx6cm1Uc09pcGRHZ0dvN2JBTzNkd2tneU03SnJiNGdicFpvSURtY0QwdTVJcDdIZkI3NGhwSExTTQ?oc=5"
   },
   {

@@ -1,14 +1,206 @@
 {
   "version": "2026.12.23-auto",
   "updated": "2026-12-23",
-  "generated_at": "2026-12-23T06:26:49+00:00",
+  "generated_at": "2026-12-23T15:54:27+00:00",
   "stats": {
-    "official": 1393,
+    "official": 1401,
     "social": 90,
     "expired_removed": 109,
-    "total": 1419
+    "total": 1427
   },
   "items": [
+    {
+      "id": "chiayi-city-news-df6363c26ee1",
+      "city": "嘉義",
+      "name": "「學姐」黃敏惠市長表揚6傑出校友同慶嘉義國中93週年校慶",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-18",
+      "start": "2026-12-18",
+      "end": "2026-12-28",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "「學姐」黃敏惠市長表揚6傑出校友同慶嘉義國中93週年校慶",
+      "why": "嘉義國中今(18)日舉行校慶運動會，今年校慶系列活動的賀聯「嘉國93永續崇善，多元展能卓越非凡」象徵永續淨零。校慶活動以國樂團演出開啟序幕，悠揚的樂聲歡迎各界貴賓，舞蹈班同學也展現青春活力，結合創意健身操表演、趣味競賽、班際大隊接力與課程博覽會等各項表現，多元展能。同為嘉義國中校友的「學姐」黃敏惠市長今日回到母校，與學弟妹們共同祝福嘉義國中93週年生日快樂，並為在商業、教育、藝術、法律等各領域擁有",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963139",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-99e419ec6caf",
+      "city": "嘉義",
+      "name": "嘉義市兩家民宿蟬聯金質好客民宿淌淌時光、小小逐月坊展現老屋待客魅力",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-17",
+      "start": "2026-12-17",
+      "end": "2026-12-27",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "嘉義市兩家民宿蟬聯金質好客民宿淌淌時光、小小逐月坊展現老屋待客魅力",
+      "why": "嘉義市民宿再傳捷報！交通部觀光署第2屆「金質好客民宿」評選結果揭曉，嘉義市「淌淌時光」及「小小逐月坊」雙雙獲選，繼民國113年首屆獲獎後，再度獲得肯定。頒獎典禮上，淌淌時光經營者的父母也一同至現場，與家人共同見證再次獲獎的喜悅。 位於市中心巷弄的「淌淌時光」，由民國五十年代的老宅改造而成，保留原有的花窗、樓道與格局，再以柔和色調和簡約設計整理住宿空間。旅人白天可以步行探索市區街巷，回到民宿後，坐在",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963038",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-a5fcc46ec7dc",
+      "city": "嘉義",
+      "name": "尋光而來、為愛而聚！靈鷲山歲末感恩音樂會溫馨登場攜手迎接2027年嘉義講堂落成",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-20",
+      "start": "2026-12-20",
+      "end": "2026-12-30",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "尋光而來、為愛而聚！靈鷲山歲末感恩音樂會溫馨登場攜手迎接2027年嘉義講堂落成",
+      "why": "靈鷲山嘉義中心今（20）日舉辦「抵嘉·尋光而來為愛而聚」小市集×感恩音樂會，嘉義市副市長陳永豐代表黃敏惠市長出席活動，與市民一同感受歲末的溫馨與感動。活動結合佛法文化、公益關懷、蔬食護生與在地創生，透過跨世代演出、文創市集及點亮心燈儀式，凝聚各界善願，也共同迎接明（116）年嘉義講堂的落成啟用。 陳永豐副市長表示，靈鷲山在開山住持心道法師的帶領下，長期推廣「愛心、慈悲、和平」及「愛地球、愛和平」的",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963253",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-48d3566d8197",
+      "city": "嘉義",
+      "name": "延續KANO情誼嘉義市與愛媛縣深化體育文化交流共譜友誼新篇章",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-18",
+      "start": "2026-12-18",
+      "end": "2026-12-28",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "延續KANO情誼嘉義市與愛媛縣深化體育文化交流共譜友誼新篇章",
+      "why": "嘉義市與日本愛媛縣長期因KANO棒球文化結緣，透過互訪及多元交流深化城市情誼。愛媛縣副知事濱里要今(18)日率領文化部門團隊訪問嘉義市，參與諸羅山盃少棒賽開幕式及嘉義市國際管樂節，並將走訪花磚博物館、嘉義市立美術館及市立博物館，透過體育賽事、音樂展演及文化場域交流，增進彼此對城市文化與發展成果的認識。 嘉義市長黃敏惠表示，嘉義市與愛媛縣的交流始於《KANO》與棒球文化，2014年《KANO》電影在",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963144",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-16d1af0ba247",
+      "city": "嘉義",
+      "name": "從照顧到陪伴！嘉市身障歲末聯歡溫馨登場明年身障福利服務及相關計畫投入逾10億元",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-19",
+      "start": "2026-12-19",
+      "end": "2026-12-29",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "從照顧到陪伴！嘉市身障歲末聯歡溫馨登場明年身障福利服務及相關計畫投入逾10億元",
+      "why": "歲末相聚，感恩一路同行！嘉義市政府今（19）日於小原婚宴餐廳舉辦「嘉義市115年度身心障礙人士歲末聯歡活動」，由社團法人嘉義市盲人福利協進會承辦，邀集身心障礙朋友、家屬及各福利團體約630人共襄盛舉，在溫馨歡樂的氛圍中迎接歲末。嘉義市長黃敏惠也出席與現場貴賓及身心障礙朋友共享團聚時光，傳遞關懷與祝福。適逢市長任期即將屆滿，今年的歲末相聚更添特殊意義，不僅是年度溫馨盛會，更見證市府與身心障礙團體多年",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963210",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-879baa0c4a80",
+      "city": "嘉義",
+      "name": "從茶香餅乾到樂樂棒球垂楊國小與美國StocktonUniversity師生展開跨文化交流",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-23",
+      "start": "2026-12-23",
+      "end": "2027-01-02",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "從茶香餅乾到樂樂棒球垂楊國小與美國StocktonUniversity師生展開跨文化交流",
+      "why": "一塊茶香餅乾，傳遞臺灣飲食文化；一堂數學課，開啟跨國學習視野；一場樂樂棒球交流，讓不同國家的學生在揮棒與歡笑中成為朋友。嘉義市西區垂楊國小日前迎接美國紐澤西州StocktonUniversity（史塔克頓大學）2位教授及12位大學生到校交流，透過校園導覽、食育共學、入班教學及樂樂棒球體驗，讓國際交流走進校園日常，學生也在真實互動中運用英語、認識多元文化，展現嘉義市結合在地特色推動國際教育的成果。 ",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963506",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-4301982d7c6a",
+      "city": "嘉義",
+      "name": "搭客運遊嘉義行憲紀念日連假省錢聽管樂、逛市集",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-23",
+      "start": "2026-12-24",
+      "end": "2026-12-31",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "搭客運遊嘉義行憲紀念日連假省錢聽管樂、逛市集",
+      "why": "行憲紀念日連假即將到來，適逢耶誕佳節，交通部公路局自12月24日至12月27日推出多項公共運輸優惠措施，包含83條國道客運路線享85折票價優惠；另搭配TPASS2.0+常客優惠措施，持電子票證或電子支付APP，累積搭乘國道客運2至3次再享15%回饋、4次以上再享30%回饋；以及於今年底前(115年12月31日)，註冊交通部「綠色運輸服務平台」，還可再加碼3%回饋，整體票價最低可達57折。此外，連假",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963495",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-a3804aad7182",
+      "city": "嘉義",
+      "name": "文化實力再獲肯定！嘉市國際管樂節、320+1城市博覽會雙獲台灣活動卓越獎",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-15",
+      "start": "2026-12-15",
+      "end": "2026-12-25",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "文化實力再獲肯定！嘉市國際管樂節、320+1城市博覽會雙獲台灣活動卓越獎",
+      "why": "嘉義市政府再傳捷報！在「第十三屆台灣活動卓越獎」評選中，嘉義市以深耕多年的城市文化品牌「嘉義市國際管樂節」，以及展現城市創新治理成果的「320+1嘉義市城市博覽會」，雙雙獲得評審肯定。其中，嘉義市國際管樂節榮獲公共服務類金質獎，320+1嘉義市城市博覽會則以創新策展及跨域整合成果獲得肯定，充分展現嘉義市長期深耕文化、持續推動城市創新的豐碩成果。文化局於昨（14）日市務會議中將獎項轉呈黃敏惠市長，與",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=962777",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
     {
       "id": "factory-chiayi-otherworld",
       "city": "嘉義",
@@ -1267,7 +1459,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-02-19",
       "end": "2027-02-20",
       "tags": [
@@ -1289,7 +1481,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-11-07",
       "end": "2027-11-08",
       "tags": [
@@ -1311,7 +1503,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-07-31",
       "end": "2027-08-30",
       "tags": [
@@ -1333,7 +1525,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-02-07",
       "end": "2027-03-08",
       "tags": [
@@ -1355,7 +1547,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-02-27",
       "end": "2027-03-16",
       "tags": [
@@ -1377,7 +1569,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-04-25",
       "end": "2027-04-26",
       "tags": [
@@ -1399,7 +1591,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-18",
+      "updated": "2026-12-23",
       "start": "2026-12-01",
       "end": "2027-04-30",
       "tags": [
@@ -1465,7 +1657,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2026-11-01",
       "end": "2027-03-31",
       "tags": [
@@ -1487,7 +1679,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2026-03-01",
       "end": "2026-12-31",
       "tags": [
@@ -1509,7 +1701,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-08-22",
       "end": "2027-09-12",
       "tags": [
@@ -1531,7 +1723,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-11-01",
       "end": "2028-03-31",
       "tags": [
@@ -1553,7 +1745,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-01-01",
       "end": "2027-01-01",
       "tags": [
@@ -1575,7 +1767,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-03-01",
       "end": "2027-10-18",
       "tags": [
@@ -1597,7 +1789,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-09-25",
       "end": "2027-10-11",
       "tags": [
@@ -1619,7 +1811,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-09-11",
       "end": "2027-09-11",
       "tags": [
@@ -1641,7 +1833,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-04-30",
       "end": "2027-11-30",
       "tags": [
@@ -1663,7 +1855,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-03-01",
       "end": "2027-12-31",
       "tags": [
@@ -1756,7 +1948,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-10-08",
       "end": "2027-11-08",
       "tags": [
@@ -1847,7 +2039,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-09-29",
       "end": "2027-10-11",
       "tags": [
@@ -1869,7 +2061,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-02-14",
       "end": "2027-03-08",
       "tags": [
@@ -1891,7 +2083,7 @@
       "e": "🎉",
       "type": "活動",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-23",
       "start": "2027-07-25",
       "end": "2027-07-26",
       "tags": [
@@ -6444,14 +6636,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
-        "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 58,
+      "social_heat": 62,
       "social_updated": "2026-12-23",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV2drNHY4MXRmbVFZVU81UmdpSUhKaG1rQ0d0RzBYc2Z2X2wxRUhVTUoxRTZPWGZVMm10amdNa1NaTmRLenBISndQRFZzcHJUeWxpMUx2NV9Gc3F0SS1GNTZZOTRoZm5IMmNfQUxVX1FpbGhMTm92NExaTXBoYS1VOTNCWQ?oc=5"
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvakl6SnhjWlpVaUVsUWdVdkVxUTV3ek96ZERST1FrbDdpb3lDNENyYlBSWkY2UVh4ZWVvRE13ZXlXcHYzZ3NlOTBhaXB4eFZUZ2JMeHN5NDB4NFU?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_395000000A_004291",
@@ -13267,7 +13459,7 @@
       "social_heat": 58,
       "social_updated": "2026-12-23",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQcVI1ZWlNTkI0a1AyQWJrQTh3VUJoMnByYjB1SUVzMC1QQTdxaE1naDFzVEFaUXRyb0NjRlAwckk0RHF1bjgtdnpvalpHQlhobEZSNEtTdmhZbFhsbnFMOGlMZVpLLTMwdVRUekFmdTFsR0FWZ0E4MVZxR1VhWU5TaVFIdF93TENaLUx5NjhiS2cxNGhsaEp2NTgwSnFmZGI3M0t0QzQ0cmRSeWllX25PS3ROUGZ4U1dKRzVhQjQyUWZjX2NyNWVFRjQ2d2ItS3lKMmltelpEbVZFZkNiSXhjTkhKZE5xb3hzdHVXa1dVbzFmQ1NvU1pGZkQybHlRRHdvd3FtZzBQLWlPMktsVnYzRFZua1pPWEJSUnlEU2Iza3dLTHNDYThMd0l5bk1MNjdNX0JiM1RR?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RU1uQS1uUEZvU3BzTmpiR1o1bFc3YWc0ekF4R2RHczhycDY5UjRrLTJGZi1QQnlDMDQwYThUZmFoaDg4b3g0TGs5MmtUTkNqdFE?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376600000A_000003",
@@ -25826,13 +26018,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
-        "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 58,
+      "social_heat": 62,
       "social_updated": "2026-12-23",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lVTlSbG1BSGtMVGxjQWRLTHU1TU83V2I4UGJUTDVLZ2ZSM2UwVDFzNmtuNmNXZjZjYmYzV1Rzcy1ucmw3Tk5LRGQ2anlPd2ZYSWJubS1oTDNPSUxvd2FoWHR30gFnQVVfeXFMTzZNbWZ2X25qNlc2NU9uNERQRnM2c1VwNjEtVXVsQTBjTWNOU2Z5cGx6cm1Uc09pcGRHZ0dvN2JBTzNkd2tneU03SnJiNGdicFpvSURtY0QwdTVJcDdIZkI3NGhwSExTTQ?oc=5"
     },
     {
@@ -29641,32 +29833,6 @@
       "type": "活動",
       "src": "社群",
       "signals": {
-        "recent_mentions": 5,
-        "creator_mentions": 4,
-        "repeat_recommendations": 4
-      },
-      "updated": "2026-12-23",
-      "tags": [
-        "活動",
-        "網路熱門"
-      ],
-      "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-      "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-      "why": "最近30天公開旅遊文章提及5次，來自4個來源",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xZDNDVHRvTjRxZWJENjRYS1huVHNMRFdhVlhCcXRHQ01hNlRTVmZzSGVraFpzMndsMF9DdXJyWGhNVkNJODZPWmtrdw?oc=5",
-      "heat": 71,
-      "sources": [
-        "社群"
-      ]
-    },
-    {
-      "id": "social-auto-tourism-event-Event_395000000A_007632",
-      "city": "台南",
-      "name": "2026台南聖誕燈節",
-      "e": "🔥",
-      "type": "活動",
-      "src": "社群",
-      "signals": {
         "recent_mentions": 4,
         "creator_mentions": 4,
         "repeat_recommendations": 3
@@ -29676,19 +29842,19 @@
         "活動",
         "網路熱門"
       ],
-      "place": "臺南市 67000 中西區 67000370 700",
-      "q": "臺南市 67000 中西區 67000370 700",
+      "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
+      "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
       "why": "最近30天公開旅遊文章提及4次，來自4個來源",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xZDNDVHRvTjRxZWJENjRYS1huVHNMRFdhVlhCcXRHQ01hNlRTVmZzSGVraFpzMndsMF9DdXJyWGhNVkNJODZPWmtrdw?oc=5",
       "heat": 69,
       "sources": [
         "社群"
       ]
     },
     {
-      "id": "social-auto-tourism-event-Event_395000000A_008173",
+      "id": "social-auto-tourism-event-Event_395000000A_007632",
       "city": "台南",
-      "name": "2026台南萌市力",
+      "name": "2026台南聖誕燈節",
       "e": "🔥",
       "type": "活動",
       "src": "社群",
@@ -29702,11 +29868,37 @@
         "活動",
         "網路熱門"
       ],
+      "place": "臺南市 67000 中西區 67000370 700",
+      "q": "臺南市 67000 中西區 67000370 700",
+      "why": "最近30天公開旅遊文章提及3次，來自3個來源",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5",
+      "heat": 65,
+      "sources": [
+        "社群"
+      ]
+    },
+    {
+      "id": "social-auto-tourism-event-Event_395000000A_008173",
+      "city": "台南",
+      "name": "2026台南萌市力",
+      "e": "🔥",
+      "type": "活動",
+      "src": "社群",
+      "signals": {
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
+      },
+      "updated": "2026-12-23",
+      "tags": [
+        "活動",
+        "網路熱門"
+      ],
       "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
       "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
-      "why": "最近30天公開旅遊文章提及3次，來自3個來源",
+      "why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5",
-      "heat": 65,
+      "heat": 62,
       "sources": [
         "社群"
       ]
