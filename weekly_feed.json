@@ -1,7 +1,7 @@
 {
   "version": "2026.12.24-auto",
   "updated": "2026-12-24",
-  "generated_at": "2026-12-24T06:35:50+00:00",
+  "generated_at": "2026-12-24T15:48:07+00:00",
   "stats": {
     "official": 1402,
     "social": 90,
@@ -6660,13 +6660,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
+      "social_heat": 58,
       "social_updated": "2026-12-24",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvakl6SnhjWlpVaUVsUWdVdkVxUTV3ek96ZERST1FrbDdpb3lDNENyYlBSWkY2UVh4ZWVvRE13ZXlXcHYzZ3NlOTBhaXB4eFZUZ2JMeHN5NDB4NFU?oc=5"
     },
     {
@@ -10814,7 +10814,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-23",
+      "updated": "2026-12-24",
       "tags": [
         "景點",
         "文化",
@@ -10835,7 +10835,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-23",
+      "social_updated": "2026-12-24",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE80ajlzYmVrWjM1Vkl2OWt2TlNYejczbTBpcThQc3ZsMTR2cGNJR1VUb0ZLMVdYamM3NHFBQ29pYnlHenlzYmp3?oc=5"
     },
@@ -13483,7 +13483,7 @@
       "social_heat": 58,
       "social_updated": "2026-12-24",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQcVI1ZWlNTkI0a1AyQWJrQTh3VUJoMnByYjB1SUVzMC1QQTdxaE1naDFzVEFaUXRyb0NjRlAwckk0RHF1bjgtdnpvalpHQlhobEZSNEtTdmhZbFhsbnFMOGlMZVpLLTMwdVRUekFmdTFsR0FWZ0E4MVZxR1VhWU5TaVFIdF93TENaLUx5NjhiS2cxNGhsaEp2NTgwSnFmZGI3M0t0QzQ0cmRSeWllX25PS3ROUGZ4U1dKRzVhQjQyUWZjX2NyNWVFRjQ2d2ItS3lKMmltelpEbVZFZkNiSXhjTkhKZE5xb3hzdHVXa1dVbzFmQ1NvU1pGZkQybHlRRHdvd3FtZzBQLWlPMktsVnYzRFZua1pPWEJSUnlEU2Iza3dLTHNDYThMd0l5bk1MNjdNX0JiM1RR?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RU1uQS1uUEZvU3BzTmpiR1o1bFc3YWc0ekF4R2RHczhycDY5UjRrLTJGZi1QQnlDMDQwYThUZmFoaDg4b3g0TGs5MmtUTkNqdFE?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376600000A_000003",
@@ -24417,7 +24417,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-18",
+      "updated": "2026-12-24",
       "tags": [
         "景點",
         "戶外",
@@ -24439,9 +24439,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-07",
+      "social_updated": "2026-12-24",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5hMHQtYkxZUnJrRlNjSnNQUFljSEplNHZkc1Q2bTdiYmx2YXJ2TGluTHFhUzd4LWpyWVRhMEktaGZvMnI0TXFacDg3RDhNS0xLbVhWcjhna1Npa1ZOclNydVU0WjVRbmJCMVFacHVDZFdWNy1LeXRvYWpxNnI2dw?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5KbXpOSmJYTUVLYktDa0Z5RXZwcmEwa2tQY1lyZWxGbXRic01IVFlPREVrTnd0bGlsSVBjcEQtYm5hUQ?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000320",
