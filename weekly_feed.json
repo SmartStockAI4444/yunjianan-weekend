@@ -1,7 +1,7 @@
 {
   "version": "2026.12.25-auto",
   "updated": "2026-12-25",
-  "generated_at": "2026-12-25T06:49:01+00:00",
+  "generated_at": "2026-12-25T15:52:53+00:00",
   "stats": {
     "official": 1402,
     "social": 90,
@@ -13476,13 +13476,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
+        "recent_mentions": 2,
         "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "repeat_recommendations": 1
       },
-      "social_heat": 58,
+      "social_heat": 60,
       "social_updated": "2026-12-25",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_why": "最近30天公開旅遊文章提及2次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQcVI1ZWlNTkI0a1AyQWJrQTh3VUJoMnByYjB1SUVzMC1QQTdxaE1naDFzVEFaUXRyb0NjRlAwckk0RHF1bjgtdnpvalpHQlhobEZSNEtTdmhZbFhsbnFMOGlMZVpLLTMwdVRUekFmdTFsR0FWZ0E4MVZxR1VhWU5TaVFIdF93TENaLUx5NjhiS2cxNGhsaEp2NTgwSnFmZGI3M0t0QzQ0cmRSeWllX25PS3ROUGZ4U1dKRzVhQjQyUWZjX2NyNWVFRjQ2d2ItS3lKMmltelpEbVZFZkNiSXhjTkhKZE5xb3hzdHVXa1dVbzFmQ1NvU1pGZkQybHlRRHdvd3FtZzBQLWlPMktsVnYzRFZua1pPWEJSUnlEU2Iza3dLTHNDYThMd0l5bk1MNjdNX0JiM1RR?oc=5"
     },
     {
@@ -24219,7 +24219,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-18",
+      "updated": "2026-12-25",
       "tags": [
         "景點",
         "戶外",
@@ -24240,9 +24240,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-03",
+      "social_updated": "2026-12-25",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpTjgyYlZ0U19yXzRXRUFsRVdJZ1hQb2Q0NlF0bGZ2SUNoOVZ6N290alJTWENSUWpfZUFBbzdOanc3VlRxRi1jLW9EaHRQQ3dXSTdqM29OaktLMzJONDhkeWYwMURhNmxRMVBtUUJ4WFZzQTVLSFk3SEtTcEc2QQ?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95R0ducVc1ZHBhSUt1Y0xzU19SdHc2N3Z5dG1BbHJpRXJ2aFh2WEtNR3BDb1VEeTlMaUo2b1gwdWJiaTNyS0tBRnp5OUJlSE5ERUJSMWhMNHVjMFhNMEZwNThWemxTY2NC?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000134",
@@ -28047,14 +28047,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
-        "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 58,
+      "social_heat": 62,
       "social_updated": "2026-12-25",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5"
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40c056RzE5TXQ4MTItbDBvS1NaVWtHaG1Tc203SEFsODFjamVVaU1jYUh1WkdUSUVhOXlEbUppVlZwMGZrT2N0a1dHWlhLS0kta2c?oc=5"
     },
     {
       "id": "tainan-attraction-5609",
@@ -28625,13 +28625,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 3,
-        "creator_mentions": 3,
-        "repeat_recommendations": 2
+        "recent_mentions": 4,
+        "creator_mentions": 4,
+        "repeat_recommendations": 3
       },
-      "social_heat": 65,
+      "social_heat": 69,
       "social_updated": "2026-12-25",
-      "social_why": "最近30天公開旅遊文章提及3次，來自3個來源",
+      "social_why": "最近30天公開旅遊文章提及4次，來自4個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
     },
     {
@@ -29884,7 +29884,7 @@
       "src": "社群",
       "signals": {
         "recent_mentions": 3,
-        "creator_mentions": 3,
+        "creator_mentions": 2,
         "repeat_recommendations": 2
       },
       "updated": "2026-12-25",
@@ -29894,9 +29894,9 @@
       ],
       "place": "臺南市 67000 中西區 67000370 700",
       "q": "臺南市 67000 中西區 67000370 700",
-      "why": "最近30天公開旅遊文章提及3次，來自3個來源",
+      "why": "最近30天公開旅遊文章提及3次，來自2個來源",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5",
-      "heat": 65,
+      "heat": 64,
       "sources": [
         "社群"
       ]
