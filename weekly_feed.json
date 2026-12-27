@@ -1,7 +1,7 @@
 {
   "version": "2026.12.27-auto",
   "updated": "2026-12-27",
-  "generated_at": "2026-12-27T06:20:43+00:00",
+  "generated_at": "2026-12-27T15:30:12+00:00",
   "stats": {
     "official": 1401,
     "social": 90,
@@ -6621,7 +6621,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-26",
+      "updated": "2026-12-27",
       "tags": [
         "景點",
         "網路熱門"
@@ -6636,13 +6636,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
-      "social_updated": "2026-12-26",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_heat": 58,
+      "social_updated": "2026-12-27",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvakl6SnhjWlpVaUVsUWdVdkVxUTV3ek96ZERST1FrbDdpb3lDNENyYlBSWkY2UVh4ZWVvRE13ZXlXcHYzZ3NlOTBhaXB4eFZUZ2JMeHN5NDB4NFU?oc=5"
     },
     {
@@ -29859,9 +29859,9 @@
       "type": "活動",
       "src": "社群",
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 1,
-        "repeat_recommendations": 1
+        "recent_mentions": 3,
+        "creator_mentions": 2,
+        "repeat_recommendations": 2
       },
       "updated": "2026-12-27",
       "tags": [
@@ -29870,9 +29870,9 @@
       ],
       "place": "臺南市 67000 中西區 67000370 700",
       "q": "臺南市 67000 中西區 67000370 700",
-      "why": "最近30天公開旅遊文章提及2次，來自1個來源",
+      "why": "最近30天公開旅遊文章提及3次，來自2個來源",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5",
-      "heat": 60,
+      "heat": 64,
       "sources": [
         "社群"
       ]
