@@ -296,11 +296,11 @@
     "src": "社群",
     "signals": {
       "recent_mentions": 2,
-      "creator_mentions": 2,
+      "creator_mentions": 1,
       "repeat_recommendations": 1
     },
-    "base_heat": 82,
-    "updated": "2026-12-26",
+    "base_heat": 79,
+    "updated": "2026-12-27",
     "tags": [
       "景點",
       "戶外",
@@ -309,8 +309,8 @@
     ],
     "place": "嘉義市 10020 西區 10020020 600 文化路552號",
     "q": "嘉義市 10020 西區 10020020 600 文化路552號",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93RU1uQS1uUEZvU3BzTmpiR1o1bFc3YWc0ekF4R2RHczhycDY5UjRrLTJGZi1QQnlDMDQwYThUZmFoaDg4b3g0TGs5MmtUTkNqdFE?oc=5"
+    "why": "最近30天公開旅遊文章提及2次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQcVI1ZWlNTkI0a1AyQWJrQTh3VUJoMnByYjB1SUVzMC1QQTdxaE1naDFzVEFaUXRyb0NjRlAwckk0RHF1bjgtdnpvalpHQlhobEZSNEtTdmhZbFhsbnFMOGlMZVpLLTMwdVRUekFmdTFsR0FWZ0E4MVZxR1VhWU5TaVFIdF93TENaLUx5NjhiS2cxNGhsaEp2NTgwSnFmZGI3M0t0QzQ0cmRSeWllX25PS3ROUGZ4U1dKRzVhQjQyUWZjX2NyNWVFRjQ2d2ItS3lKMmltelpEbVZFZkNiSXhjTkhKZE5xb3hzdHVXa1dVbzFmQ1NvU1pGZkQybHlRRHdvd3FtZzBQLWlPMktsVnYzRFZua1pPWEJSUnlEU2Iza3dLTHNDYThMd0l5bk1MNjdNX0JiM1RR?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_395000000A_000542",
@@ -392,12 +392,12 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 4,
-      "creator_mentions": 4,
-      "repeat_recommendations": 3
+      "recent_mentions": 3,
+      "creator_mentions": 3,
+      "repeat_recommendations": 2
     },
-    "base_heat": 95,
-    "updated": "2026-12-26",
+    "base_heat": 89,
+    "updated": "2026-12-27",
     "tags": [
       "戶外",
       "自然",
@@ -405,7 +405,7 @@
     ],
     "place": "安平區",
     "q": "708 臺南市安平區漁光路118號",
-    "why": "最近30天公開旅遊文章提及4次，來自4個來源",
+    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
   },
   {
@@ -1467,7 +1467,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "景點",
       "戶外",
@@ -1804,7 +1804,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "活動",
       "網路熱門"
@@ -1963,20 +1963,20 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
+      "recent_mentions": 2,
       "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-12-26",
+    "base_heat": 79,
+    "updated": "2026-12-27",
     "tags": [
       "活動",
       "網路熱門"
     ],
     "place": "臺南市 67000 中西區 67000370 700",
     "q": "臺南市 67000 中西區 67000370 700",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JZjZOanNJcVhiSkJhSEFrck9WMHlyTWtCX1ZuelZfaF9nZnRZVFVpNTBWQlZrSElyMFVmX3JiSFM1U0JaRmxUdi10Y0xkYTJUWW9OMFE3QkFzc01LLU1rWVMxWQ?oc=5"
+    "why": "最近30天公開旅遊文章提及2次，來自1個來源",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_395000000A_000471",
@@ -2014,7 +2014,7 @@
       "repeat_recommendations": 3
     },
     "base_heat": 93,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "活動",
       "網路熱門"
@@ -2082,20 +2082,20 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
-    "updated": "2026-12-26",
+    "base_heat": 82,
+    "updated": "2026-12-27",
     "tags": [
       "親子",
       "網路熱門"
     ],
     "place": "新營區",
     "q": "730 臺南市新營區中正路23號",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPeFlNYWFDSUFVcld0UzE3cWxlXzhqQllqNWpmUkFUZElYdDcwTkZhak1zLVpuM0FjNjFkRFAwZ2RQenpsNXc4c1hkYUFnVlk4S0RsNkdkdk4xQWhBa25HWGpfb09IdFQyaTJrb21iYnU0NzZXNlRuUmJ2RlJHNHRoMnhQeXFPYy11OGUzZGVITUFrRUt0SGdYSnQ4dkdJNTJqQ25SaWlRVm1UWkUxWllPU2ZWcFE2cGxub2liUWVhRkZ4N011dWNWMkExLU9WbUxJenZRNHEyNFlnSVVRMGZ6UGtCeXEyVlhrN0E5a080ZGdTQzNqdHluWTlSejJvSXduSlBDNnBzS0RuZjZZeWVvaEg4SDBweTJsUVJqaUc1U1JSNFRfRUx3bVlLcnRRMlZ1WGhBWUNQbF9FUGlSeHp6ZUd5WEY?oc=5"
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5"
   },
   {
     "id": "social-auto-chiayi-city-news-a471b59cc5e1",
@@ -2135,7 +2135,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "景點",
       "文化",
@@ -2230,7 +2230,7 @@
       "repeat_recommendations": 2
     },
     "base_heat": 86,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "親子",
       "室內",
@@ -2279,7 +2279,7 @@
       "repeat_recommendations": 1
     },
     "base_heat": 82,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "景點",
       "文化",
@@ -2303,7 +2303,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-26",
+    "updated": "2026-12-27",
     "tags": [
       "景點",
       "網路熱門"
