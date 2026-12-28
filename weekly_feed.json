@@ -1,12 +1,12 @@
 {
   "version": "2026.12.28-auto",
   "updated": "2026-12-28",
-  "generated_at": "2026-12-28T07:15:58+00:00",
+  "generated_at": "2026-12-28T19:17:34+00:00",
   "stats": {
-    "official": 1400,
-    "social": 90,
+    "official": 1401,
+    "social": 94,
     "expired_removed": 109,
-    "total": 1426
+    "total": 1427
   },
   "items": [
     {
@@ -28,6 +28,30 @@
       "q": "「學姐」黃敏惠市長表揚6傑出校友同慶嘉義國中93週年校慶",
       "why": "嘉義國中今(18)日舉行校慶運動會，今年校慶系列活動的賀聯「嘉國93永續崇善，多元展能卓越非凡」象徵永續淨零。校慶活動以國樂團演出開啟序幕，悠揚的樂聲歡迎各界貴賓，舞蹈班同學也展現青春活力，結合創意健身操表演、趣味競賽、班際大隊接力與課程博覽會等各項表現，多元展能。同為嘉義國中校友的「學姐」黃敏惠市長今日回到母校，與學弟妹們共同祝福嘉義國中93週年生日快樂，並為在商業、教育、藝術、法律等各領域擁有",
       "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963139",
+      "heat": 93,
+      "sources": [
+        "官方"
+      ]
+    },
+    {
+      "id": "chiayi-city-news-ca2382c14a4f",
+      "city": "嘉義",
+      "name": "嘉市府攜手金融機構宣導校園反詐趣味Podcast、扭蛋機提升識詐力",
+      "e": "📣",
+      "type": "活動",
+      "src": "官方",
+      "updated": "2026-12-28",
+      "start": "2026-12-28",
+      "end": "2027-01-07",
+      "tags": [
+        "活動",
+        "嘉義市政府",
+        "市府快報"
+      ],
+      "place": "嘉義市",
+      "q": "嘉市府攜手金融機構宣導校園反詐趣味Podcast、扭蛋機提升識詐力",
+      "why": "為深化校園識詐教育，嘉義市政府警察局今（28）日於蘭潭國小舉辦「校園識詐宣導暨反詐扭蛋互動活動」。嘉義市長王美惠攜手國泰世華銀行副總經理張振棟共同響應，透過趣味Podcast及9台同步啟動的「反詐扭蛋機」，讓學童在歡笑與互動中扎根防詐觀念。 王美惠市長肯定警政、教育與企業攜手辦理反詐騙宣導活動，將生硬的防詐知識轉化為有趣的互動體驗。她表示，希望透過活動讓學童認識常見詐騙手法，並將防詐觀念帶回家中，",
+      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=455&s=963784",
       "heat": 93,
       "sources": [
         "官方"
@@ -184,14 +208,15 @@
       "e": "🏭",
       "type": "觀光工廠",
       "src": "官方",
-      "updated": "2026-09-26",
+      "updated": "2026-12-28",
       "tags": [
         "親子",
         "DIY",
         "食品",
         "拍照",
         "室內",
-        "戶外"
+        "戶外",
+        "網路熱門"
       ],
       "place": "大林鎮・大埔美",
       "q": "歐樂沃築夢城堡",
@@ -199,8 +224,18 @@
       "url": "",
       "heat": 92,
       "sources": [
-        "官方"
-      ]
+        "官方",
+        "社群"
+      ],
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "social_heat": 58,
+      "social_updated": "2026-12-28",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1hSVY4TEUyblpsTjNlQ3IwbmFfdzlaZkszOXJEdWNnYWJuSmxqSHpMQnZuRnIydTlhWU1uT3RETTZFaFFDYWJXME44eDhEX0lCSjVRWE1uMW1SWHprQ1HSAWNBVV95cUxPcm1kNGNEZG1jVzJnamlLZVBVWEpXR1NoQjRVUmVEVndQZE9PWjAtWmFmX2RyUVdJQ3VLUXNqWGhFTFJFYkhXU0xndDBWQWR6blpuRVdPU2RrWFpWOFdwaFdxS2s?oc=5"
     },
     {
       "id": "factory-chiayi-jordenice",
@@ -1946,7 +1981,7 @@
       "e": "🏛️",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "親子",
         "室內",
@@ -1963,13 +1998,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 3,
+        "recent_mentions": 2,
         "creator_mentions": 2,
-        "repeat_recommendations": 2
+        "repeat_recommendations": 1
       },
-      "social_heat": 64,
-      "social_updated": "2026-12-27",
-      "social_why": "最近30天公開旅遊文章提及3次，來自2個來源",
+      "social_heat": 62,
+      "social_updated": "2026-12-28",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiqARBVV95cUxPTjhRbjRqY2Vlczd4cjlyeGlDY3FtcFNaWWg0REVwTHJNQndfWWxaQmNvUE9QNTlNa1N1RXB0SzBVQmhZM3AyNUU0WU92bXQwaXc0RmFCSG1xbmpfekN4N19sbWh1MkdhNlJaNzd4UU9oLXFJQlM5REM5Z01kS3lqRk5QcUhKX0FUZ2NmLVZYS0kxcVRTOUdlS0RZWVNSOGxEYlZScVc5QkFqYnhDVmhLREtTYW9BeFNIOXFkbFdmM3p6QjJPOFROckNRZDk1aUY1aWQ0SlZHX1oxNm44eENsSTB5QkhHcUNXbEFxTmk4Q180SVJUTzVfRDlQQk1UUGlqSklMRGFtVnZDX0ZLdW82RzR2UzhSdlBDY043Znk1ZXdNamRHYkJib2U0MkZjTXVaRTE1bVkwWEhSRV9Fcko4ejlmQTNpei1CdzhpdHJzMTZlMnpVcHIyQVVMWWU0RGFuRlVtaFdmTG5lN2ItRFhSRkxwazI5VzBkSUJLTUJMUm0yamV3LXE5ZzE2Y1FkOGwyNmxXTkJhUUJQMW9HM2ZkSHRHLWVxeUgyYXB4Y1U2RjNjUzFjdVBoS0VCUVlyMS1HeG5laXB3OHl0Mnd1LU5KdHVQamU3OXIybHZMZFJ6cVZxVlRxdVVtQkxkX2UwVERuQld6Z2doRFlSZVI0cHBIQUxTYy02LVZfTXlQaXI0N0JJejN4S2pac3BUaVZIYzh4X1lrZmxiQVM?oc=5"
     },
     {
@@ -4844,7 +4879,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "景點",
         "網路熱門"
@@ -4864,7 +4899,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-27",
+      "social_updated": "2026-12-28",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNYnV0X3dDei1jX0E5VFh6ZHpYUTVtMUJlUFhkWmlfUUZEUHVhanZWZXJaWV9nbE9CZm1MRXdkWWZ5Mld5dnlpTWd6cV9COGdSd1cyc2VqV1dBYi1KbFpQVUpERHZBSE0yTWk3bkZxdFhyVlZLdTdzb2ZhT1lrLUdPSTRZUXBiQ2d6VHM0dUt2V3labEJKOVJKOXRaT192SlFZNGYtamxvY0xQVF85ZUhqSkZLU0UzaXJvaGFQc2dzUEw2WTkta19pblJlV2hQTnZvVU9ycTVpeDFDMy1PQV9DYnVkMzRnOWx2d1YwUnNCVkxYbFNVWnYtcVUwWHQ3NjRDVnQyQVo0TW5ENnNJYW82VVJBTlNQVVFGaWRCdjB0UlA4WS1WeXVCelBZdVZjOVdaRnR0OFg1alNHeUVqTlJteGd3cG1Nb21TaEYwekQwaUxPMVFCeUJXQkRzZ2Y?oc=5"
     },
@@ -6597,7 +6632,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "景點",
         "網路熱門"
@@ -6612,14 +6647,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
-        "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 58,
-      "social_updated": "2026-12-27",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvakl6SnhjWlpVaUVsUWdVdkVxUTV3ek96ZERST1FrbDdpb3lDNENyYlBSWkY2UVh4ZWVvRE13ZXlXcHYzZ3NlOTBhaXB4eFZUZ2JMeHN5NDB4NFU?oc=5"
+      "social_heat": 62,
+      "social_updated": "2026-12-28",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3JvOVpnZ3pUc3Y2cVcxOXd6elgtRUktU2dqOW1BT183VW9FcWxQLXloWE5IQktuUi1LcklIelB2TE9taFFBQndTQ1dTREdXeE8zSGREVjJUWHM1elHSAWNBVV95cUxQX1lCenlmOElNWE9UZy1zazRTWTJtY21IREsyYThwUjVjWWxtUnF3NVlVQ1RQUExOUVlpU2s3UDl5a2NVWlA4T1NyOEwtb216V1BHVXpmM1BxZFhWOUEzbWVuRkk?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_395000000A_004291",
@@ -8826,7 +8861,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "景點",
         "文化",
@@ -8847,7 +8882,7 @@
         "repeat_recommendations": 1
       },
       "social_heat": 62,
-      "social_updated": "2026-12-27",
+      "social_updated": "2026-12-28",
       "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBid2JRMUJRU1YtdUlocDZ5aWJNUGp6NHBLd0FIWG5fR3ppSjdWa0dCc2J2WjM2SU1PWnlRcUM3eGZIblhaM3FOdzlvQzg?oc=5"
     },
@@ -13411,7 +13446,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "景點",
         "戶外",
@@ -13433,7 +13468,7 @@
         "repeat_recommendations": 1
       },
       "social_heat": 60,
-      "social_updated": "2026-12-27",
+      "social_updated": "2026-12-28",
       "social_why": "最近30天公開旅遊文章提及2次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQcVI1ZWlNTkI0a1AyQWJrQTh3VUJoMnByYjB1SUVzMC1QQTdxaE1naDFzVEFaUXRyb0NjRlAwckk0RHF1bjgtdnpvalpHQlhobEZSNEtTdmhZbFhsbnFMOGlMZVpLLTMwdVRUekFmdTFsR0FWZ0E4MVZxR1VhWU5TaVFIdF93TENaLUx5NjhiS2cxNGhsaEp2NTgwSnFmZGI3M0t0QzQ0cmRSeWllX25PS3ROUGZ4U1dKRzVhQjQyUWZjX2NyNWVFRjQ2d2ItS3lKMmltelpEbVZFZkNiSXhjTkhKZE5xb3hzdHVXa1dVbzFmQ1NvU1pGZkQybHlRRHdvd3FtZzBQLWlPMktsVnYzRFZua1pPWEJSUnlEU2Iza3dLTHNDYThMd0l5bk1MNjdNX0JiM1RR?oc=5"
     },
@@ -20152,10 +20187,11 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-18",
+      "updated": "2026-12-28",
       "tags": [
         "景點",
-        "文化"
+        "文化",
+        "網路熱門"
       ],
       "place": "雲林縣 10009 北港鎮 10009060 651 雲林縣北港鎮民生路1號",
       "q": "雲林縣 10009 北港鎮 10009060 651 雲林縣北港鎮民生路1號",
@@ -20163,8 +20199,18 @@
       "url": "",
       "heat": 72,
       "sources": [
-        "官方"
-      ]
+        "官方",
+        "社群"
+      ],
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "social_heat": 58,
+      "social_updated": "2026-12-28",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAzNEh1VjFDblR4RnBIV1J6OW92bmFYZ25pcHRWSnhoX1J4eDFNbVhxeWNjUHZqclVzdnhqYXJ4YndDYjBGMHRXLTUwZ2xUa1RST2c?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000278",
@@ -20461,7 +20507,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "景點",
         "戶外",
@@ -20484,7 +20530,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-27",
+      "social_updated": "2026-12-28",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11a2tqRXlacFA0ekJmMVpjME1ldWI1ZUJpUjhpTk5TRGhVNTRZMThVV2pVaGpyVm5RbG1xVDM4SHNhaGpGN25Yc2lRaWNpeGhaTWNleGh0Tm9HTTVqME5uNHBIeEx6Q2hCVkRn?oc=5"
     },
@@ -21592,10 +21638,11 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-18",
+      "updated": "2026-12-28",
       "tags": [
         "景點",
-        "文化"
+        "文化",
+        "網路熱門"
       ],
       "place": "雲林縣 10009 虎尾鎮 10009030 632 雲林縣虎尾鎮建國一村55號",
       "q": "雲林縣 10009 虎尾鎮 10009030 632 雲林縣虎尾鎮建國一村55號",
@@ -21603,8 +21650,18 @@
       "url": "",
       "heat": 72,
       "sources": [
-        "官方"
-      ]
+        "官方",
+        "社群"
+      ],
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "social_heat": 58,
+      "social_updated": "2026-12-28",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazBXLUVVWF9hb3p5N21yYlNlNGxjTUFGNUtOTkxuZVpiOTZjbGNSTGI0WWk1d1JvSjVaalgyaVNXdHJQY1pWUXh4SWFGYlpNR3FrZlQxZWdpaWZYa0Uwa3RkUm1nTlNGUlFaSVBoWkFCLThhWWc5cWRQRFlmWE5WdVJEYjNQQmYx?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000275",
@@ -24171,7 +24228,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-26",
+      "updated": "2026-12-28",
       "tags": [
         "景點",
         "戶外",
@@ -24192,9 +24249,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-26",
+      "social_updated": "2026-12-28",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Ec1k2NFJ6TTBZQUpUbVh6TW5OWFJKTUI1d1JENWRzRllIY1JjaE15YjNjRjJUQnRrUGJPczRJd0ZKUmVlZGYyOUpsUVdPQWFNcDk3cnlOZ2MzZ3dMdUJFNkpXLTl2MjVs?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95R0ducVc1ZHBhSUt1Y0xzU19SdHc2N3Z5dG1BbHJpRXJ2aFh2WEtNR3BDb1VEeTlMaUo2b1gwdWJiaTNyS0tBRnp5OUJlSE5ERUJSMWhMNHVjMFhNMEZwNThWemxTY2NC?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000134",
@@ -24939,10 +24996,11 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-10-16",
+      "updated": "2026-12-28",
       "tags": [
         "景點",
-        "文化"
+        "文化",
+        "網路熱門"
       ],
       "place": "雲林縣 10009 虎尾鎮 10009030 632 建國里建國一村73號庚樓",
       "q": "雲林縣 10009 虎尾鎮 10009030 632 建國里建國一村73號庚樓",
@@ -24950,8 +25008,18 @@
       "url": "",
       "heat": 72,
       "sources": [
-        "官方"
-      ]
+        "官方",
+        "社群"
+      ],
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "social_heat": 58,
+      "social_updated": "2026-12-28",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazBXLUVVWF9hb3p5N21yYlNlNGxjTUFGNUtOTkxuZVpiOTZjbGNSTGI0WWk1d1JvSjVaalgyaVNXdHJQY1pWUXh4SWFGYlpNR3FrZlQxZWdpaWZYa0Uwa3RkUm1nTlNGUlFaSVBoWkFCLThhWWc5cWRQRFlmWE5WdVJEYjNQQmYx?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000223",
@@ -25978,7 +26046,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "景點",
         "文化",
@@ -25999,7 +26067,7 @@
         "repeat_recommendations": 1
       },
       "social_heat": 62,
-      "social_updated": "2026-12-27",
+      "social_updated": "2026-12-28",
       "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lVTlSbG1BSGtMVGxjQWRLTHU1TU83V2I4UGJUTDVLZ2ZSM2UwVDFzNmtuNmNXZjZjYmYzV1Rzcy1ucmw3Tk5LRGQ2anlPd2ZYSWJubS1oTDNPSUxvd2FoWHR30gFnQVVfeXFMTzZNbWZ2X25qNlc2NU9uNERQRnM2c1VwNjEtVXVsQTBjTWNOU2Z5cGx6cm1Uc09pcGRHZ0dvN2JBTzNkd2tneU03SnJiNGdicFpvSURtY0QwdTVJcDdIZkI3NGhwSExTTQ?oc=5"
     },
@@ -27999,14 +28067,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
-      "social_updated": "2026-12-27",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5"
+      "social_heat": 58,
+      "social_updated": "2026-12-28",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPeFlNYWFDSUFVcld0UzE3cWxlXzhqQllqNWpmUkFUZElYdDcwTkZhak1zLVpuM0FjNjFkRFAwZ2RQenpsNXc4c1hkYUFnVlk4S0RsNkdkdk4xQWhBa25HWGpfb09IdFQyaTJrb21iYnU0NzZXNlRuUmJ2RlJHNHRoMnhQeXFPYy11OGUzZGVITUFrRUt0SGdYSnQ4dkdJNTJqQ25SaWlRVm1UWkUxWllPU2ZWcFE2cGxub2liUWVhRkZ4N011dWNWMkExLU9WbUxJenZRNHEyNFlnSVVRMGZ6UGtCeXEyVlhrN0E5a080ZGdTQzNqdHluWTlSejJvSXduSlBDNnBzS0RuZjZZeWVvaEg4SDBweTJsUVJqaUc1U1JSNFRfRUx3bVlLcnRRMlZ1WGhBWUNQbF9FUGlSeHp6ZUd5WEY?oc=5"
     },
     {
       "id": "tainan-attraction-5609",
@@ -28577,13 +28645,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 3,
-        "creator_mentions": 3,
-        "repeat_recommendations": 2
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 65,
-      "social_updated": "2026-12-27",
-      "social_why": "最近30天公開旅遊文章提及3次，來自3個來源",
+      "social_heat": 58,
+      "social_updated": "2026-12-28",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1hT2Q4cHJLUnhNa2NLQ3Y1ajhvbVdRQTV1WDVyMmdOb0RCZFlmbjdsNkVrSE1ad0JieHZobVpRNnZKUzVTMTlTdS1fdmNBOFBZcFFubTN2cjZuVzNtcjNSazc5QQ?oc=5"
     },
     {
@@ -29813,7 +29881,7 @@
         "creator_mentions": 3,
         "repeat_recommendations": 3
       },
-      "updated": "2026-12-27",
+      "updated": "2026-12-28",
       "tags": [
         "活動",
         "網路熱門"
@@ -29823,32 +29891,6 @@
       "why": "最近30天公開旅遊文章提及4次，來自3個來源",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xZDNDVHRvTjRxZWJENjRYS1huVHNMRFdhVlhCcXRHQ01hNlRTVmZzSGVraFpzMndsMF9DdXJyWGhNVkNJODZPWmtrdw?oc=5",
       "heat": 68,
-      "sources": [
-        "社群"
-      ]
-    },
-    {
-      "id": "social-auto-tourism-event-Event_395000000A_007632",
-      "city": "台南",
-      "name": "2026台南聖誕燈節",
-      "e": "🔥",
-      "type": "活動",
-      "src": "社群",
-      "signals": {
-        "recent_mentions": 3,
-        "creator_mentions": 2,
-        "repeat_recommendations": 2
-      },
-      "updated": "2026-12-27",
-      "tags": [
-        "活動",
-        "網路熱門"
-      ],
-      "place": "臺南市 67000 中西區 67000370 700",
-      "q": "臺南市 67000 中西區 67000370 700",
-      "why": "最近30天公開旅遊文章提及3次，來自2個來源",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VcU9fcWh6OVRoV3VWY01LX2hmTnp0VDJ0Z3JBd0Zfd0dWTWZ2Q2o1eVhSdGNuQjZQTGhfRXM3ZmozcHc3bjloanVZSFhKeGtvemVsZzZYTDNaUUlDcWV4RDNOZw?oc=5",
-      "heat": 64,
       "sources": [
         "社群"
       ]
@@ -29926,6 +29968,32 @@
       "q": "臺南市 67000 柳營區 67000040 736 德元埤荷蘭村",
       "why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuV0dnU01mTjY2TEI3NnBPX1duZ3o0aHZnZjZfbWtPRkpHbG1hdnBhR2ZMWXpHNzhmQy14SHMwb3Y3b1lUdTIzck8waGxvMTdTWnFHSVlhUE8ySWpwX2FpdEgwaXdIcE81?oc=5",
+      "heat": 58,
+      "sources": [
+        "社群"
+      ]
+    },
+    {
+      "id": "social-auto-tourism-event-Event_395000000A_007632",
+      "city": "台南",
+      "name": "2026台南聖誕燈節",
+      "e": "🔥",
+      "type": "活動",
+      "src": "社群",
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "updated": "2026-12-28",
+      "tags": [
+        "活動",
+        "網路熱門"
+      ],
+      "place": "臺南市 67000 中西區 67000370 700",
+      "q": "臺南市 67000 中西區 67000370 700",
+      "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JZjZOanNJcVhiSkJhSEFrck9WMHlyTWtCX1ZuelZfaF9nZnRZVFVpNTBWQlZrSElyMFVmX3JiSFM1U0JaRmxUdi10Y0xkYTJUWW9OMFE3QkFzc01LLU1rWVMxWQ?oc=5",
       "heat": 58,
       "sources": [
         "社群"
