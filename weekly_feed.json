@@ -1,12 +1,12 @@
 {
   "version": "2026.12.30-auto",
   "updated": "2026-12-30",
-  "generated_at": "2026-12-30T07:03:10+00:00",
+  "generated_at": "2026-12-30T16:20:46+00:00",
   "stats": {
-    "official": 1399,
+    "official": 1396,
     "social": 95,
     "expired_removed": 108,
-    "total": 1425
+    "total": 1422
   },
   "items": [
     {
@@ -334,52 +334,6 @@
       ]
     },
     {
-      "id": "chiayi-city-event-58a0bc20770a",
-      "city": "嘉義",
-      "name": "【借書送好禮】親子共讀來借書，動手動腦玩拼圖",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-30",
-      "start": "2026-08-01",
-      "end": "2026-12-31",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "【借書送好禮】親子共讀來借書，動手動腦玩拼圖",
-      "why": "為鼓勵爸爸、媽媽、爺爺、奶奶等0-5歲嬰幼兒主要照顧者陪伴孩子一起閱讀，圖書館推出【借書送好禮】活動！0-5歲嬰幼兒不限戶籍，只要於115年07月01日~115年12月31日，持0-5歲嬰幼兒借閱證在本市圖書館或行動書車借滿100本書，即可於圖書館或行動書車櫃台兌換拼圖1份(6片組或20片組)，數量有限，送完為止唷！歡迎大家來借書，一起親子共讀，一起玩拼圖，",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=947519",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-b2c17779f29c",
-      "city": "嘉義",
-      "name": "【兒童數位資源】阿思克說科學故事",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-30",
-      "start": "2026-01-01",
-      "end": "2026-12-31",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "【兒童數位資源】阿思克說科學故事",
-      "why": "由台灣著名的兒童科普雜誌「新小牛頓雜誌」，推出劇場式科學故事，內容涵蓋國民中小學課程範圍，以深入淺出與趣味對話之方式，提供聽眾學習科普知識的機會。為滿足不同聽眾的興趣及需求，將所有故事分成12大類：動物、植物、環保、理化、太空、天文氣象、地球科學、應用科學、人文歷史、遊戲、機器、人體醫學，聽眾可自由挑選喜愛的內容學習。全庫平台登入不限人數，逾千則故事開放使用",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=948227",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
       "id": "chiayi-city-event-37df2a372849",
       "city": "嘉義",
       "name": "傳奇葉王—國寶交趾陶大師200紀念",
@@ -472,29 +426,6 @@
       "q": "嘉義市116年元旦升旗典禮暨健行活動",
       "why": "一、活動地點：嘉義市政府前廣場二、活動時間：116年1月1日上午（6:30開始報到，升旗典禮7:00正式開始）三、活動流程： 06:30－06:50｜報到 06:50－07:00｜整隊 07:00－07:10｜元旦升旗典禮 07:10－07:25｜市長及貴賓致詞 07:25－07:30｜暖身操 07:30起｜鳴笛出發，活力健行！四、有關本次活動注意事項如下：",
       "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=963847",
-      "heat": 86,
-      "sources": [
-        "官方"
-      ]
-    },
-    {
-      "id": "chiayi-city-event-9e302c26e980",
-      "city": "嘉義",
-      "name": "嘉義市政府第七屆兒童及少年代表遴選結果公告",
-      "e": "🎉",
-      "type": "活動",
-      "src": "官方",
-      "updated": "2026-12-30",
-      "start": "2024-12-31",
-      "end": "2026-12-31",
-      "tags": [
-        "活動",
-        "嘉義市政府"
-      ],
-      "place": "嘉義市",
-      "q": "嘉義市政府第七屆兒童及少年代表遴選結果公告",
-      "why": "📢嘉義市政府第七屆兒童及少年代表遴選結果公告📢本屆任期➡️114年1月1日至115年12月31日🔔正取(30人)🔔曾任兒少代表(8人):李O妮(第六屆連任)、吳O鈞(第六屆連任)、廖O恩(第六屆連任)、劉O(第六屆連任)、陳O禾(第六屆連任)、蔡O緯(第六屆連任)、廖O涵(第六屆連任)、賴O騏(第六屆連任)新任兒少代表(22人):張O嘉(蘭潭國小)、鄭O晴、",
-      "url": "https://www.chiayi.gov.tw/News_Content.aspx?n=1165&s=843305",
       "heat": 86,
       "sources": [
         "官方"
@@ -6598,13 +6529,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 1,
-        "creator_mentions": 1,
-        "repeat_recommendations": 0
+        "recent_mentions": 2,
+        "creator_mentions": 2,
+        "repeat_recommendations": 1
       },
-      "social_heat": 58,
+      "social_heat": 62,
       "social_updated": "2026-12-30",
-      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3JvOVpnZ3pUc3Y2cVcxOXd6elgtRUktU2dqOW1BT183VW9FcWxQLXloWE5IQktuUi1LcklIelB2TE9taFFBQndTQ1dTREdXeE8zSGREVjJUWHM1elHSAWNBVV95cUxQX1lCenlmOElNWE9UZy1zazRTWTJtY21IREsyYThwUjVjWWxtUnF3NVlVQ1RQUExOUVlpU2s3UDl5a2NVWlA4T1NyOEwtb216V1BHVXpmM1BxZFhWOUEzbWVuRkk?oc=5"
     },
     {
@@ -10649,7 +10580,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-22",
+      "updated": "2026-12-30",
       "tags": [
         "景點",
         "文化",
@@ -10670,7 +10601,7 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-22",
+      "social_updated": "2026-12-30",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "social_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxbllNWk1jVTZ6a2NzZXE4eFM5OVo0MUtGVmpDTjBITm96YUZmNEQ3WEFTVmpmZ0Q4UWVIWGI2eTNhM3hlZ2ZXc2NDOUxJeE5kXzZjLTdMYTRNc0Y5Qnc?oc=5"
     },
@@ -24206,13 +24137,13 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 3,
+        "creator_mentions": 3,
+        "repeat_recommendations": 2
       },
-      "social_heat": 62,
+      "social_heat": 65,
       "social_updated": "2026-12-30",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
+      "social_why": "最近30天公開旅遊文章提及3次，來自3個來源",
       "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GSEs0aXhUM3M0Q2xhaUtNT3NveU1iTVRVaDN4V0tDc3VVQ0FSQ1dPN2wySENFTHFVRTFXcS1vLVhHRDA5TkZsQkt6bEVMc0NOUWJSeG1TODJNbGZjREhxRXVvTHVSaXQ0anFr?oc=5"
     },
     {
@@ -29832,32 +29763,6 @@
       ]
     },
     {
-      "id": "social-auto-tourism-event-Event_A15010000H_081729",
-      "city": "嘉義",
-      "name": "2026台灣燈會",
-      "e": "🔥",
-      "type": "活動",
-      "src": "社群",
-      "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
-      },
-      "updated": "2026-12-30",
-      "tags": [
-        "活動",
-        "網路熱門"
-      ],
-      "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-      "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-      "why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xZDNDVHRvTjRxZWJENjRYS1huVHNMRFdhVlhCcXRHQ01hNlRTVmZzSGVraFpzMndsMF9DdXJyWGhNVkNJODZPWmtrdw?oc=5",
-      "heat": 62,
-      "sources": [
-        "社群"
-      ]
-    },
-    {
       "id": "social-auto-tourism-event-Event_395000000A_008093",
       "city": "台南",
       "name": "2026 水交社晴空藝術節",
@@ -29973,7 +29878,7 @@
         "creator_mentions": 1,
         "repeat_recommendations": 0
       },
-      "updated": "2026-12-29",
+      "updated": "2026-12-30",
       "tags": [
         "活動",
         "網路熱門"
@@ -29981,7 +29886,7 @@
       "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
       "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
       "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qUVVQeE1XQVBLZkZOMzBrc2g3emlZajZRVzloUXNoZm9qX0JBa1Bvc1JYR3lja25zQ3ZtMURGQTlYWTJYNW5CN1dDMF9OMGhsQlNid0RPcGNUUlAxYkhzS2Jfc3d5U0tROVE?oc=5",
       "heat": 58,
       "sources": [
         "社群"
@@ -30268,6 +30173,32 @@
       "q": "臺南市 67000 中西區 67000370 700",
       "why": "最近30天公開旅遊文章提及1次，來自1個來源",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5nWU5ZSzRvakMtNVVHWHkyU0c0TFg2UFhwZm82SG1ndnhCZWs5SmVCb1NTNEU1ZVBHNUkwcktlMDUxdFMwSE9HME9UQmhva09zd0Y3YkpuSFk3YUh6Mi0zOFNvMFdJS09x?oc=5",
+      "heat": 58,
+      "sources": [
+        "社群"
+      ]
+    },
+    {
+      "id": "social-auto-tourism-event-Event_A15010000H_081729",
+      "city": "嘉義",
+      "name": "2026台灣燈會",
+      "e": "🔥",
+      "type": "活動",
+      "src": "社群",
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "updated": "2026-12-30",
+      "tags": [
+        "活動",
+        "網路熱門"
+      ],
+      "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
+      "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
+      "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xZDNDVHRvTjRxZWJENjRYS1huVHNMRFdhVlhCcXRHQ01hNlRTVmZzSGVraFpzMndsMF9DdXJyWGhNVkNJODZPWmtrdw?oc=5",
       "heat": 58,
       "sources": [
         "社群"

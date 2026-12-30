@@ -1226,11 +1226,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 1,
-      "creator_mentions": 1,
-      "repeat_recommendations": 0
+      "recent_mentions": 2,
+      "creator_mentions": 2,
+      "repeat_recommendations": 1
     },
-    "base_heat": 75,
+    "base_heat": 82,
     "updated": "2026-12-30",
     "tags": [
       "景點",
@@ -1238,7 +1238,7 @@
     ],
     "place": "臺南市 67000 柳營區 67000040 736 神農里新厝100號",
     "q": "臺南市 67000 柳營區 67000040 736 神農里新厝100號",
-    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
+    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
     "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3JvOVpnZ3pUc3Y2cVcxOXd6elgtRUktU2dqOW1BT183VW9FcWxQLXloWE5IQktuUi1LcklIelB2TE9taFFBQndTQ1dTREdXeE8zSGREVjJUWHM1elHSAWNBVV95cUxQX1lCenlmOElNWE9UZy1zazRTWTJtY21IREsyYThwUjVjWWxtUnF3NVlVQ1RQUExOUVlpU2s3UDl5a2NVWlA4T1NyOEwtb216V1BHVXpmM1BxZFhWOUEzbWVuRkk?oc=5"
   },
   {
@@ -1607,11 +1607,11 @@
     "type": "景點",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 3,
+      "creator_mentions": 3,
+      "repeat_recommendations": 2
     },
-    "base_heat": 82,
+    "base_heat": 89,
     "updated": "2026-12-30",
     "tags": [
       "景點",
@@ -1620,7 +1620,7 @@
     ],
     "place": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段222-1號",
     "q": "雲林縣 10009 斗六市 10009010 640 雲林縣斗六市大學路三段222-1號",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及3次，來自3個來源",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GSEs0aXhUM3M0Q2xhaUtNT3NveU1iTVRVaDN4V0tDc3VVQ0FSQ1dPN2wySENFTHFVRTFXcS1vLVhHRDA5TkZsQkt6bEVMc0NOUWJSeG1TODJNbGZjREhxRXVvTHVSaXQ0anFr?oc=5"
   },
   {
@@ -1804,7 +1804,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-29",
+    "updated": "2026-12-30",
     "tags": [
       "活動",
       "網路熱門"
@@ -1812,7 +1812,7 @@
     "place": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "q": "臺南市 67000 麻豆區 67000070 721 曾文市政願景園區",
     "why": "最近30天公開旅遊文章提及1次，來自1個來源",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE50R2JTSjhIZjZ6Z0ZhUFpCRXVyT1ZZbGx4NkNuOG9IRk9GRXdPMHV0S1RTZXN0ejFHaTRKd05DX1U2WkRWQ3U2ajFhVDhzc2hjWW9qaDRPcTR0Zld5R1hnUkZnWQ?oc=5"
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qUVVQeE1XQVBLZkZOMzBrc2g3emlZajZRVzloUXNoZm9qX0JBa1Bvc1JYR3lja25zQ3ZtMURGQTlYWTJYNW5CN1dDMF9OMGhsQlNid0RPcGNUUlAxYkhzS2Jfc3d5U0tROVE?oc=5"
   },
   {
     "id": "social-auto-tourism-attraction-Attraction_376490000A_000325",
@@ -2009,11 +2009,11 @@
     "type": "活動",
     "src": "社群",
     "signals": {
-      "recent_mentions": 2,
-      "creator_mentions": 2,
-      "repeat_recommendations": 1
+      "recent_mentions": 1,
+      "creator_mentions": 1,
+      "repeat_recommendations": 0
     },
-    "base_heat": 82,
+    "base_heat": 75,
     "updated": "2026-12-30",
     "tags": [
       "活動",
@@ -2021,7 +2021,7 @@
     ],
     "place": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
     "q": "嘉義縣 10010 太保市 10010010 612 嘉義縣政府廣場",
-    "why": "最近30天公開旅遊文章提及2次，來自2個來源",
+    "why": "最近30天公開旅遊文章提及1次，來自1個來源",
     "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9xZDNDVHRvTjRxZWJENjRYS1huVHNMRFdhVlhCcXRHQ01hNlRTVmZzSGVraFpzMndsMF9DdXJyWGhNVkNJODZPWmtrdw?oc=5"
   },
   {
@@ -2326,7 +2326,7 @@
       "repeat_recommendations": 0
     },
     "base_heat": 75,
-    "updated": "2026-12-22",
+    "updated": "2026-12-30",
     "tags": [
       "景點",
       "文化",
