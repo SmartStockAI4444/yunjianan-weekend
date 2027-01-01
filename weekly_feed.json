@@ -1,10 +1,10 @@
 {
   "version": "2027.01.01-auto",
   "updated": "2027-01-01",
-  "generated_at": "2027-01-01T07:30:07+00:00",
+  "generated_at": "2027-01-01T16:50:51+00:00",
   "stats": {
     "official": 1400,
-    "social": 98,
+    "social": 99,
     "expired_removed": 111,
     "total": 1426
   },
@@ -14997,7 +14997,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-15",
+      "updated": "2027-01-01",
       "tags": [
         "景點",
         "網路熱門"
@@ -15017,9 +15017,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-15",
+      "social_updated": "2027-01-01",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMGdnQkgyNFhjTW5kOWE4N2dYSkFpOWY4VTRfTTNXSzA5Z1BnVmVZRlJuZFRnd3FrbF9jZDBmNmEtVmRKWmV3MEdJblhiZ0pmbFRUWlVxMTh1UzVickIxNExwbkE3M1AwMHJNUHRRUGQzVnBtUDdtTzBrdkFSYzFwVkJWVEtoYVh4SjIwZVNpRi1xdnV5bFJJUFh3?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOWGhTaWl1ejhjOGFyS3VBNGFwY1dkWG9rcU54N0p6Uk1nR2lHT3dUMGJoaWNpOXVsTHdWSkhscURPTlNPdHU1eUQ1X0lNOHhEdVdMZEZVZXVCVlZsU2Q0TkpnRTBOWEozWGJTRlA4MmNlLUViRUZmNHJYZVlIOVFSeXVud1VSN0RmdmNVYV92ZHpNYVZJWG1xT1lqUVJUUUk2RGIzV2E4bHUxaDFuN2p6M3lrcFlqUHVCck1KcVdTVWlRSGtkREZvdml3OTAzdDJqUExLdXZ4cmFxbHlhYmljZWdPdWtSN09WWm5QanlsNTVfbS02WHpqTGR2OG1mOE01Ym9lRVVXbHZEQldOYUh3SHZWWm9RRmxtZUlLc1R5S0E5RmltaXpOd1VGWGMtR3J0ME51ZXBjMVJEUQ?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_A15010800H_000086",
@@ -15068,9 +15068,10 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-10-22",
+      "updated": "2027-01-01",
       "tags": [
-        "景點"
+        "景點",
+        "網路熱門"
       ],
       "place": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
       "q": "嘉義縣 10010 竹崎鄉 10010140 604 中和村奮起湖",
@@ -15078,8 +15079,18 @@
       "url": "",
       "heat": 72,
       "sources": [
-        "官方"
-      ]
+        "官方",
+        "社群"
+      ],
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "social_heat": 58,
+      "social_updated": "2027-01-01",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOWGhTaWl1ejhjOGFyS3VBNGFwY1dkWG9rcU54N0p6Uk1nR2lHT3dUMGJoaWNpOXVsTHdWSkhscURPTlNPdHU1eUQ1X0lNOHhEdVdMZEZVZXVCVlZsU2Q0TkpnRTBOWEozWGJTRlA4MmNlLUViRUZmNHJYZVlIOVFSeXVud1VSN0RmdmNVYV92ZHpNYVZJWG1xT1lqUVJUUUk2RGIzV2E4bHUxaDFuN2p6M3lrcFlqUHVCck1KcVdTVWlRSGtkREZvdml3OTAzdDJqUExLdXZ4cmFxbHlhYmljZWdPdWtSN09WWm5QanlsNTVfbS02WHpqTGR2OG1mOE01Ym9lRVVXbHZEQldOYUh3SHZWWm9RRmxtZUlLc1R5S0E5RmltaXpOd1VGWGMtR3J0ME51ZXBjMVJEUQ?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_A15011100H_000046",
