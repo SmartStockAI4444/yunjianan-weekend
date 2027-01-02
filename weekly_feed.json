@@ -1,10 +1,10 @@
 {
   "version": "2027.01.02-auto",
   "updated": "2027-01-02",
-  "generated_at": "2027-01-02T06:57:27+00:00",
+  "generated_at": "2027-01-02T15:36:21+00:00",
   "stats": {
     "official": 1404,
-    "social": 99,
+    "social": 101,
     "expired_removed": 31,
     "total": 1430
   },
@@ -2565,7 +2565,7 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2026-12-11",
+      "updated": "2027-01-02",
       "tags": [
         "景點",
         "網路熱門"
@@ -2585,9 +2585,9 @@
         "repeat_recommendations": 0
       },
       "social_heat": 58,
-      "social_updated": "2026-12-11",
+      "social_updated": "2027-01-02",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOGpxQnB4Rkp2eG8wN09rbWY0YXBTVFJnQ1hGV0hpOTFiemtCVmxrNi03cWtSNnNvbk90SmllTUlpUVJWbUFBRXRuRXJPaURlLUU2c3RCdWFkXzZtV1NPb1Z6MkhnQWNRdVFlY0UwYlp2YWpsOXR0YktIbHZsSGU0em9EeEhGQWhl?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jUFJwUjBNbk15enlZejFuQXl3RDNRV2dnOEYzN3Q4bTZzTlB2cUVTRmdyRXo2MGVqQnFyOUU0MHZqaC01OXhwNTBSLVBFVHl4OF8yWlhvQ0stOUw5TlA1NmN3?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_A15011100H_000059",
@@ -4035,9 +4035,10 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2025-08-22",
+      "updated": "2027-01-02",
       "tags": [
-        "景點"
+        "景點",
+        "網路熱門"
       ],
       "place": "臺南市 67000 北門區 67000170 727 鯤江976號",
       "q": "臺南市 67000 北門區 67000170 727 鯤江976號",
@@ -4045,8 +4046,18 @@
       "url": "",
       "heat": 72,
       "sources": [
-        "官方"
-      ]
+        "官方",
+        "社群"
+      ],
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "social_heat": 58,
+      "social_updated": "2027-01-02",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVXh3OHFGWGYzaXE5MEh3UnJmcFZGX0VrUlBQTExiWXA3dnNrU0tkYjdYMUlmSWxjemhxN2VnMXZhcG5raGVNcVVyYTBGU1dLTmdFR0RTYVlud2dvQzU3eWdxdE4ycldVVHY0NXRIcmlwbG5HdGxERzNBRTZWbFRZQkVfd09odEpGT19n?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_A15011100H_000088",
@@ -4983,7 +4994,7 @@
       "social_heat": 58,
       "social_updated": "2027-01-02",
       "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNYnV0X3dDei1jX0E5VFh6ZHpYUTVtMUJlUFhkWmlfUUZEUHVhanZWZXJaWV9nbE9CZm1MRXdkWWZ5Mld5dnlpTWd6cV9COGdSd1cyc2VqV1dBYi1KbFpQVUpERHZBSE0yTWk3bkZxdFhyVlZLdTdzb2ZhT1lrLUdPSTRZUXBiQ2d6VHM0dUt2V3labEJKOVJKOXRaT192SlFZNGYtamxvY0xQVF85ZUhqSkZLU0UzaXJvaGFQc2dzUEw2WTkta19pblJlV2hQTnZvVU9ycTVpeDFDMy1PQV9DYnVkMzRnOWx2d1YwUnNCVkxYbFNVWnYtcVUwWHQ3NjRDVnQyQVo0TW5ENnNJYW82VVJBTlNQVVFGaWRCdjB0UlA4WS1WeXVCelBZdVZjOVdaRnR0OFg1alNHeUVqTlJteGd3cG1Nb21TaEYwekQwaUxPMVFCeUJXQkRzZ2Y?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SR3JzNG5oSTJMQ0wwa3RycFVjNm40cGlnUzFoc2ZKa0JqVDdXd3RPYk82aktKVm5KUFF0M0gtckl0cFlkTGtDQzJCMTZlUU5ER3NLWA?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_395000000A_000809",
@@ -5032,9 +5043,10 @@
       "e": "📍",
       "type": "景點",
       "src": "官方",
-      "updated": "2024-01-09",
+      "updated": "2027-01-02",
       "tags": [
-        "景點"
+        "景點",
+        "網路熱門"
       ],
       "place": "臺南市 67000 安南區 67000350 709 大眾路(四草大眾廟旁)",
       "q": "臺南市 67000 安南區 67000350 709 大眾路(四草大眾廟旁)",
@@ -5042,8 +5054,18 @@
       "url": "",
       "heat": 72,
       "sources": [
-        "官方"
-      ]
+        "官方",
+        "社群"
+      ],
+      "signals": {
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
+      },
+      "social_heat": 58,
+      "social_updated": "2027-01-02",
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1jUFJwUjBNbk15enlZejFuQXl3RDNRV2dnOEYzN3Q4bTZzTlB2cUVTRmdyRXo2MGVqQnFyOUU0MHZqaC01OXhwNTBSLVBFVHl4OF8yWlhvQ0stOUw5TlA1NmN3?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_A15011100H_000084",
@@ -6740,14 +6762,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
+      "social_heat": 58,
       "social_updated": "2027-01-02",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE53dHBWU3hnWVpXWWppdy1VMmI1Y2xwMHF3OTlaWFBkbjZrNjlaM3NidENVUHRhekpoalRrdk1pUkprbHZFelBjY1cyMnV1NXVrb1V6d29CeHpFanl5MEFOdmpydw?oc=5"
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mR3JvOVpnZ3pUc3Y2cVcxOXd6elgtRUktU2dqOW1BT183VW9FcWxQLXloWE5IQktuUi1LcklIelB2TE9taFFBQndTQ1dTREdXeE8zSGREVjJUWHM1elHSAWNBVV95cUxQX1lCenlmOElNWE9UZy1zazRTWTJtY21IREsyYThwUjVjWWxtUnF3NVlVQ1RQUExOUVlpU2s3UDl5a2NVWlA4T1NyOEwtb216V1BHVXpmM1BxZFhWOUEzbWVuRkk?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_395000000A_004291",
@@ -24377,7 +24399,7 @@
       "social_heat": 69,
       "social_updated": "2027-01-02",
       "social_why": "最近30天公開旅遊文章提及4次，來自4個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5WdnB4eTFqV2tXMmVOeTRXbVZ2RnRmeXY2ZGlOdDdZUF9PM2pON0Fab2ZOTU96X3BxZHlxX21maDhlN3VMRjY3c1E0STdMUk9JSXFfcEdYSGx2Znl2ZHMwcGt2dk9RNDlBV0VIOU4wSkJudlpuLVlCWHVYRQ?oc=5"
+      "social_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GSEs0aXhUM3M0Q2xhaUtNT3NveU1iTVRVaDN4V0tDc3VVQ0FSQ1dPN2wySENFTHFVRTFXcS1vLVhHRDA5TkZsQkt6bEVMc0NOUWJSeG1TODJNbGZjREhxRXVvTHVSaXQ0anFr?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_376490000A_000134",
@@ -26188,14 +26210,14 @@
         "社群"
       ],
       "signals": {
-        "recent_mentions": 2,
-        "creator_mentions": 2,
-        "repeat_recommendations": 1
+        "recent_mentions": 1,
+        "creator_mentions": 1,
+        "repeat_recommendations": 0
       },
-      "social_heat": 62,
+      "social_heat": 58,
       "social_updated": "2027-01-02",
-      "social_why": "最近30天公開旅遊文章提及2次，來自2個來源",
-      "social_url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDlGNklOVXZkTExFSGVsaUh3TnJ6bGNWZ3plc1pKb3ptdl9rb2FwZlQtYlhLU3RsNTNvdUliSm45N3RnMEE4UlJhTkZ1QXBReGFZZ3JNZnB6Yi1XLTQ2S1NidVZEUnBtNFM0VnZ4YnQxX2lZa1RVY3c5THNqSjZGWEV5UHlqM0NiU0JWWDJhUUVIcHM?oc=5"
+      "social_why": "最近30天公開旅遊文章提及1次，來自1個來源",
+      "social_url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1lVTlSbG1BSGtMVGxjQWRLTHU1TU83V2I4UGJUTDVLZ2ZSM2UwVDFzNmtuNmNXZjZjYmYzV1Rzcy1ucmw3Tk5LRGQ2anlPd2ZYSWJubS1oTDNPSUxvd2FoWHR30gFnQVVfeXFMTzZNbWZ2X25qNlc2NU9uNERQRnM2c1VwNjEtVXVsQTBjTWNOU2Z5cGx6cm1Uc09pcGRHZ0dvN2JBTzNkd2tneU03SnJiNGdicFpvSURtY0QwdTVJcDdIZkI3NGhwSExTTQ?oc=5"
     },
     {
       "id": "tourism-attraction-Attraction_A25000000E_000010",
